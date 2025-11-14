@@ -1,0 +1,403 @@
+# Python Interview Questions & Practical Tasks (200+)
+
+## 1) Python Fundamentals
+- What is Python and where is it used?
+- Key features of Python (interpreted, high-level, dynamic, batteries-included).
+- Differences between Python 2 and Python 3 (print, unicode, division, iterators).
+- What is PEP 8 and why follow it?
+- How is Python executed (bytecode, CPython VM)?
+- Core built-in data types (`int`, `float`, `bool`, `str`, `bytes`, `list`, `tuple`, `set`, `dict`, `NoneType`).
+- Mutable vs immutable objects (lists vs tuples/strings).
+- What is dynamic typing and duck typing?
+- Python memory management (refs, refcounting, cyclic GC, arenas).
+- Shallow vs deep copy (`copy.copy` vs `copy.deepcopy`).
+- Implementations (CPython, PyPy, Jython, IronPython) and differences.
+- What is the REPL and how to use it effectively?
+- How does Python handle integers (arbitrary precision)?
+- Unicode and text/bytes boundary in Python 3.
+
+## 2) Variables, Operators & Expressions
+- Declaring and assigning variables; multiple assignment, unpacking.
+- Local, global, and `nonlocal` variables; LEGB scope rule.
+- Arithmetic, comparison, logical, bitwise, identity, and membership operators.
+- `==` vs `is`; when identity matters.
+- `is` vs `is not` semantics; pitfalls with small ints/strings.
+- Implicit/explicit type conversion (`int()`, `float()`, `str()`, `bool()`).
+- Python literals (numeric, string, bytes, list, dict, set, tuple).
+- Ternary expression (`a if cond else b`) and common patterns.
+- `+=` vs `=`; in-place vs new object; mutability implications.
+- Operator precedence and associativity; useful parentheses habits.
+- Walrus operator (`:=`) use cases and caveats.
+
+## 3) Control Flow & Loops
+- `if`, `elif`, `else` basics and truthiness.
+- `for` loops over iterables; iteration protocol.
+- `while` loops; break conditions.
+- `break`, `continue`, and `pass` differences.
+- `range()` usage and step/negative ranges.
+- `range()` vs `xrange()` (Python 2 history).
+- `enumerate()` for index/value pairs.
+- `zip()` for parallel iteration; shortest-iterator behavior.
+- List comprehensions; readability vs complexity.
+- Dict and set comprehensions; practical examples.
+- `else` blocks on loops (`for/while ... else` semantics).
+
+## 4) Functions
+- Defining functions; annotations and docstrings.
+- Positional-only (`/`) and keyword-only (`*`) parameters (Py3.8+).
+- Positional vs keyword arguments.
+- Default arguments and the mutable-default pitfall.
+- `*args` and `**kwargs`; forwarding arguments.
+- `return` vs `yield`; generators vs regular functions.
+- Lambda functions and when not to use them.
+- Functions vs methods (descriptor/bound methods).
+- Nested/inner functions and closures.
+- Recursion, recursion limit, tail recursion discussion.
+- First-class functions and higher-order utilities (`map`, `filter`, `functools`).
+- Partial application (`functools.partial`) and currying.
+
+## 5) Data Structures — Lists, Tuples, Sets, Dicts
+- Lists vs tuples (mutability, memory, use cases).
+- Set vs frozenset; uniqueness, operations, hashing.
+- Adding/removing elements: `append`, `extend`, `insert`, `remove`, `pop`, `discard`.
+- Accessing elements; slicing; negative indices; strides.
+- Shallow vs deep copy for nested containers.
+- Sorting lists (`list.sort`, `sorted`) with `key` and `reverse`.
+- Sorting dicts by key/value; `sorted(dict.items())`.
+- Iterating dicts: `items()`, `keys()`, `values()`.
+- List comprehension vs `map`/`filter`; readability/perf.
+- Flattening nested lists (comprehension, `itertools.chain`).
+- Dict merge/update (`|`, `|=` in Py3.9+).
+- `collections` module (deque, Counter, defaultdict, namedtuple, ChainMap).
+
+## 6) Strings
+- `str` vs `repr`; `__str__`/`__repr__` meanings.
+- String formatting: f-strings, `str.format`, `%` formatting.
+- Common string methods (`upper`, `lower`, `split`, `join`, `strip`, `replace`, `partition`).
+- `find` vs `index`; `rfind`/`rindex`.
+- Reverse a string; slicing tricks.
+- Palindrome checks (normalize case/spaces).
+- Strings are immutable; consequences.
+- Whitespace handling; `strip`/`lstrip`/`rstrip`.
+- Substring checks (`in`, `startswith`, `endswith`).
+- Unicode normalization (`unicodedata`).
+
+## 7) File Handling
+- Opening files with `open`; file objects.
+- Modes: `r`, `w`, `a`, `x`, `rb`, `wb`, `r+`, encoding.
+- Writing/reading text; `read`, `readline`, `readlines`, iteration.
+- Using `with` for context-managed I/O.
+- Check existence / metadata (`os.path`, `pathlib`, `os.stat`).
+- Deleting/renaming files (`os.remove`, `os.rename`, `pathlib.Path.unlink`).
+- Reading/writing CSV (`csv` module).
+- Buffered/unbuffered; newline handling.
+- Handling exceptions during I/O.
+- Large-file processing via iterators and chunks.
+- `pathlib` idioms vs `os.path`.
+
+## 8) Exception Handling
+- Why exceptions; control vs error flow.
+- `try`, `except`, `else`, `finally` semantics.
+- `raise` vs `assert`; debugging vs runtime checks.
+- Custom exception classes; hierarchy and `__str__`.
+- Catching multiple exceptions; tuple syntax.
+- Logging errors (`logging`); stack traces (`traceback`).
+- Re-raising exceptions and exception chaining (`from`).
+- The purpose of `finally` (cleanup).
+- Syntax errors vs runtime exceptions.
+- Common built-ins: `ValueError`, `TypeError`, `KeyError`, `IndexError`, `IOError`, `OSError`, `RuntimeError`, `AssertionError`.
+
+## 9) Object-Oriented Programming (OOP)
+- OOP basics: class vs instance; attributes vs methods.
+- Constructors and destructors (`__init__`, `__del__` caveats).
+- Instance, class, and static methods (`@classmethod`, `@staticmethod`).
+- Inheritance (single/multiple); MRO and C3 linearization.
+- Multiple inheritance diamond problem and `super()`.
+- Polymorphism and duck typing.
+- Encapsulation (conventions, name mangling `__x`).
+- Abstraction; ABCs (`abc` module).
+- Using `super()` correctly; cooperative multiple inheritance.
+- `__str__` vs `__repr__`.
+- `__new__` vs `__init__` (immutables/custom alloc).
+- Properties via `@property`/setter/deleter.
+- Method overriding; overloading via defaults/single-dispatch.
+- Data classes (`dataclasses`), slots (`__slots__`), and attrs library.
+
+## 10) Modules & Packages
+- What is a module; how imports work (sys.path).
+- Import styles: `import m`, `from m import x`, `as` aliasing.
+- Packages and namespaces; directory layout.
+- Creating a package; role of `__init__.py`.
+- Installing packages with `pip`/`pipx`; virtual environments (`venv`, `poetry`, `pipenv`).
+- Reloading modules (`importlib.reload`).
+- Built-in vs third-party modules.
+- Common stdlib: `os`, `sys`, `math`, `random`, `datetime`, `time`, `json`, `re`, `subprocess`, `itertools`, `functools`, `pathlib`.
+- `__all__` and export control; relative imports.
+- Packaging/distribution basics (`pyproject.toml`, `setuptools`, `wheel`).
+
+## 11) Decorators & Generators
+- What is a decorator; functions as first-class values.
+- Writing a simple decorator; preserving metadata (`functools.wraps`).
+- Function vs decorator; stacking decorators.
+- Built-in decorators: `@staticmethod`, `@classmethod`, `@property`, `@functools.lru_cache`, `@singledispatch`.
+- What is a generator; `yield` semantics.
+- `yield` vs `return`; generator termination.
+- Iterating generators; `send`, `throw`, `close`.
+- Generator vs iterator; protocol (`__iter__`, `__next__`).
+- Infinite generators; itertools recipes.
+- Contextlib utilities (`contextmanager`).
+
+## 12) Iterators & Comprehensions
+- What is an iterator; iteration protocol.
+- Iterable vs iterator; `iter()` and `next()`.
+- Custom iterators (`__iter__`, `__next__`); StopIteration.
+- List, dict, set comprehensions; generator expressions.
+- Nested comprehensions; readability considerations.
+- Filtering and mapping via comprehensions.
+- Performance vs clarity; when to prefer loops.
+- `itertools` toolbox (`chain`, `islice`, `groupby`, `tee`, `product`).
+
+## 13) Advanced Topics
+- Python GIL: what it is and implications.
+- Multithreading vs multiprocessing; I/O vs CPU-bound.
+- `threading` module; `Lock`, `RLock`, `Event`, `Queue`.
+- `multiprocessing` module; processes, pools, shared memory.
+- `concurrent.futures` (`ThreadPoolExecutor`, `ProcessPoolExecutor`).
+- `async/await`; coroutines and event loop basics.
+- `asyncio` tasks, futures, `gather`, cancellation.
+- Coroutine vs generator differences.
+- Context managers; `with` protocol; creating custom (`__enter__`, `__exit__`).
+- Weak references (`weakref`), caching, and object finalization.
+- Memory profiling (`tracemalloc`, `objgraph`).
+- `typing` module: type hints, `TypedDict`, `Protocol`, `Final`, `Literal`.
+- Pattern matching (`match`/`case` in Py3.10+).
+
+## 14) Regular Expressions
+- What are regex and where to use them.
+- Importing `re`; flags (`re.I`, `re.M`, `re.S`, etc.).
+- `re.match` vs `re.search`; anchors and word boundaries.
+- `findall` and iterating matches.
+- Substitution with `sub`/`subn`; backreferences.
+- Greedy vs non-greedy (`?`).
+- Splitting strings with `re.split`.
+- Groups and named groups; `groupdict`.
+- Lookahead/lookbehind assertions.
+- Validating emails/phones (and why libs may be better).
+- Compiling regex for performance.
+
+## 15) Python Libraries & Frameworks
+- NumPy vs Pandas: purposes and internals.
+- Creating NumPy arrays; dtypes; broadcasting.
+- Lists vs NumPy arrays; vectorization.
+- Slicing/indexing; boolean masks; views vs copies.
+- Vectorized operations, ufuncs, aggregation.
+- Reading CSV with Pandas; dtype parsing, `parse_dates`.
+- Filtering data in Pandas; query vs boolean indexing.
+- GroupBy and aggregations; multi-index basics.
+- Handling missing data (`isna`, `fillna`, `dropna`).
+- Plotting with Matplotlib/Seaborn basics.
+- Building REST APIs with Flask (routing, blueprints).
+- Building REST APIs with Django/DRF.
+- Flask vs Django trade-offs.
+- DB connectivity (SQLAlchemy/ORMs; Django ORM).
+- Auth in Flask/Django; session vs token; CSRF.
+
+## 16) Database Interaction
+- Connecting to MySQL (`mysql-connector-python`, `pymysql`).
+- Executing queries; parameterization to avoid injections.
+- Fetching results (`fetchone`, `fetchmany`, `fetchall`).
+- Transactions; isolation levels; autocommit.
+- Connecting to MongoDB (PyMongo); connection strings.
+- CRUD in MongoDB; indexes and projections.
+- Querying documents; aggregation pipeline basics.
+- Connection pooling and timeouts.
+- SQLAlchemy Core vs ORM; sessions and models.
+- Defining models; relationships; migrations (Alembic).
+
+## 17) Testing & Debugging
+- Unit vs integration tests; pyramid and scope.
+- Writing tests with `unittest`.
+- Using `pytest` features (fixtures, parametrization, marks).
+- Mocking/stubbing (`unittest.mock`, `pytest-mock`).
+- Common assertions and custom matchers.
+- Code coverage with `coverage.py`.
+- Debugging with `pdb`, `breakpoint()`, VS Code.
+- Using the `logging` module; handlers/formatters.
+- Capturing exceptions and asserting errors in tests.
+- TDD workflow in Python; red-green-refactor.
+- Property-based testing (`hypothesis`).
+
+## 18) File Formats & Serialization
+- Reading/writing JSON (`json`); ensure ASCII vs UTF-8; `orjson`.
+- Pickle for object serialization; security cautions.
+- JSON vs pickle; interoperability vs Python-only.
+- Reading/writing Excel (`openpyxl`, `pandas`).
+- CSV I/O (`csv`, `pandas`); dialects; quoting.
+- YAML I/O (`PyYAML`, `ruamel.yaml`); safety modes.
+- JSON vs XML vs YAML; trade-offs.
+- Parsing XML (`xml.etree`, `lxml`).
+- Dict ↔ JSON conversion; custom encoders.
+- Handling large files efficiently (streaming, chunked processing).
+- Avro/Parquet basics with `fastavro`/`pyarrow`.
+
+## 19) Automation & Scripting
+- Automating file ops (`os`, `shutil`, `pathlib`, `glob`).
+- Web scraping with BeautifulSoup; requests sessions.
+- Scrapy overview; pipelines, spiders, middlewares.
+- Scheduling scripts (cron, Windows Task Scheduler, `schedule` lib).
+- Sending emails (`smtplib`, `email`); HTML attachments.
+- Sending SMS (Twilio) and handling webhooks.
+- Consuming APIs with `requests`; retries/backoff (`tenacity`).
+- Automating Excel/PDF reports (`pandas`, `reportlab`, `weasyprint`).
+- Generating PDFs (`reportlab`, `pdfkit`/wkhtmltopdf).
+- Automating backups (zip/tar, cloud SDKs).
+- Building CLI tools (`argparse`, `click`, `typer`).
+- Shell interactions (`subprocess`, `shlex`).
+- Parallel/batch jobs; queues (`rq`, `celery`).
+
+---
+
+## 20) Practical Coding / Tasks (Hands-on)
+- Reverse a string; reverse words in a sentence.
+- Check palindrome (ignore case/punct).
+- Count character frequency; top-k frequent.
+- Anagrams check / group anagrams.
+- First non-repeating character in a string.
+- Longest common prefix of strings.
+- Find substrings: naive vs sliding window.
+- Implement `strStr`/`indexOf` (needle in haystack).
+- Validate balanced parentheses/brackets.
+- Run-length encoding/decoding.
+- Caesar/Vigenère cipher (basic).
+- Remove duplicates from a list (order-preserving).
+- Deduplicate list of dicts by key.
+- Flatten a nested list arbitrarily deep.
+- Flatten a nested dict with dotted keys.
+- Deep merge dictionaries with conflict rules.
+- Two-sum / three-sum problems.
+- Merge two sorted lists; k-way merge (heap).
+- Binary search and variants (first/last occurrence).
+- Rotate array; move zeros to end.
+- Matrix transpose/rotate; spiral traversal.
+- Generate Pascal’s triangle.
+- Fibonacci (iterative/generator).
+- Factorial (iterative/recursive).
+- Prime sieve (Sieve of Eratosthenes).
+- GCD/LCM; Euclid algorithm.
+- Implement `LRUCache` (OrderedDict/custom DLL).
+- Implement `LFUCache`.
+- Min/Max stack with O(1) getMin/getMax.
+- Queue via two stacks; stack via two queues.
+- Sliding window max (deque).
+- Top-k frequent elements (heap/counter).
+- Word count across files (streaming).
+- Log parser with regex; aggregate stats.
+- CSV to JSON converter with schema validation.
+- JSON Lines (NDJSON) streaming reader/writer.
+- Large file line-by-line processor with progress.
+- Directory sync tool (hash-based).
+- File deduplicator by content hash.
+- CLI: grep-like tool with regex and flags.
+- CLI: todo manager with local storage (JSON).
+- CLI: download manager with retries and resume.
+- Implement retry with exponential backoff decorator.
+- Rate limiter decorator (token bucket/leaky bucket).
+- Memoization decorator with TTL.
+- Function timing/profiling decorator.
+- Input validation with `pydantic` models.
+- Build a REST API with Flask (CRUD on resource).
+- Build a REST API with FastAPI (validation, OpenAPI).
+- Pagination (offset vs cursor) in API endpoints.
+- Authentication with JWT (login/refresh/blacklist).
+- Role-based access (RBAC) using dependencies.
+- File upload/download endpoints; range requests.
+- Image processing API with Pillow (thumbs, watermarks).
+- Background tasks with Celery/RQ (Redis).
+- Scheduled jobs with APScheduler.
+- WebSocket chat with FastAPI/Starlette.
+- SSE endpoint streaming server metrics.
+- SQLAlchemy models and CRUD service layer.
+- Alembic migrations (create/upgrade/downgrade).
+- MongoDB aggregation pipeline builder.
+- Redis caching layer (cache-aside); invalidation.
+- Rate limiting with Redis (sliding window).
+- API gateway proxy with request signing.
+- ETL pipeline (extract CSV → transform → load DB).
+- Pandas data cleaning script (missing values, types).
+- Pandas groupby report with Excel export and charts.
+- NumPy vectorized computations benchmark vs Python loop.
+- Matplotlib/Seaborn dashboard script.
+- Kafka producer/consumer with `confluent-kafka`.
+- S3 upload/download with `boto3`; multipart uploads.
+- Google Drive/Sheets automation with APIs.
+- Email sender with templating (Jinja2) and attachments.
+- PDF generator with `reportlab` or `weasyprint` templates.
+- OCR pipeline with Tesseract and image pre-processing.
+- CLI password manager (keyring/cryptography).
+- Encrypt/decrypt files with Fernet (symmetric crypto).
+- Hashing and checksum verification tool.
+- System monitor script (CPU/mem/disk/net) with alerts.
+- Log rotation and compression script.
+- Dockerize a Python app; multi-stage Dockerfile.
+- Kubernetes readiness/liveness probe endpoints.
+- Gunicorn/Uvicorn production settings (workers, timeouts).
+- Add OpenTelemetry tracing to FastAPI project.
+- Feature flags using config/env/remote store.
+- Internationalization (i18n) in a CLI or Flask app.
+- Jinja2 static site generator from Markdown.
+- Git hooks pre-commit formatting (black/isort/ruff).
+- Pre-commit CI pipeline with tests and coverage.
+- Property-based tests with `hypothesis`.
+- Fuzzing input for a parser.
+- Implement a custom iterator and context manager.
+- Build a tiny template engine (mini-Jinja).
+- Build a small ORM-like layer over `sqlite3`.
+- Implement your own `lru_cache` decorator.
+- Threaded downloader; compare to `asyncio` version.
+- Async web scraper with `aiohttp` + `asyncio`.
+- Async rate-limiter for HTTP calls.
+- Async task scheduler with priorities.
+- Build a plugin system using entry points (`importlib.metadata`).
+- Use `multiprocessing` to parallelize CPU work; compare speedup.
+- Use `threading` to parallelize I/O work; compare speedup.
+- Trace memory allocations with `tracemalloc`.
+- Profile code (`cProfile`, `line_profiler`) and optimize hotspots.
+- Build a small rule engine (predicates → actions).
+- Implement a finite state machine (FSM) framework.
+- Implement a simple REST client with retries and circuit breaker.
+- Build a URL shortener service (Flask/FastAPI + DB).
+- Build a tiny message queue with SQLite and polling.
+- Create a config loader that merges env, files, CLI (precedence).
+- Write a mini ORM query builder (fluent API).
+- Build a markdown-to-HTML converter (regex/markdown lib).
+- Implement a scheduler using `heapq` (priority queue).
+- Implement a pub/sub in-memory bus with `asyncio`.
+- Build a structured logger with JSON output and correlation IDs.
+- Add structured logging and metrics to an API (Prometheus).
+- Build a canary deploy switch using headers in FastAPI.
+- Create a package with `pyproject.toml` and publish to TestPyPI.
+- Create a `tox`/`nox` config to test across Python versions.
+- Implement plugin discovery with `importlib.resources`.
+- Build a small GraphQL API with Strawberry/Ariadne.
+- Use `dataclasses` with `slots` and validators.
+- Implement a simple search over text files (tf-idf).
+- Build a Slack/Discord bot (events, commands).
+- Implement an event-sourced model with append-only log.
+- Write a custom `argparse` subcommand CLI with autocompletion.
+- Implement CSV streaming diff tool.
+- Implement JSON schema validation with `jsonschema`/`pydantic`.
+- Create a `TypedDict`-based domain model and adapters.
+- Add Sentry/Loguru integration with context vars.
+- Build a tiny caching proxy server.
+- Implement blue/green toggle in config with health checks.
+
+---
+
+### (Optional) Ecosystem & Ops Topics
+- Virtual environments (`venv`, `conda`) and reproducibility.
+- Dependency pinning and lock files (`pip-tools`, `poetry.lock`).
+- Security scanning (`pip-audit`, Snyk) and supply-chain hygiene.
+- Packaging wheels; manylinux; ABI compatibility.
+- Container best practices (non-root, slim base, multistage).
+- Observability (logs, metrics, traces) and PII redaction.
+- Performance budgeting, profiling in CI, regression alerts.

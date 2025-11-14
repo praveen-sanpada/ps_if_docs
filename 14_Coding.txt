@@ -1,0 +1,565 @@
+# 🔥 500+ Important Coding & Programming Questions — Curated Checklist
+
+> Use this as a practice tracker. Each item is interview-friendly, hintable by common patterns (two-pointers, hash map, heap, stack, sliding window, monotonic stack, prefix sum, binary search on answer, etc.).
+
+---
+
+## A) Arrays (1–50)
+1) Reverse an array in-place  
+2) Max & min in array  
+3) Second largest element  
+4) Rotate array by k (cyclic)  
+5) Move all zeros to end (stable)  
+6) Majority element (> n/2)  
+7) Find duplicates  
+8) Missing number 1..n  
+9) All pairs with target sum  
+10) Max subarray sum (Kadane)  
+11) Merge two sorted arrays  
+12) Remove duplicates (sorted)  
+13) Product of array except self  
+14) Leaders in array  
+15) Max (arr[j] − arr[i]) with i<j  
+16) Trapping rainwater  
+17) Min window subarray containing all elems of another array  
+18) Count inversions  
+19) Equilibrium index  
+20) Longest consecutive sequence  
+21) Intersection of two arrays  
+22) Longest subarray with sum = k  
+23) 3Sum (all triplets sum 0)  
+24) Rotate via reversal algo  
+25) Pairs with difference k  
+26) Maximum product subarray  
+27) Subarray sum divisible by k  
+28) Count subarrays with sum k  
+29) Max sum increasing subsequence  
+30) Missing ranges  
+31) Subarray with given XOR  
+32) Merge overlapping intervals  
+33) Next greater element  
+34) Best time to buy/sell stock (I)  
+35) Count smaller elements after self  
+36) Sliding window maximum  
+37) Min size subarray with sum ≥ s  
+38) Dutch national flag (0/1/2 sort)  
+39) Sort 0s,1s,2s  
+40) Rearrange +/− alternatively  
+41) Array partition (maximize Σ min pair)  
+42) Longest 1s subarray after flipping ≤k zeros  
+43) Repeating & missing numbers in O(n)  
+44) Can array be paired with sums divisible by k  
+45) Max sum subarray of size k  
+46) Max difference in circular array  
+47) Min swaps to sort  
+48) Longest subarray with equal 0s & 1s  
+49) Elements appearing > n/3  
+50) Maximum circular subarray sum
+
+---
+
+## B) Strings (51–100)
+51) Reverse a string  
+52) Palindrome check  
+53) Longest palindromic substring  
+54) Longest palindromic subsequence  
+55) Count vowels  
+56) Reverse words in sentence  
+57) Check anagrams  
+58) Group anagrams  
+59) Implement `strstr` / `indexOf`  
+60) Count char occurrences  
+61) Remove duplicate chars  
+62) Longest substring w/o repeat  
+63) Longest substring with ≤K distinct  
+64) Min window substring (all chars)  
+65) Rotation check  
+66) Encode/Decode strings (list)  
+67) All permutations  
+68) All palindromic substrings  
+69) Count subsequences matching pattern  
+70) `atoi`  
+71) Regex matching  
+72) Wildcard matching  
+73) Valid parentheses  
+74) Generate all valid parentheses  
+75) Roman → Integer  
+76) Integer → Roman  
+77) Longest common prefix  
+78) Valid shuffle of two strings  
+79) String compression  
+80) `strstr` w/o libs  
+81) Pangram check  
+82) Palindrome after removing ≤1 char  
+83) First non-repeating char  
+84) Longest repeating char replacement  
+85) # substrings with exactly K uniques  
+86) Min chars to add to make palindrome  
+87) Valid number string  
+88) Basic calculator (expr)  
+89) Infix → Postfix  
+90) Evaluate Postfix  
+91) Reorder spaces  
+92) Reverse vowels  
+93) Max substring len after replacements  
+94) Word break (DP)  
+95) Count palindromic subsequences  
+96) Rabin–Karp pattern match  
+97) LCS  
+98) Longest repeating subsequence  
+99) Count distinct subsequences  
+100) Min deletions to make palindrome
+
+---
+
+## C) Linked Lists (101–150)
+101) Reverse singly list  
+102) Detect cycle  
+103) Remove duplicates (sorted)  
+104) Merge two sorted lists  
+105) Middle of list  
+106) Nth from end  
+107) Delete node w/o head ptr  
+108) Reverse in groups of k  
+109) Detect & remove loop  
+110) Flatten multilevel list  
+111) Add two numbers (lists)  
+112) Intersection point of two lists  
+113) Remove Nth from end  
+114) Rotate by k  
+115) Copy list with random pointer  
+116) Palindrome list  
+117) Odd–Even split  
+118) Reverse alternate k nodes  
+119) Merge k sorted lists  
+120) Binary tree → DLL  
+121) Reverse recursively  
+122) Swap nodes in pairs  
+123) Delete nodes with greater value on right  
+124) Segregate even/odd nodes  
+125) Move last to front  
+126) Intersection of two sorted lists  
+127) Remove nodes having greater value on right  
+128) Sum of list numbers (big int)  
+129) Delete all occurrences of key  
+130) Add two numbers (carry handling)  
+131) Multiply numbers (lists)  
+132) Reverse nodes at even positions  
+133) Remove duplicates (unsorted)  
+134) Reverse in pairs of k (recursive)  
+135) Detect intersection (hash / 2-ptr)  
+136) DLL basics (insert/delete)  
+137) Circular LL basics  
+138) Split circular list  
+139) Sort a linked list (merge sort)  
+140) Reorder list (L0→Ln→L1…)  
+141) Partition list around x  
+142) Reverse sublist [m..n]  
+143) Flatten K sorted linked arrays  
+144) LRU cache via LL+map*  
+145) Skip list concept*  
+146) Pairwise swap by links  
+147) Remove loop length k  
+148) Rotate DLL  
+149) Clone complex LL (random) O(1) space  
+150) Add 1 to number represented by list  
+\* if not covered later.
+
+---
+
+## D) Stacks & Queues (151–200)
+151) Stack via array  
+152) Stack via list  
+153) Queue via array  
+154) Queue via list  
+155) Circular queue  
+156) Deque via array  
+157) Stack using two queues  
+158) Queue using two stacks  
+159) Next greater element  
+160) Next smaller element  
+161) Min stack (getMin O(1))  
+162) Largest rectangle in histogram  
+163) Evaluate postfix  
+164) Evaluate prefix  
+165) Infix → Postfix  
+166) Infix → Prefix  
+167) Balanced parentheses  
+168) Max of all subarrays size k  
+169) Sliding window maximum (deque)  
+170) LRU cache (stack/queue variants)  
+171) Sort stack via recursion  
+172) Celebrity problem (stack)  
+173) Stock span  
+174) Remove adjacent duplicates (stack)  
+175) Reverse stack via recursion  
+176) Redundant brackets  
+177) Two stacks in one array  
+178) Sort stack using extra stack  
+179) Decode string like `"3[a]2[bc]"`  
+180) Next greater frequency element  
+181) Largest rectangle (alt impl)  
+182) Stock buy/sell via stack  
+183) Evaluate division (graph/stack)  
+184) Valid multi-type brackets  
+185) k stacks in single array  
+186) Max rectangle in binary matrix  
+187) Sliding window max via deque (alt)  
+188) Histogram area O(n) (mono stack)  
+189) Trapping rain water (stack)  
+190) Stack with O(1) getMin (two-stack)  
+191) Stock span (revisit)  
+192) Remove k digits for smallest number  
+193) Decode nested expressions  
+194) Can array represent BST preorder (stack)  
+195) Count valid parentheses combinations  
+196) Longest valid parentheses  
+197) Min cost to evaluate expression (stack/DP)  
+198) Stack using single queue  
+199) Queue using circular array  
+200) Sliding window with deque (template)
+
+---
+
+## E) Trees (201–250)
+201) Build BT; inorder/preorder/postorder  
+202) Level order (BFS)  
+203) Reverse level order  
+204) Height of BT  
+205) Diameter of BT  
+206) LCA in BT  
+207) Check balanced  
+208) Check symmetric  
+209) Max path sum  
+210) All root-to-leaf paths  
+211) Count leaf nodes  
+212) Sorted array → BST  
+213) Serialize/deserialize BT  
+214) Zigzag level order  
+215) Identical trees  
+216) kth smallest/largest in BST  
+217) Morris inorder  
+218) Boundary traversal  
+219) Sum of all nodes  
+220) Count nodes  
+221) Subtree check  
+222) Optimized diameter  
+223) LCA in BST  
+224) Max width  
+225) All cousins of a node  
+226) Build from inorder + preorder  
+227) Build from inorder + postorder  
+228) Flatten BT to list  
+229) Next right pointers (perfect)  
+230) Connect same level (any)  
+231) Count nodes in complete BT (log²)  
+232) Max sum w/o adjacent (tree DP)  
+233) Sum at kth level  
+234) Diagonal traversal  
+235) Nodes at distance k from node  
+236) Check complete BT  
+237) # unique BSTs (Catalan)  
+238) BST from preorder  
+239) BST → sorted DLL  
+240) Morris preorder  
+241) Nodes at distance k from leaf  
+242) Flatten to preorder list  
+243) Sum between levels L..H  
+244) Level with max sum  
+245) Boundary anti-clockwise  
+246) Vertical order  
+247) Top view  
+248) Bottom view  
+249) Left view  
+250) Right view
+
+---
+
+## F) Graphs (251–300)
+251) Graph via list & matrix  
+252) DFS  
+253) BFS  
+254) Cycle in directed (DFS)  
+255) Cycle in undirected (DFS/DSU)  
+256) # connected components  
+257) SCCs (Kosaraju)  
+258) Shortest path unweighted (BFS)  
+259) Dijkstra  
+260) Bellman–Ford  
+261) Floyd–Warshall  
+262) Prim MST  
+263) Kruskal MST  
+264) Topo sort (Kahn & DFS)  
+265) Cycle detect via topo  
+266) Bipartite check  
+267) Number of islands (grid)  
+268) MST total weight  
+269) Shortest path in weighted DAG  
+270) Word ladder (BFS)  
+271) Count paths in DAG  
+272) Min edges to reach dest  
+273) Max flow (Ford–Fulkerson/Edmonds–Karp)  
+274) Negative cycle (Bellman–Ford)  
+275) Clone graph  
+276) Graph coloring  
+277) Hamiltonian cycle (backtrack)  
+278) Eulerian path/circuit  
+279) Shortest path with exactly k edges  
+280) Min steps to target (BFS)  
+281) MST from matrix  
+282) Reconstruct graph from edges  
+283) Course schedule (topo)  
+284) Rotten oranges (multi-source BFS)  
+285) Minimum height trees  
+286) Alien dictionary (topo)  
+287) Network delay time  
+288) Cheapest flights within K stops  
+289) # distinct islands  
+290) Count paths between vertices  
+291) BFS shortest path in weighted grid (0/1 BFS where apt)  
+292) DFS components in matrix  
+293) Cycle in directed weighted graph  
+294) Cycle in undirected weighted graph  
+295) Articulation points  
+296) Bridges  
+297) Traversal with matrix adj  
+298) Bipartite via DFS  
+299) Convert graph → tree (min ops)  
+300) 0–1 BFS shortest path
+
+---
+
+## G) Heaps / Priority Queue (301–320)
+301) Min heap  
+302) Max heap  
+303) Heapify array  
+304) Insert into heap  
+305) Delete from heap  
+306) k largest elements  
+307) k smallest elements  
+308) Running median (two heaps)  
+309) Merge k sorted arrays  
+310) Heap sort  
+311) kth largest via heap  
+312) kth smallest via heap  
+313) Max sum of k consecutive (heap alt)  
+314) Sliding window max via heap  
+315) Connect ropes min cost  
+316) Priority queue API  
+317) Top-k frequent elements  
+318) Rearrange chars no adjacent same  
+319) Task scheduler (cooldown)  
+320) Minimize sum of product pairs
+
+---
+
+## H) Hashing / HashMaps (321–350)
+321) Implement hashmap (chaining)  
+322) Frequency count  
+323) Two-sum  
+324) Subarray sum = k  
+325) Longest subarray sum 0  
+326) Longest substring with k uniques  
+327) Anagram check  
+328) # distinct elements  
+329) First non-repeating char  
+330) All pairs with sum  
+331) Find duplicates  
+332) Array intersection  
+333) Longest consecutive elements  
+334) Subarray sum divisible by k  
+335) Majority > n/2  
+336) Elements > n/3  
+337) Smallest window with all chars  
+338) Two-sum with multiplicity  
+339) Ransom note from magazine  
+340) Count anagram substrings  
+341) Longest substring ≤K distinct  
+342) Array pairs sum divisible by k  
+343) Pairs with XOR = K  
+344) Longest palindrome substring (hash aid)  
+345) Subarray with equal 0s & 1s  
+346) Max len subarray with 0/1/2 equal  
+347) Count subarrays with sum k  
+348) Find duplicate number (map way)  
+349) Frequency of all  
+350) First repeating element
+
+---
+
+## I) Dynamic Programming (351–400)
+351) Fibonacci (TD/BU)  
+352) Climbing stairs  
+353) Min cost path grid  
+354) LIS  
+355) Longest decreasing subsequence  
+356) LCS  
+357) Longest common substring  
+358) Edit distance  
+359) Min coins to amount  
+360) Coin change (# ways)  
+361) 0/1 knapsack  
+362) Fractional knapsack (note: greedy)  
+363) Subset sum decision  
+364) Count subsets with sum  
+365) Max sum increasing subseq  
+366) Max product subarray  
+367) Max sum rectangle 2D  
+368) Matrix chain mult  
+369) Palindrome partitioning  
+370) Min cuts for pal partitions  
+371) Count pal substrings  
+372) Egg dropping  
+373) Decode ways  
+374) Word break  
+375) Max sum non-adjacent  
+376) Paint fence  
+377) Max sum path in triangle  
+378) Boolean parenthesization  
+379) Min jumps to end  
+380) Count ways with jumps  
+381) Rod cutting  
+382) Longest bitonic subseq  
+383) Max sum divisible by k  
+384) Partition equal subset  
+385) Min deletions to palindrome  
+386) Min insertions to palindrome  
+387) Optimal game strategy (pick coins)  
+388) Palindromic subsequence count  
+389) Count all paths in matrix  
+390) Stock max profit with ≤k trades  
+391) Stock with cooldown  
+392) Stock with fee  
+393) Max sum path grid with obstacles  
+394) Distinct subsequences  
+395) Subset XOR DP  
+396) Max sum of non-adjacent nodes (tree DP)  
+397) Min edit ops (ins/del/rep)  
+398) Tree coloring ways (DP)  
+399) Max rectangle in binary matrix  
+400) Longest arithmetic progression
+
+---
+
+## J) Greedy (401–420)
+401) Activity selection  
+402) Fractional knapsack  
+403) Min coins (greedy set)  
+404) Job sequencing w/ deadlines  
+405) Huffman coding  
+406) Train platforms (min)  
+407) Gas station tour  
+408) Connect ropes min cost  
+409) Max meetings in a room  
+410) Min swaps to sort  
+411) MSIS (greedy variant)  
+412) Min sum absolute diff  
+413) Max sum path in two arrays  
+414) Task scheduling  
+415) Cover points with min intervals  
+416) Min jumps to end (greedy)  
+417) Largest number from array  
+418) Min coins for given denom  
+419) Fractional knapsack via PQ  
+420) Max activities by finish time
+
+---
+
+## K) Bit Manipulation (421–440)
+421) Power of 2  
+422) Count set bits  
+423) Total set bits 1..n  
+424) XOR 1..n  
+425) Missing number via XOR  
+426) Two non-repeating numbers  
+427) Single number (others twice)  
+428) Subsets via bitmask  
+429) Binary palindrome check  
+430) ×/÷ by 2 using shifts  
+431) Swap using XOR  
+432) Add w/o +/−  
+433) Check ith bit  
+434) Set ith bit  
+435) Clear ith bit  
+436) Toggle ith bit  
+437) Count trailing zeros  
+438) Power of 4/8 checks  
+439) All subsets (bit DP template)  
+440) Missing & repeating using bits
+
+---
+
+## L) System Design – Coding / Practical (441–460)
+441) URL shortener  
+442) Chat app  
+443) File storage (Drive-like)  
+444) Online bookstore  
+445) Reco system (collab/content)  
+446) API rate limiter  
+447) Parking lot  
+448) News feed  
+449) Ticket booking  
+450) Leaderboard  
+451) Notes app  
+452) Search autocomplete  
+453) Calendar  
+454) Notification system  
+455) Multiplayer lobby  
+456) Video streaming  
+457) Online exam  
+458) Ride sharing  
+459) Stock trading  
+460) Job scheduling
+
+---
+
+## M) SQL / Python / JS Coding (461–480)
+461) SQL: 2nd highest salary  
+462) SQL: duplicate rows  
+463) SQL: missing numbers in sequence  
+464) SQL: running/cumulative sum  
+465) SQL: max salary per department  
+466) SQL: customers with no orders  
+467) SQL: intersection of two tables  
+468) Py: reverse string  
+469) Py: word frequency  
+470) Py: stack via list  
+471) Py: queue via deque  
+472) Py: factorial recursion  
+473) Py: Fibonacci  
+474) Py: max/min in list  
+475) Py: remove duplicates  
+476) Py: flatten nested list  
+477) Py: merge two sorted lists  
+478) Py: longest substring no repeat  
+479) JS: debounce  
+480) JS: throttle
+
+---
+
+## N) Competitive / Misc (481–500+)
+481) Sliding window maximum  
+482) Sliding window minimum  
+483) Max subarray (Kadane)  
+484) Max product subarray  
+485) Min window substring  
+486) Largest rectangle in histogram  
+487) Trapping rain water  
+488) Next permutation  
+489) Previous permutation  
+490) Rotate matrix 90°  
+491) Spiral traversal  
+492) Search in rotated sorted  
+493) Peak element  
+494) Median of two sorted arrays  
+495) Merge intervals  
+496) Insert interval  
+497) Train platforms (revisit)  
+498) Max length chain of pairs  
+499) Longest consecutive sequence  
+500) # ways to reach target (combinatorics)
+
+---
+
+### Want this as a planner?
+I can export to **CSV/Notion**, a **PDF checklist**, or a **30-day plan** with daily sets (mix of patterns & difficulties). Tell me your format and I’ll generate it. 

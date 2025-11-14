@@ -1,0 +1,261 @@
+# MySQL Interview Questions & Programming Tasks (150+)
+
+## 1) Fundamentals & Basics
+- What is MySQL and where is it used?
+- SQL vs MySQL: language vs database server.
+- MySQL vs PostgreSQL vs MongoDB: strengths and trade-offs.
+- What is a relational database and a relation (table)?
+- Primary key: purpose, uniqueness, and best practices.
+- Foreign key: referential integrity and cascading actions.
+- Constraints in MySQL: NOT NULL, UNIQUE, CHECK, DEFAULT, FK.
+- CHAR vs VARCHAR: storage, padding, performance.
+- INT vs BIGINT vs DECIMAL: ranges and precision.
+- DATE vs DATETIME vs TIMESTAMP: timezone, storage, defaults.
+- ENUM vs SET: pros/cons and when to avoid.
+- NULL semantics in MySQL; comparisons and pitfalls.
+- MySQL storage engines overview (InnoDB, MyISAM, MEMORY).
+- MySQL editions: Community vs Enterprise features.
+- ANSI SQL vs MySQL dialect differences.
+
+## 2) Database & Table Management
+- Create a database; charset/collation choices.
+- Drop a database; safety and safeguards.
+- Create a table with constraints (PK, FK, UNIQUE).
+- `CREATE TABLE` vs `CREATE TABLE IF NOT EXISTS`.
+- Drop a table; `DROP` vs `TRUNCATE`.
+- Rename a table (`RENAME TABLE`).
+- Add/modify/drop columns with `ALTER TABLE`.
+- Add/modify/drop constraints and defaults.
+- Index creation syntax; naming conventions.
+- Unique vs primary vs composite keys.
+- View table structure: `DESCRIBE`, `SHOW COLUMNS`, `SHOW CREATE TABLE`.
+- Choose appropriate data types for size and performance.
+- Auto-increment columns; gaps and resets.
+- Collation/charset at DB/table/column levels.
+- Temporary tables and their lifetime.
+
+## 3) SQL Queries – Basic
+- `SELECT` basics; projection vs selection.
+- `SELECT *` vs explicit column list.
+- Filtering with `WHERE`.
+- Sorting with `ORDER BY`; multi-column ordering.
+- `ASC` vs `DESC` and `NULLS LAST` patterns.
+- `LIMIT` and `OFFSET` for pagination.
+- `DISTINCT` and deduplication patterns.
+- Pattern matching with `LIKE` and wildcards.
+- `IN`, `BETWEEN`, `IS NULL` / `IS NOT NULL`.
+- Logical operators `AND`, `OR`, `NOT`.
+- Aliases for columns and tables (`AS`).
+- Computed columns in `SELECT`.
+- Simple conditional logic with `IF()` and `CASE`.
+- Safe comparisons with `COALESCE`/`IFNULL`.
+- Handling date filters with functions (range scans).
+
+## 4) SQL Queries – Advanced
+- Aggregate functions: `COUNT`, `SUM`, `AVG`, `MIN`, `MAX`.
+- `GROUP BY` basics and functional dependencies.
+- Filtering groups with `HAVING` vs `WHERE`.
+- JOINs: INNER, LEFT, RIGHT, FULL (workarounds).
+- Self-joins and aliasing.
+- CROSS JOIN and Cartesian products.
+- Subqueries: scalar, row, `IN`, `EXISTS`.
+- `EXISTS` vs `IN`: performance considerations.
+- `UNION` vs `UNION ALL`.
+- Correlated subqueries: use cases and costs.
+- Window functions (8.0+): `OVER()`, `ROW_NUMBER`, `RANK`, `LAG`, `LEAD`.
+- Common Table Expressions (CTEs) and recursive CTEs (8.0+).
+- Pivoting/unpivoting patterns in MySQL.
+- Filtering top-N per group patterns.
+- De-duplicating rows with window functions.
+
+## 5) SQL Functions
+- String: `CONCAT`, `SUBSTRING`, `LEFT/RIGHT`, `LENGTH`, `REPLACE`.
+- String cleanup: `TRIM`, `LTRIM`, `RTRIM`, `UPPER`, `LOWER`.
+- Numeric: `ROUND`, `CEIL`, `FLOOR`, `MOD`, `ABS`.
+- Date/time: `NOW()`, `CURDATE()`, `DATE_ADD`, `DATE_SUB`, `DATEDIFF`.
+- Extract parts: `YEAR`, `MONTH`, `DAY`, `HOUR`, `MINUTE`, `SECOND`.
+- Control flow: `IF`, `CASE WHEN`, `NULLIF`.
+- Conversion: `CAST`, `CONVERT`, `STR_TO_DATE`, `DATE_FORMAT`.
+- NULL handling: `IFNULL`, `COALESCE`.
+- `GROUP_CONCAT` for list aggregation; separators/limits.
+- Randomness: `RAND()`; sampling rows.
+- Timezone handling and `CURRENT_TIMESTAMP`.
+- JSON functions (8.0+): `JSON_EXTRACT`, `JSON_SET`, `JSON_CONTAINS`.
+- Regular expressions: `REGEXP_LIKE`, `REGEXP_REPLACE` (8.0+).
+- Full-text functions with `MATCH ... AGAINST`.
+- Geospatial functions (GIS) overview.
+
+## 6) Indexing & Optimization
+- What is an index and B+-tree basics.
+- Types: primary, secondary, unique, composite, full-text, spatial.
+- Create/drop indexes; inline vs `ALTER TABLE`.
+- How indexes speed reads; cardinality and selectivity.
+- When **not** to index (low selectivity, tiny tables, heavy writes).
+- Covering indexes and `EXPLAIN` plans.
+- Read patterns: range scans, ref lookups, filesorts.
+- Optimize `SELECT` queries: sargability and predicates.
+- Optimize JOINs: join order, join conditions, indexes on FK/PK.
+- Use `LIMIT` strategically to cap work.
+- Query cache (legacy) vs app-level caching; 8.0 deprecation.
+- `ANALYZE TABLE`, `OPTIMIZE TABLE`, statistics.
+- Partitioning and pruning for large tables.
+- InnoDB internals: clustered index, secondary index pointers.
+- Histogram statistics (8.0+) and optimizer hints.
+
+## 7) Transactions & ACID
+- Transactions: atomic units of work; `START/BEGIN`.
+- ACID properties: Atomicity, Consistency, Isolation, Durability.
+- `COMMIT` vs `ROLLBACK`.
+- AUTOCOMMIT ON/OFF and implicit transactions.
+- InnoDB vs MyISAM: transactions, FKs, crash safety.
+- Deadlocks: detection, prevention, retry strategies.
+- Isolation levels: READ UNCOMMITTED, READ COMMITTED, REPEATABLE READ (default), SERIALIZABLE.
+- Phenomena: dirty/non-repeatable/phantom reads; gap locks.
+- Row/table locks; `SELECT ... FOR UPDATE` and `LOCK IN SHARE MODE`.
+- Long transactions and undo/redo log impact.
+- Idempotency and at-least-once patterns.
+- Savepoints for partial rollbacks.
+- Binlog formats (ROW/STATEMENT/MIXED) and consistency.
+- Durable settings: `innodb_flush_log_at_trx_commit`.
+- Autoincrement and transaction interplay.
+
+## 8) Stored Procedures & Functions
+- Procedure vs function: differences and use cases.
+- Create a stored procedure; delimiter issues.
+- Invoke procedures with `CALL`.
+- Create a stored function; return types and determinism.
+- Parameters: `IN`, `OUT`, `INOUT`.
+- Flow control: `IF`, `CASE`, loops (`LOOP`, `WHILE`, `REPEAT`).
+- Error handling with `DECLARE ... HANDLER`.
+- Returning result sets from procedures.
+- Cursors: declare, open, fetch, close.
+- SQL security definer vs invoker; `SQL SECURITY`.
+- Managing routines: `SHOW CREATE PROCEDURE/FUNCTION`.
+- Drop/alter routines and versioning.
+- Performance considerations of stored code.
+- Using routines for auditing/validation.
+- Deterministic vs nondeterministic functions.
+
+## 9) Triggers & Events
+- What is a trigger and when to use it.
+- Trigger types: BEFORE/AFTER INSERT/UPDATE/DELETE.
+- Create a trigger; `NEW` and `OLD` pseudo-rows.
+- Drop a trigger; one trigger per timing/event limit.
+- Use cases: auditing, denormalized counters, validation.
+- Scheduled events with the Event Scheduler.
+- Create/drop events; one-off vs recurring schedules.
+- Events vs cron vs app schedulers.
+- Triggers vs procedures: invocation differences.
+- Pitfalls: recursion, performance, side effects.
+
+## 10) Views & (Pseudo) Materialized Views
+- What is a view and common use cases.
+- Create a view; `ALGORITHM` (MERGE/TEMPTABLE) implications.
+- Drop/alter views; `WITH CHECK OPTION`.
+- Updatable views: rules and limitations.
+- View vs table: storage, performance, security.
+- Temporary vs permanent views (conceptual).
+- Security via views: column/row exposure.
+- “Indexed views” in MySQL (not supported like SQL Server); alternatives.
+- Joining views with tables; optimizer merge.
+- Performance impact and diagnostics.
+
+## 11) Security & User Management
+- Create a user (`CREATE USER`) with host patterns.
+- Grant privileges (`GRANT`) and revoke (`REVOKE`).
+- Privilege scopes: global, DB, table, column, routine.
+- Set/reset passwords; password policies and validation plugin.
+- List users and their grants (`mysql.user`, `SHOW GRANTS`).
+- Prevent SQL injection: prepared statements and escaping.
+- Roles vs users; `CREATE ROLE`, `GRANT ROLE` (8.0+).
+- Restrict access to specific schemas/tables/columns.
+- Enable SSL/TLS for connections; require secure transport.
+- Audit logging: options and plugins; GDPR considerations.
+- Least privilege and rotation practices.
+- Secure configuration (bind-address, local-only).
+- Data masking/redaction strategies.
+- Secrets management outside code (env/VAULT).
+- Network controls and firewalling.
+
+## 12) Backup & Restore
+- Logical backups with `mysqldump`; pros/cons.
+- Restore from `mysqldump`; order and constraints.
+- Incremental backups: binlog-based strategies.
+- Backup specific tables/schemas.
+- Include routines, triggers, events in dumps.
+- Restore a single table from a dump (sed/awk or separate dumps).
+- Export/import CSV/JSON with `SELECT ... INTO OUTFILE` and `LOAD DATA`.
+- Point-in-time recovery with binary logs.
+- Automate backups (cron/systemd) and retention policies.
+- Logical vs physical backups (MySQL Enterprise Backup/Percona XtraBackup).
+- Consistent snapshots with `FLUSH TABLES WITH READ LOCK`/`LOCK INSTANCE`.
+- Testing restores and DR drills.
+- Hot vs cold backups; downtime trade-offs.
+- Compression and encryption of backups.
+- Cross-version restore considerations.
+
+## 13) Performance & Tuning
+- Analyze slow queries with slow query log.
+- Use `EXPLAIN`/`EXPLAIN ANALYZE` to understand plans.
+- Server performance metrics: CPU, IO, threads, waits.
+- Buffer/cache sizing (InnoDB buffer pool).
+- Handling large datasets; partitioning/sharding strategies.
+- Optimizing JOINs with proper indexes and join order.
+- Horizontal vs vertical scaling.
+- Tuning InnoDB parameters (log file size, flush, io capacity).
+- Connection handling and thread pool tuning.
+- Temporary tables (in-memory vs on-disk) and spills.
+- Query rewrite and optimizer hints.
+- Prepared statements and plan stability.
+- Eliminating functions on indexed columns (sargability).
+- Avoiding SELECT N+1 patterns.
+- Measuring/regressing performance over versions.
+
+## 14) Replication & High Availability
+- What is replication and why use it.
+- Replication types: async, semisync; master-slave/master-master.
+- GTID vs file/position based replication.
+- Initializing replicas: dump vs clone plugin.
+- Monitor replication: `SHOW SLAVE/REPLICA STATUS`.
+- Handling replication lag; read scaling implications.
+- Clustering options: InnoDB Cluster/Group Replication, Galera.
+- Replication vs clustering: consistency and failover.
+- Read/write splitting patterns and proxies (ProxySQL, HAProxy).
+- Automated failover; orchestrator tools.
+- Backups in replicated environments; consistent snapshots.
+- Filtering replicated databases/tables.
+- Conflict resolution in multi-primary setups.
+- Delayed replicas for safety.
+- Upgrades with minimal downtime using replicas.
+
+## 15) Practical SQL / Tasks
+- Design a simple e-commerce schema (users, products, orders, order_items).
+- Insert sample data with valid FKs and constraints.
+- Write `SELECT` queries with `WHERE`, `ORDER BY`, `LIMIT`.
+- JOIN products with orders to compute revenue.
+- Aggregate by day/product with `GROUP BY`/`HAVING`.
+- Top-N products by revenue with subqueries/CTEs.
+- Implement an order placement transaction (stock/reserve/commit).
+- Stored procedure to add a new user with validation.
+- Trigger to audit updates on `orders` (old→new values).
+- View for customer order summary with totals.
+- Optimize a slow query by adding a composite index.
+- Query to find the customer with the highest lifetime value.
+- Full backup with `mysqldump`; restore to a fresh instance.
+- Restore a single table from a dump into a temp schema.
+- Create MySQL users/roles for app and read-only access.
+- Handle `NULL` and default values correctly in inserts/updates.
+- Implement pagination with `LIMIT/OFFSET` and keyset pagination.
+- Use `UNION` vs `UNION ALL` in reporting.
+- Bulk insert large CSVs with `LOAD DATA INFILE`.
+- Delete duplicate rows while retaining the latest by timestamp.
+- Generate monthly cohort retention report (joins + windows).
+- Compute rolling 7-day metrics using window functions.
+- Build a materialized summary table with an event scheduler.
+- Implement soft-delete with `deleted_at` and filtered unique keys.
+- Add partial indexes via functional expressions (8.0+ virtual columns).
+- Enforce data integrity with `CHECK` constraints (8.0+).
+- Implement row-level security with views + DEFINER + predicates.
+- Partition a large table by range/list and test pruning.
+- Measure and compare query plans before/after an index.
+

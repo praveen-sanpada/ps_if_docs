@@ -1,0 +1,293 @@
+# Python Web Frameworks: Flask, Django, FastAPI — 150+ Questions
+
+## 1) General Web Framework Concepts
+- What is a web framework and why use one?
+- How do Flask, Django, and FastAPI differ (philosophy, features, ecosystem)?
+- What are MVC and MVT patterns? Map them to each framework.
+- What is routing? Static vs dynamic routes.
+- Synchronous vs asynchronous frameworks: trade-offs and use cases.
+- What are WSGI and ASGI? Which frameworks use which?
+- High-level request–response cycle in Flask/Django/FastAPI.
+- What is middleware? Common cross-cutting concerns handled by middleware.
+- Server-side vs client-side rendering; SSR vs CSR vs hybrid.
+- Sessions and cookies: how they work and security considerations.
+- What is a blueprint/app factory (Flask) vs app/project (Django) vs router (FastAPI)?
+- Environment configuration and 12-factor app principles.
+- Templating engines (Jinja2, Django Templates) vs frontend SPAs.
+- Validation at the edge vs in business layer (pydantic/DRF serializers/forms).
+- CORS and CSRF: differences and handling strategies.
+
+## 2) Flask — Basics
+- What is Flask? Why is it called a microframework?
+- Key differences between Flask and Django.
+- Installing Flask and setting up a virtual environment.
+- Creating and running a basic Flask application.
+- The `@app.route()` decorator and methods.
+- Handling GET and POST requests; `request.args` vs `request.form`.
+- Passing URL/path parameters and type converters.
+- Handling query parameters (`request.args`) and headers.
+- Returning JSON responses (`jsonify`); custom status codes.
+- Using templates with Jinja2; folder structure.
+- Passing data to templates; `render_template` and context.
+- Serving static files (CSS/JS/images).
+- URL building with `url_for`; generating redirects.
+- Handling errors (404, 500) with `errorhandler`.
+- Handling HTML forms; CSRF basics.
+- Connecting to databases (SQLite/MySQL/PostgreSQL).
+- Using SQLAlchemy with Flask; session scope.
+- Database migrations with Flask-Migrate/Alembic.
+
+## 3) Flask — Advanced
+- Sessions in Flask (signed cookies, server-side stores).
+- Authentication with Flask-Login; user loader and `current_user`.
+- Role-based authorization (decorators, permission checks).
+- Blueprints for modular applications; application factory pattern.
+- Building REST APIs (Flask or Flask-RESTful/Flask-Smorest).
+- Handling file uploads (limits, allowed types, storage).
+- Sending emails (Flask-Mail/SMTP).
+- JWT authentication (Flask-JWT-Extended).
+- API versioning strategies.
+- Rate limiting (Flask-Limiter).
+- Caching (Flask-Caching; Redis backend) and cache keys.
+- Structured logging and request IDs.
+- Deploying Flask (uWSGI/Gunicorn + Nginx, Docker, Heroku/AWS).
+- Unit/integration tests with pytest + Flask test client.
+- Background tasks with Celery + Redis (or RQ).
+
+## 4) Django — Basics
+- What is Django? Batteries-included philosophy.
+- Django vs Flask differences and when to choose each.
+- Installing Django; creating a project with `startproject`.
+- Running the dev server.
+- What is a Django app? Project vs app structure.
+- URL patterns and `path/re_path` configuration.
+- Views: function-based vs class-based; common CBVs.
+- Rendering templates; template context and loaders.
+- Template tags and filters; custom tags.
+- Serving static files in dev and prod.
+- Handling media uploads and storage backends.
+- Handling GET and POST in views.
+- Redirects and reverse URL resolution.
+
+## 5) Django — Database & ORM
+- Defining models and fields (CharField, IntegerField, etc.).
+- Migrations workflow (`makemigrations`, `migrate`).
+- Creating a superuser and using the admin.
+- Querying with the ORM: `get`, `filter`, `exclude`, `order_by`.
+- `get()` vs `filter()` differences and exceptions.
+- Performance optimizations: `select_related` and `prefetch_related`.
+- Relationships: ManyToMany, OneToMany (FK), OneToOne.
+- Custom model methods and querysets/managers.
+- Constraints/validators; unique, unique_together, CheckConstraint.
+- Transactions and `atomic` context manager.
+
+## 6) Django — Forms & Authentication
+- Creating forms; Form vs ModelForm.
+- Validation flow (`is_valid`, `clean`, field validators).
+- Authentication system: login, logout, signup.
+- Password hashing and password validators.
+- Email verification flows (tokens, signed URLs).
+- Role-based authorization: permissions and groups.
+- Sessions in Django; session backends.
+- Messages framework for user feedback.
+- CSRF protection; tokens in forms and AJAX.
+
+## 7) Django — Advanced
+- Django REST Framework (DRF) basics.
+- Serializer vs ModelSerializer; validation.
+- JWT authentication in DRF; token lifetimes.
+- Token vs session auth; where each fits.
+- Pagination (page, limit/offset, cursor) in DRF.
+- API versioning; namespacing and routers.
+- Filtering and searching (django-filter, search filters).
+- Throttling strategies in DRF.
+- Caching with Redis/Memcached; per-view and template caches.
+- Signals (pre_save/post_save); pros/cons.
+- Celery integration for background tasks.
+- Logging configuration; structuring logs.
+- Testing views/models/serializers.
+- Deploying Django (Gunicorn, Nginx, Docker, cloud).
+- Handling large file uploads and streaming responses.
+
+## 8) FastAPI — Basics
+- What is FastAPI? Why is it fast (Starlette + Pydantic).
+- Differences vs Flask/Django; async-first design.
+- Installing FastAPI and Uvicorn.
+- Creating a basic FastAPI app; path operations.
+- Defining GET/POST endpoints; multiple methods for same path.
+- Request/response models with Pydantic; validation.
+- Handling query parameters and defaults.
+- Handling path parameters and type validation.
+- Custom response classes; headers and cookies.
+- Dependency injection system; scopes and overrides.
+- Background tasks (`BackgroundTasks`).
+- Writing middleware in FastAPI.
+- Enabling CORS middleware.
+- Auto-generated OpenAPI/Swagger and ReDoc.
+
+## 9) FastAPI — Database & Async
+- Connecting to databases (SQLAlchemy, async SQLAlchemy, Tortoise ORM).
+- Declaring SQLAlchemy models vs Pydantic schemas.
+- CRUD patterns with sync vs async engines.
+- Async DB queries and session lifecycle.
+- Transactions in async contexts.
+- Database migrations with Alembic.
+- Handling large datasets with pagination/streaming.
+- Exception handling and custom handlers.
+- Global error formats and problem+json style responses.
+- Startup/shutdown events for resources.
+
+## 10) FastAPI — Security & Authentication
+- JWT authentication: access/refresh flows.
+- OAuth2 (password flow, AuthorizationCode) in FastAPI.
+- Role-based authorization with dependencies.
+- Password hashing (bcrypt/argon2) and verification.
+- Validating/rotating tokens; blacklists.
+- Securing endpoints with scopes.
+- API throttling strategies (rate limit middleware).
+- HTTPS/TLS termination and proxy headers.
+- API versioning approaches in FastAPI.
+- CORS vs CSRF in APIs; when CSRF applies.
+
+## 11) Templates, Frontend & Response Handling
+- Rendering HTML templates (Jinja2) in Flask/Django/FastAPI.
+- Serving static and media files (per framework).
+- Handling file uploads and downloads; streaming large files.
+- Returning JSON responses; content negotiation.
+- Setting custom HTTP status codes.
+- Redirects and URL building.
+- Setting cookies in responses; security flags.
+- Reading cookies from requests.
+- WebSockets implementations (FastAPI, Django Channels).
+- Server-Sent Events (SSE) basics and use cases.
+
+## 12) Testing & Debugging
+- Writing unit tests in Flask/Django/FastAPI.
+- Testing API endpoints and response schemas.
+- Using pytest for web apps; fixtures and parametrization.
+- Mocking databases and external services.
+- FastAPI `TestClient` basics.
+- Django `TestCase`, `Client`, and factories.
+- Testing background tasks (Celery workers).
+- Testing authentication and permission rules.
+- Debugging techniques; framework debug toolbars.
+- Using logging effectively for debugging.
+
+## 13) Deployment & DevOps
+- Containerizing Flask/Django/FastAPI with Docker.
+- Docker Compose for multi-service stacks (DB, cache, queue).
+- Deploying on Heroku/Render.
+- Deploying on AWS (EC2, ECS/Fargate, Lambda) and Azure/GCP.
+- Configuring Nginx + Gunicorn/Uvicorn workers.
+- Enabling HTTPS (Let’s Encrypt, ALB/ingress).
+- Managing environment variables and secrets.
+- CI/CD pipelines (GitHub Actions, GitLab CI, Jenkins).
+- Monitoring apps (Prometheus/Grafana) and APM (OpenTelemetry).
+- Health checks, readiness/liveness probes.
+
+## 14) Performance & Scalability
+- Caching strategies (Redis, Memcached); cache-aside.
+- High concurrency with async (FastAPI) vs sync (WSGI).
+- Optimizing database queries; N+1 avoidance.
+- Pagination patterns (offset, cursor) and limits.
+- Rate limiting per user/IP/key.
+- Connection pooling for DB/HTTP clients.
+- Optimizing static file serving (CDN, headers).
+- Compression (gzip/brotli) and ETags.
+- Background workers for heavy tasks (Celery/RQ).
+- Horizontal vs vertical scaling; process counts and threads.
+
+## 15) Security
+- Preventing SQL Injection (parameterization/ORM).
+- Preventing XSS (escaping, CSP).
+- Preventing CSRF (when applicable) across frameworks.
+- Enforcing HTTPS; HSTS and secure cookies.
+- Secure password storage (bcrypt/argon2 + pepper/salt).
+- JWT/OAuth2 pitfalls (expiry, rotation, scopes).
+- Input validation (pydantic/DRF serializers/forms).
+- Restricting file uploads (type/size/scan).
+- Logging security events and audit trails.
+- Securing API keys/secrets and rotating credentials.
+
+## 16) Advanced / Bonus Questions
+- Performance differences: Flask vs Django vs FastAPI (typical bottlenecks).
+- Sync vs async frameworks: when to choose which.
+- Implementing WebSockets in FastAPI; alternatives in Flask.
+- Async views in Django 4+; mixing sync and async safely.
+- Streaming large files; range requests and chunking.
+- Implementing GraphQL (Graphene, Strawberry, Ariadne).
+- Multi-tenancy patterns (schema per tenant vs discriminator).
+- API versioning strategies (URI, header, content type).
+- Event-driven architectures; using message queues (RabbitMQ/Kafka).
+- Integrating external APIs robustly (timeouts, retries, backoff).
+- Task queues (Celery + Redis/RabbitMQ) patterns and pitfalls.
+- Real-time notifications via WebSockets/SSE.
+- File chunk uploads and resumable uploads.
+- Per-user/IP rate limiting and abuse prevention.
+- Transaction rollback strategies (sagas, outbox pattern).
+- Async DB sessions and lifespan (FastAPI).
+- Caching strategies (Redis TTLs, cache busting).
+- Performance monitoring and tracing across services.
+- Distributed logging and correlation IDs.
+- API documentation best practices (OpenAPI/Swagger).
+
+---
+
+# Practical Tasks (Pick Any Framework Where Appropriate)
+
+## A) Flask Practical Tasks
+- Create a basic Flask app with health and info routes.
+- Build a CRUD REST API with SQLAlchemy + Flask-Migrate.
+- Implement JWT authentication with refresh tokens.
+- Add role-based access control decorators.
+- File upload endpoint with validation and storage.
+- Email verification flow with signed tokens.
+- Rate limiting with Flask-Limiter and Redis.
+- Response caching with Flask-Caching.
+- Background jobs with Celery (send email/report).
+- Structured logging with request IDs and JSON logs.
+- Pagination/filtering/sorting on list endpoints.
+- Graceful shutdown and cleanup handlers.
+- Blueprints + app factory modularization.
+- OpenAPI docs via Flask-Smorest or apispec.
+
+## B) Django Practical Tasks
+- Start a Django project with one app and admin customization.
+- Build a blog CRUD with Django ORM and templates.
+- Implement authentication (login/signup/logout) and permissions.
+- Media uploads with validators and custom storage.
+- DRF API for the same models; JWT authentication.
+- Cursor pagination and filtering in DRF.
+- Caching per-view and low-level cache API.
+- Celery tasks to generate reports and email users.
+- Signals to react to model changes (send notifications).
+- Write unit tests for models, views, serializers.
+- Configure logging and error emails to admins.
+- Deploy with Gunicorn + Nginx + Docker Compose.
+
+## C) FastAPI Practical Tasks
+- Create a FastAPI app with CRUD endpoints and Pydantic models.
+- Implement JWT auth with access/refresh and token rotation.
+- Role/scopes via dependency injection.
+- Async SQLAlchemy with Alembic migrations.
+- Background tasks to generate CSV and email links.
+- Streaming large CSV/NDJSON responses.
+- Custom exception handlers and error schema.
+- Rate limiting middleware and per-user quotas.
+- CORS configuration for SPA frontend.
+- OpenAPI customization and tags; ReDoc tweaks.
+- WebSocket chat endpoint with heartbeats.
+
+## D) Cross-Framework Practical Tasks
+- File chunked upload + resumable download.
+- SSE endpoint for live server metrics.
+- Multi-tenant routing (subdomain/path) with tenant scoping.
+- Request tracing with OpenTelemetry across services.
+- Feature flags via headers/env; canary releases.
+- API gateway proxy with timeouts/retries/circuit breaker.
+- Redis cache-aside with cache keys and invalidation.
+- CI/CD pipeline with tests, lint, type checks, and deploy.
+- Health/readiness endpoints for K8s; graceful shutdown.
+- Rate-aware backoff for third-party API calls.
+
+---

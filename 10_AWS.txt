@@ -1,0 +1,285 @@
+# AWS Interview Questions & Practical Tasks (150+)
+
+## 1) AWS Fundamentals
+- What is AWS and where is it used?
+- Key benefits of AWS: scalability, elasticity, pay-as-you-go, global reach.
+- Explain AWS Global Infrastructure: Regions, AZs, Local Zones, Wavelength, Outposts.
+- Regions vs Availability Zones: fault isolation, latency, data residency.
+- Main AWS service categories: Compute, Storage, Database, Networking, Security, Analytics, AI/ML, DevOps, Serverless, Containers.
+- IaaS vs PaaS vs SaaS in AWS context (EC2/EKS vs Elastic Beanstalk vs SaaS offerings).
+- AWS Free Tier types: always free, 12-month free, trials.
+- Shared Responsibility Model: customer vs AWS responsibilities with examples.
+- Pricing models: On-Demand, Reserved Instances/Savings Plans, Spot, Dedicated Hosts.
+- Organizations and Accounts: multi-account strategy, SCPs, consolidated billing.
+- Well-Architected Framework: pillars and practical checkpoints.
+- AWS Support plans: Basic, Developer, Business, Enterprise.
+- Service quotas (limits) and how to request increases.
+- Global vs regional services examples.
+- Tagging strategies and cost allocation tags.
+
+## 2) EC2 (Elastic Compute Cloud)
+- What is EC2 and common use cases?
+- EC2 vs Lambda: serverful vs serverless.
+- Instance families and types: general, compute, memory, storage, accelerated.
+- Launching an EC2 instance: AMI, instance type, key pair, SG, subnet, EBS.
+- AMI: what it is, create, copy, share, marketplace.
+- EBS-backed vs instance store: persistence and data loss scenarios.
+- Connect via SSH/Session Manager; key pairs and permissions.
+- Security Groups vs NACLs for EC2 access control.
+- Stop, start, reboot, terminate semantics; data persistence impacts.
+- Elastic IPs: allocation, association, cost considerations.
+- EC2 user data and cloud-init for bootstrap.
+- Placement groups: cluster, spread, partition.
+- EBS volumes: types (gp3, io2, st1, sc1), performance tuning, snapshots.
+- EC2 Auto Recovery and status checks.
+- Spot Instances: use cases, interruptions, capacity-optimized allocation.
+
+## 3) S3 (Simple Storage Service)
+- What is S3, buckets and objects terminology.
+- Storage classes: Standard, IA, One Zone-IA, Intelligent-Tiering, Glacier Instant/ Flexible/ Deep Archive.
+- Versioning: enabling, suspend vs delete markers, MFA-Delete.
+- Lifecycle policies: transitions, expirations, abort incomplete MPU.
+- Static website hosting on S3 and typical gotchas.
+- Public vs private access; Block Public Access settings.
+- Encryption options: SSE-S3, SSE-KMS, SSE-C, client-side; KMS key policies.
+- Bucket policies vs IAM policies; resource vs identity-based.
+- S3 Access Points and VPC endpoints.
+- S3 multipart upload; performance and parallelism.
+- S3 Replication: CRR/SRR, replication time control, delete marker handling.
+- S3 Object Lock and compliance (governance vs compliance mode).
+- Event notifications to SNS/SQS/Lambda.
+- S3 Select and Glacier Select.
+- S3 requester pays and cost optimization patterns.
+
+## 4) IAM (Identity and Access Management)
+- What is IAM and why it matters.
+- Users, Groups, Roles: differences and best practices (use roles).
+- Policies: JSON structure, effects, actions, resources, conditions.
+- Inline vs Managed policies; AWS vs Customer managed.
+- Creating programmatic users and access keys (least privilege).
+- Roles and trust policies: STS AssumeRole, cross-account.
+- Resource-based vs identity-based policies.
+- MFA enablement and enforcement.
+- Temporary security credentials: STS, federation, SSO.
+- Permission boundaries, SCPs (Organizations), session policies.
+- Access Advisor and policy simulator.
+- Credential rotation and access analyzer.
+- Service-linked roles and when they appear.
+
+## 5) VPC (Virtual Private Cloud)
+- What is a VPC and its components.
+- Default VPC vs custom VPC.
+- Subnets: public vs private; route table associations.
+- Internet Gateway (IGW) vs NAT Gateway/Instance.
+- Route Tables: routes, targets, blackhole routes.
+- Security Groups vs NACLs: stateful vs stateless.
+- VPC Peering vs Transit Gateway vs PrivateLink.
+- VPC endpoints: interface vs gateway endpoints.
+- DHCP options, DNS hostnames, DNS resolution.
+- Multi-AZ design and high availability patterns.
+- Egress controls and centralized NAT (egress VPC).
+- Traffic mirroring and VPC Flow Logs.
+- IPv4 vs IPv6 addressing patterns.
+- VPC Lattice basics.
+
+## 6) Databases in AWS
+- RDS overview; supported engines (MySQL, Postgres, MariaDB, Oracle, SQL Server).
+- Multi-AZ vs Read Replicas in RDS; automated backups and snapshots.
+- Performance Insights and parameter groups.
+- Aurora vs RDS: architecture, Serverless, Global Database.
+- DynamoDB overview: key-value/NoSQL, partitions, hot keys.
+- DynamoDB capacity modes: provisioned vs on-demand; autoscaling.
+- DynamoDB indexes: GSI vs LSI; consistency models.
+- DynamoDB Streams and Lambda triggers.
+- Caching with ElastiCache (Redis/Memcached).
+- Redshift for analytics; RA3, Spectrum, concurrency scaling.
+- DocumentDB and key differences from MongoDB.
+- Neptune for graph workloads.
+- DMS (Database Migration Service) and SCT.
+
+## 7) Lambda & Serverless
+- What is AWS Lambda and pricing model (invocations, GB-sec).
+- Lambda vs EC2; scaling and cold starts.
+- Triggers/integrations: S3, API Gateway, EventBridge, DynamoDB Streams, Kinesis, SQS.
+- Execution role, environment variables, layers, extensions.
+- Concurrency: reserved, provisioned; throttling behavior, retries.
+- Packaging: container images vs zip; ephemeral `/tmp`.
+- VPC-enabled Lambdas and ENI management.
+- Observability: CloudWatch Logs/metrics, X-Ray tracing.
+- Async vs sync invocation; DLQ and on-failure destinations.
+- Step Functions orchestration (Standard vs Express).
+
+## 8) API Gateway
+- What is API Gateway; REST API vs HTTP API vs WebSocket.
+- Lambda proxy integration vs custom integration.
+- Usage plans, API keys, throttling and quotas.
+- AuthN/AuthZ: IAM, Cognito authorizers, Lambda authorizers.
+- CORS configuration and pitfalls.
+- Stages, stage variables, deployments.
+- Edge-optimized vs regional vs private endpoints.
+- Request/response mapping templates.
+- Access logging, execution logging, metrics.
+- Canary releases and blue/green with stages.
+
+## 9) CloudFront & CDN
+- What is CloudFront and how a CDN accelerates delivery.
+- Edge locations vs Regional Edge Caches.
+- Origins: S3, ALB/EC2, custom; behaviors and path patterns.
+- Cache policies, origin request policies, TTLs, invalidations.
+- Security: OAC (Origin Access Control), OAI, WAF, Shield.
+- Signed URLs vs Signed Cookies.
+- Lambda@Edge and CloudFront Functions use cases.
+- HTTPS/TLS, ACM certificates, SNI.
+- GEO restrictions and price classes.
+- Logging and real-time metrics.
+
+## 10) Elastic Load Balancing & Auto Scaling
+- ELB types: ALB (L7), NLB (L4), CLB (legacy).
+- Health checks: target groups, thresholds, success codes.
+- Auto Scaling Groups (ASG): launch templates, policies.
+- Scaling policies: simple, step, target tracking, scheduled.
+- Scale out vs scale in; cooldown and warm pools.
+- Sticky sessions on ALB and when to use.
+- Cross-zone load balancing and multi-AZ patterns.
+- ELB + ASG integration and blue/green deployments.
+- Monitoring with CloudWatch; key metrics and alarms.
+- Handling sudden traffic spikes (pre-warming no longer needed in most cases).
+
+## 11) CloudWatch, CloudTrail & Monitoring
+- What is CloudWatch: metrics, logs, alarms, dashboards.
+- Custom metrics and dimensions; embedded metric format.
+- CloudWatch Logs Insights querying.
+- Metric filters and alarms; composite alarms.
+- Tracing with X-Ray and ServiceLens.
+- CloudTrail: governance, audit, event history, Lake.
+- CloudTrail vs CloudWatch: purpose and scope.
+- S3 access logging and server access logs.
+- Centralized logging architectures (Kinesis Firehose, OpenSearch).
+- Health dashboards (Personal Health Dashboard/Organization).
+
+## 12) Networking & Route 53
+- What is Route 53: DNS, domain registration, health checks.
+- Public vs private hosted zones.
+- Routing policies: simple, weighted, latency, failover, geolocation, geoproximity, multi-value.
+- Health checks and failover behavior.
+- Record types: A/AAAA, CNAME, alias, MX, TXT, SRV.
+- Alias vs CNAME for AWS targets.
+- Hybrid connectivity: Direct Connect, Site-to-Site VPN, TGW.
+- VPC endpoints recap; PrivateLink DNS considerations.
+- Resolver endpoints (inbound/outbound) and conditional forwarding.
+- Split-horizon DNS.
+
+## 13) Security & Compliance
+- AWS KMS: CMKs, grants, key rotation, key policies.
+- Encryption at rest: EBS, S3, RDS, DynamoDB, EFS.
+- Encryption in transit: ACM, TLS, ELB, CloudFront.
+- AWS WAF: rules, managed rules, rate-based, bot control.
+- Security Groups/NACLs best practices.
+- GuardDuty: threat detection; findings triage.
+- Inspector: automated security assessments.
+- AWS Config: rules, conformance packs, drift detection.
+- Secrets Manager vs Parameter Store.
+- Macie for PII detection; Access Analyzer.
+- IAM Access Analyzer for external access findings.
+- Shield Standard vs Advanced (DDoS protection).
+- SCPs and Organization-wide controls.
+
+## 14) Containers & Orchestration
+- ECS vs EKS: trade-offs and control planes.
+- Fargate vs EC2 launch types.
+- Task definitions, services, target groups in ECS.
+- Service auto-scaling for tasks.
+- EKS fundamentals: node groups, add-ons, VPC CNI.
+- Ingress with ALB/NLB, service discovery (Cloud Map).
+- ECR for container images; scanning and lifecycle policies.
+- Blue/green deployments with CodeDeploy or Argo Rollouts.
+- Observability for containers: CloudWatch Container Insights, OpenTelemetry.
+- Capacity providers and spot with ECS/EKS.
+
+## 15) DevOps & Deployment
+- CodeCommit (git), CodeBuild (build), CodeDeploy (deploy), CodePipeline (orchestration).
+- CI/CD with pipeline stages: source, build, test, deploy.
+- SAM vs CloudFormation vs CDK: when to choose which.
+- Infrastructure as Code best practices (stacks, change sets).
+- Elastic Beanstalk: PaaS for multi-tier apps.
+- Blue/green and canary deployments (ALB, CodeDeploy).
+- Artifact/version management with S3 + CodeArtifact.
+- Automated tests in pipelines; approvals and manual gates.
+- Multi-account CI/CD patterns with cross-account roles.
+- Rollbacks and immutability strategies.
+
+## 16) Backup & Disaster Recovery
+- AWS Backup service: vaults, plans, resource assignments.
+- Backups for EBS, RDS, DynamoDB, EFS, FSx, EC2.
+- Cross-region/cross-account backups.
+- DR strategies: backup/restore, pilot light, warm standby, multi-site active-active.
+- RPO vs RTO: definitions and examples.
+- Route 53 failover designs for DR.
+- Data replication: S3 CRR, DynamoDB Global Tables, Aurora Global.
+- Testing DR plans and game days.
+- Automated backup compliance and reports.
+- Cost and security considerations for backups.
+
+## 17) Analytics, Data & AI (bonus coverage)
+- Kinesis family: Data Streams, Firehose, Data Analytics.
+- EMR for big data; EMR Serverless.
+- Glue for ETL and Data Catalog; crawlers and jobs.
+- Athena for serverless SQL over S3.
+- Lake Formation for data lakes and governance.
+- OpenSearch Service for search/analytics.
+- QuickSight for BI dashboards.
+- Step Functions for data workflows.
+- SageMaker overview: build/train/deploy ML.
+- Data exchange and clean rooms basics.
+
+## 18) Practical AWS Tasks / Exercises
+- Launch an EC2 instance in a new VPC and configure a Security Group for SSH/HTTP.
+- Create an S3 bucket with versioning and a lifecycle rule to Glacier Deep Archive.
+- Set a bucket policy to allow CloudFront origin access (OAC).
+- Create an IAM user with least-privilege policy and enable MFA.
+- Build a custom VPC: 2 public + 2 private subnets across 2 AZs; attach IGW.
+- Create NAT Gateway for private subnets; configure route tables.
+- Launch an RDS MySQL Multi-AZ instance; connect from an EC2 bastion.
+- Create a DynamoDB table with GSI; write/scan using the AWS SDK.
+- Build a Lambda function triggered by S3 `ObjectCreated` to process images.
+- Deploy an HTTP API with API Gateway + Lambda proxy; enable CORS.
+- Create a CloudFront distribution for an S3 static website; add cache behaviors.
+- Configure an ALB with target group health checks and stickiness.
+- Create an ASG with target tracking policy on CPU utilization.
+- Set CloudWatch alarms for EC2 CPU > 70% and notify via SNS.
+- Enable CloudTrail organization trail to S3 with SSE-KMS.
+- Configure Route 53 weighted routing between two ALB origins.
+- Encrypt S3 objects with SSE-KMS and define a KMS key policy.
+- Push a Docker image to ECR and deploy to ECS Fargate with an ALB.
+- Implement a CI/CD pipeline (CodeCommit → CodeBuild → CodeDeploy/CodePipeline).
+- Snapshot an EBS volume, create volume from snapshot, and re-attach.
+- Configure WAF managed rules on CloudFront; add a rate-based rule.
+- Analyze logs with CloudWatch Logs Insights for a Lambda function.
+- Enable S3 Cross-Region Replication with Replication Time Control.
+- Build a Step Functions workflow orchestrating 3 Lambdas (Standard).
+- Create an SQS queue and trigger a Lambda for asynchronous processing.
+- Set up EventBridge rule to invoke Lambda on schedule (cron).
+- Use Systems Manager Parameter Store/Secrets Manager for DB creds.
+- Set up an interface VPC endpoint for S3 and restrict bucket to the endpoint.
+- Implement GuardDuty and respond to a simulated finding.
+- Create a Backup plan to protect EFS and RDS daily, retain 30 days.
+- Configure Shield Advanced for a business-critical CloudFront distribution.
+- Use CDK to define an S3 bucket, Lambda, and API Gateway in code.
+- Deploy an Aurora Serverless v2 cluster and connect via RDS Proxy.
+- Use Global Accelerator in front of two regional ALBs.
+- Configure Elastic File System (EFS) for EC2 and Lambda access.
+- Build a private API Gateway endpoint with VPC link to an internal ALB.
+- Create an S3 Access Point for a shared data lake pattern.
+- Implement DynamoDB DAX for read caching and measure latency.
+- Set up Cognito User Pool + Hosted UI and secure an API with JWT authorizer.
+- Configure Lifecycle rules for ECR image retention.
+- Add CloudFront Function to rewrite URLs for SPA routing.
+- Use Cost Explorer and create a budget with email alerts.
+- Enable Config rules to enforce S3 bucket encryption and public-access blocks.
+- Build an encrypted Kinesis Firehose to S3 pipeline with partitioning.
+- Create an ACM cert and attach to ALB/CloudFront; enforce TLS 1.2+.
+- Implement blue/green Lambda deployment with CodeDeploy traffic shifting.
+- Create VPC Flow Logs to S3 and query with Athena.
+- Use SSM Session Manager to access private EC2 (no public IP).
+- Create an S3 bucket policy for cross-account access via role assumption.
+

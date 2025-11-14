@@ -1,0 +1,268 @@
+# DevOps Interview Questions & Practical Tasks (200+)
+
+## 1) DevOps Fundamentals
+- What is DevOps and what problems does it solve?
+- Key benefits of DevOps: speed, reliability, scalability, security, culture.
+- Explain the DevOps lifecycle (Plan → Code → Build → Test → Release → Deploy → Operate → Monitor → Feedback).
+- Agile vs DevOps: scope, cadence, ownership.
+- CI vs CD: define and contrast Continuous Integration, Delivery, Deployment.
+- CI/CD pipeline core stages and artifacts.
+- Infrastructure as Code (IaC): definition, benefits, examples.
+- Configuration management vs IaC differences and overlaps.
+- Version control: why it’s foundational; trunk vs GitFlow.
+- DevOps vs traditional IT ops: culture, automation, KPIs.
+- CALMS framework (Culture, Automation, Lean, Measurement, Sharing).
+- DORA metrics: deployment frequency, lead time, MTTR, change failure rate.
+- Shift-left testing and security (DevSecOps).
+- Pets vs cattle analogy; immutable infra.
+- Idempotency and declarative vs imperative approaches.
+
+## 2) Version Control (Git & GitHub/GitLab)
+- What is Git? Local DVCS concepts.
+- Git vs SVN/Centralized VCS.
+- Repo structure: .git, objects, refs.
+- Local vs remote repositories.
+- Branching basics: main/trunk, feature, release, hotfix.
+- Merge vs rebase: history shape & use cases.
+- Interactive rebase; squash and fixup commits.
+- Git stash: use and limitations.
+- Resolving merge conflicts; strategies and tooling.
+- Tags (lightweight vs annotated) and release tagging.
+- Pull vs fetch vs clone vs fork.
+- Revert vs reset (soft/mixed/hard) vs restore.
+- Submodules vs monorepos.
+- Signed commits (GPG/SSH) and verification.
+- Protecting branches: reviews, status checks, CODEOWNERS.
+- Git hooks (client & server).
+- Git LFS for large artifacts.
+- GitHub Actions / GitLab CI basics: workflow, runners, secrets.
+- Conventional commits & semantic versioning.
+
+## 3) CI/CD Concepts
+- What is a pipeline? Stages, jobs, steps.
+- Orchestration vs execution engines.
+- Build tools (Maven/Gradle/npm/yarn/pnpm) in CI.
+- Artifact repositories (Nexus/Artifactory/GH Packages).
+- Pipeline triggers: push, PR/MR, schedule, manual, webhook.
+- Environments: dev, test, staging, prod; promotions.
+- Rollback strategies and when to use them.
+- Blue-green deployments: pros/cons.
+- Canary deployments: metrics and guardrails.
+- Feature flags vs canary vs A/B tests.
+- Manual approval gates and change management.
+- Secrets in CI/CD: storage and rotation.
+- Caching & parallelism to speed pipelines.
+- Matrix builds and multi-arch builds.
+- SBOMs and supply-chain security (SLSA).
+
+## 4) Jenkins
+- What is Jenkins and its architecture (controller/agents).
+- Installing Jenkins; agent types (static/ephemeral).
+- Freestyle vs Pipeline jobs.
+- Jenkinsfile (Declarative vs Scripted).
+- Shared libraries and reuse patterns.
+- Triggers: SCM, webhooks, polling, cron.
+- Git integration and multibranch pipelines.
+- Credentials binding and secret masking.
+- Plugins: governance, risk, minimalism.
+- Build artifacts archiving and fingerprints.
+- Parallel stages and fan-in/fan-out.
+- Distributed builds and labels.
+- Jenkins + Docker (docker agent, docker.build).
+- Jenkins + Kubernetes (Jenkins on K8s, k8s agents).
+- Monitoring Jenkins: logs, health, backups, HA.
+
+## 5) Docker & Containers
+- What is Docker; containers vs VMs.
+- Image vs container; layers and union FS.
+- Dockerfile best practices (small base, multi-stage, non-root).
+- Build an image; tag, push/pull (Docker Hub/ECR/GHCR).
+- Run containers; ports, env, mounts, restart policies.
+- Inspect, logs, exec; container lifecycle.
+- Volumes vs bind mounts; persistence strategies.
+- Networking: bridge, host, overlay; user-defined networks.
+- Healthchecks and start-up ordering.
+- Resource limits (CPU, memory, pids).
+- Secrets and configs (Compose/Swarm/K8s).
+- Docker Compose: services, depends_on, profiles, scaling.
+- Multi-arch builds (buildx), caching, reproducibility.
+- Image scanning (Trivy/Grype) and minimal bases (distroless).
+- OCI image spec; Podman/Buildah.
+
+## 6) Kubernetes (K8s)
+- What is Kubernetes; control plane vs nodes.
+- Pods vs containers; multi-container pod patterns (sidecar, init).
+- Workloads: Deployment, ReplicaSet, DaemonSet, StatefulSet, Job, CronJob.
+- Services: ClusterIP, NodePort, LoadBalancer; headless services.
+- Ingress vs Gateway; controllers (NGINX, ALB, Istio, Kong).
+- ConfigMap & Secret: usage and mounting patterns.
+- Storage: PV, PVC, StorageClass, dynamic provisioning.
+- Scheduling: taints/tolerations, node selectors, affinities.
+- HPA/VPA/Cluster Autoscaler differences.
+- Rollouts & rollbacks; surge/unavailable strategy.
+- Probes: liveness, readiness, startup.
+- RBAC: roles, bindings, service accounts.
+- Namespaces & quotas; multi-tenancy.
+- NetworkPolicy basics.
+- Debugging: kubectl exec/logs/describe/events; ephemeral containers.
+- Observability: metrics-server, Prometheus, Grafana, Loki.
+- Packaging: Helm charts, values, repos; Kustomize.
+- Operators & CRDs; GitOps toolchains (Argo CD/Flux).
+- Security: PodSecurity, PSP replacement, Kyverno/OPA Gatekeeper.
+- Supply chain: admission controls, image policies, cosign.
+
+## 7) Configuration Management (Ansible/Chef/Puppet)
+- What is configuration management and why.
+- Push vs pull (Ansible vs Chef/Puppet).
+- Ansible basics: inventory, modules, playbooks, roles, collections.
+- Idempotency, handlers, conditionals, loops, templates (Jinja2).
+- Vault/encrypted vars; dynamic inventories.
+- Chef: recipes, cookbooks, resources; Puppet manifests & DSL.
+- CM vs image baking (Packer).
+- Integrating CM with CI/CD.
+- Drift detection and remediation.
+- Secrets handling: Ansible Vault/HashiCorp Vault.
+
+## 8) Monitoring, Logging & Observability
+- Monitoring vs Observability; the “three pillars”.
+- Metrics systems: Prometheus model, exporters, scrape configs.
+- Dashboards with Grafana; alerts & Alertmanager.
+- Logs: ELK/Elastic Stack, Loki, OpenSearch.
+- Traces: OpenTelemetry, Jaeger, Tempo, X-Ray.
+- SLO/SLI/SLA definitions and use.
+- Blackbox/synthetic monitoring.
+- App profiling and continuous profiling.
+- Log aggregation patterns (sidecar/DaemonSet/agent).
+- Cost-aware observability strategies.
+
+## 9) Cloud & DevOps Integration
+- DevOps on AWS/Azure/GCP: managed CI/CD and registries.
+- Terraform vs CloudFormation vs Pulumi.
+- Terraform fundamentals: providers, state, backends, workspaces.
+- Terraform modules & composition; remote state & locking.
+- Policy as Code (OPA/Conftest/Sentinel).
+- Serverless CI/CD: SAM/Serverless Framework/Cloud Build.
+- Artifact storage: S3/Blob/Artifact Registry.
+- IAM roles & workload identity for pipelines.
+- EKS/GKE/AKS deployment patterns.
+- Secret management: KMS/Key Vault/SM + External Secrets.
+
+## 10) Networking & Security (DevSecOps)
+- Securing pipelines: least privilege, short-lived creds, OIDC.
+- HTTPS everywhere; cert management (Let’s Encrypt/ACM/Cert-Manager).
+- Storing env vars & secrets securely; sealed-secrets.
+- RBAC in Jenkins/GitHub/GitLab; SSO.
+- Kubernetes secrets at rest/in transit; envelope encryption.
+- NetworkPolicy for zero trust inside clusters.
+- Container image scanning (SCA), OS & lib CVEs.
+- SAST vs DAST vs SCA vs IaC scanning.
+- Supply-chain security: SBOM, attestations, provenance (SLSA).
+- Runtime security (Falco/Cilium Tetragon).
+
+## 11) Scripting & Automation
+- Bash basics: set -euo pipefail, traps, functions.
+- Python for DevOps: click/argparse, requests, boto3.
+- Automating infra provisioning (CLI + scripts).
+- Automating image builds (Make/Taskfile/Goreleaser).
+- Automating K8s deploys (kubectl/helm wrappers).
+- Job schedulers: cron, Jenkins timers, GitHub Scheduled Workflows.
+- Rollback scripts & verification hooks.
+- Test automation in pipeline (unit/integration/e2e).
+- Blue-green/canary orchestration scripts.
+- ChatOps (Slack/MS Teams) for deployments.
+
+## 12) Advanced CI/CD & Practices
+- Microservices pipelines: fan-out/fan-in, contract tests.
+- Multi-branch pipelines and monorepo patterns.
+- Artifact versioning & semver; release pipelines.
+- Immutable infra: golden images, AMI baking.
+- GitOps principles and reconciliation loops.
+- IaC pipelines: validate → plan → policy check → apply.
+- Auto-rollback on health/metrics guardrails.
+- Chaos engineering and resilience testing.
+- A/B testing rollout integration.
+- Feature flags & progressive delivery (LaunchDarkly/Unleash).
+- Trunk-based development and short-lived branches.
+- Caching layers (deps, Docker layers, build outputs).
+- SBOM generation & verification in CI.
+- Multi-cloud & hybrid delivery patterns.
+
+## 13) Containers at Scale & Service Mesh
+- Service mesh basics (Istio/Linkerd): mTLS, traffic shaping, telemetry.
+- Sidecar patterns, Envoy fundamentals.
+- Blue/green and canary with mesh (traffic splitting).
+- Rate limiting & circuit breaking.
+- Zero-trust networking with identities (SPIRE/SPIFFE).
+- Multi-cluster strategies (federation, fleet).
+
+## 14) Cost, Reliability & Compliance
+- Cost optimization for CI/CD and infra (rightsizing, spot).
+- Reliability patterns: retries, backoff, bulkheads, timeouts.
+- DR/BCP runbooks and game days.
+- Compliance: SOC2/ISO27001 basics for pipelines.
+- Auditability: artifacts, logs, approvals, evidence.
+- Data retention policies and GDPR considerations.
+
+## 15) Practical Exercises / Tasks
+- Create a Git repo, push code, enforce CODEOWNERS & branch protection.
+- Open a PR with checks (lint, unit tests) and squash-merge policy.
+- Install Jenkins and create a Freestyle job that builds a simple app.
+- Write a Jenkinsfile (Declarative) to build/test/package a Node/Java app.
+- Parallelize test stages and cache dependencies in CI.
+- Publish build artifacts to Nexus/Artifactory/GH Packages.
+- Generate an SBOM (syft/cyclonedx) and upload to artifact store.
+- Build a Docker image with a multi-stage Dockerfile; scan with Trivy.
+- Push image to Docker Hub/ECR/GHCR with least-privilege credentials.
+- Write a docker-compose.yml for app + db + cache, with healthchecks.
+- Create Kubernetes manifests (Deployment/Service/Ingress) for NGINX.
+- Package the app as a Helm chart with configurable values.
+- Deploy to K8s using Helm in a GitHub Actions or Jenkins pipeline.
+- Configure HPA for CPU/requests-based autoscaling.
+- Add liveness/readiness/startup probes to the Deployment.
+- Create ConfigMap & Secret; mount as env and files.
+- Apply a NetworkPolicy to restrict pod egress/ingress.
+- Set up Prometheus + Grafana; create dashboards for app & cluster.
+- Ship logs with Loki/Fluent Bit and query them.
+- Enable tracing via OpenTelemetry and visualize in Jaeger.
+- Provision infra with Terraform: VPC, subnets, security groups, EKS.
+- Use remote state with S3/GCS and state locking (DynamoDB/Cloud Storage).
+- Implement policy checks (OPA/Conftest) in Terraform pipeline.
+- Deploy a serverless function (AWS Lambda/GCP Cloud Functions) via CI/CD.
+- Create an API Gateway + Lambda stack with IaC; enable auth.
+- Configure blue-green deployment on ECS/EKS via CodeDeploy/Argo Rollouts.
+- Implement a canary release with metric guardrails (Prometheus + Kayenta/Flagger).
+- Add feature flags to your app and wire toggles in pipeline.
+- Set up GitOps with Argo CD; app-of-apps pattern and drift detection.
+- Rotate secrets automatically via External Secrets Operator + AWS SM.
+- Implement end-to-end tests with Cypress/Playwright in CI on ephemeral envs.
+- Build preview environments per PR (Namespace/Helm release).
+- Create a backup job (CronJob) for a database; restore validation step.
+- Configure cluster autoscaler and node pools with taints/tolerations.
+- Enforce admission policies (Kyverno) for image provenance and non-root.
+- Sign images with cosign; verify signatures in admission.
+- Generate and publish release notes automatically from conventional commits.
+- Add CloudFront/NGINX caching layers; validate cache hit ratio.
+- Set error budgets and alert policies; wire to PagerDuty/Slack.
+- Simulate node/pod failures; validate self-healing and auto-rollback.
+- Implement SAST (CodeQL/SonarQube) and DAST (OWASP ZAP) in CI.
+- Create a Makefile/Taskfile to standardize local dev & CI steps.
+- Measure DORA metrics from your pipelines and publish a dashboard.
+- Add dependency update automation (Dependabot/Renovate).
+- Optimize Docker build times using buildx cache-to/from.
+- Create a multi-arch image (amd64/arm64) and validate on both.
+- Configure OIDC-based cloud auth for GitHub Actions (no long-lived keys).
+- Build a ChatOps command (slash command) that triggers a deployment.
+- Add a chaos experiment (pod delete, network delay) and assert SLOs.
+- Document the entire pipeline, environments, and promotion rules in a runbook.
+
+## 16) Bonus Quick-Fire Topics
+- Twelve-Factor App principles and DevOps.
+- Ephemeral environments vs long-lived.
+- Monorepo vs polyrepo in CI/CD.
+- Caching strategies (HTTP, CDN, build).
+- API versioning and backward compatibility in rollouts.
+- Database migrations in CI/CD (Liquibase/Flyway).
+- Data seeding & anonymization for test environments.
+- Rate limiting & WAF in front of services.
+- Edge deployments and CDN compute (CloudFront Functions/Lambda@Edge).
+- Observability-driven development (ODD).

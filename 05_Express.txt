@@ -1,0 +1,235 @@
+# Express.js Interview Questions & Programming Tasks (150+)
+
+## 1) Fundamentals & Basics
+- What is Express.js? Why is it used?
+- How does Node.js differ from Express.js (runtime vs framework)?
+- Describe Express’s architecture (minimal core + middleware + router).
+- Advantages of Express over the raw `http` module.
+- What is middleware in Express? Where does it fit in the pipeline?
+- `app.use()` vs `app.all()` — differences and use cases.
+- Explain the request–response cycle in Express.
+- How does Express handle routing internally?
+- Express vs Koa.js (middleware model, performance, ergonomics).
+- How do you create a basic Express server?
+- What is `express.json()` and `express.urlencoded()`?
+- How does Express support ESM vs CommonJS?
+- How do environment variables and config work in an Express app?
+- What is trust proxy and when should you enable it?
+
+## 2) Routing
+- Handling `GET` and `POST` requests in Express.
+- Route params vs query params (`req.params` vs `req.query`).
+- Optional route parameters and regex routes.
+- `app.get()` vs `app.post()` vs `app.route()` composition.
+- Handling 404s for unmatched routes.
+- Creating nested routes with `express.Router()`.
+- Dynamic routes (examples and pitfalls).
+- Redirecting requests (`res.redirect`).
+- Route-level middleware (auth, validation).
+- `app.use()` vs `router.use()` — scope and order.
+- Route ordering rules and how matching works.
+- Using wildcards and catch-all routes.
+- Mounting multiple routers with prefixes.
+
+## 3) Middleware
+- What is middleware? Signature and responsibilities.
+- Types: application, router-level, error-handling, third-party, built-in.
+- Writing custom middleware (sync/async).
+- Centralized error handling with error middleware (4 args).
+- Execution order and why it matters.
+- Using third-party middleware (e.g., `body-parser` legacy vs built-in).
+- Serving static files (`express.static`) with cache headers.
+- Parsing JSON and URL-encoded data; size limits and security.
+- `next()` vs `res.end()` (control flow vs terminating response).
+- Implementing authentication as middleware.
+- Conditional middleware (per route, per feature flag).
+- Composing middleware for reusable stacks.
+
+## 4) Request & Response Handling
+- Accessing request parameters: `req.params`, `req.query`, `req.body`, `req.headers`.
+- Sending JSON responses (`res.json`).
+- Setting status codes (`res.status`) and chaining.
+- File uploads with `multer` (limits, filters, storage engines).
+- Setting and reading cookies (`cookie-parser`, `res.cookie`).
+- Redirects and server-side rendering (`res.redirect`, `res.render`).
+- Streaming responses with `res.write`, `pipeline`, and backpressure.
+- `res.send()` vs `res.json()` vs `res.end()` — differences.
+- Setting response headers and cache control.
+- Handling range requests for partial content.
+- CORS handling at response level.
+
+## 5) Template Engines
+- What is a template engine? Typical use cases.
+- Using EJS with Express (setup and rendering).
+- Using Pug (Jade) with Express (syntax and layout).
+- Passing variables from server to templates; locals vs globals.
+- Partials and layouts across engines.
+- Server-side vs client-side rendering — trade-offs.
+- Integrating Handlebars (`hbs`) with Express.
+- Rendering loops and conditions safely.
+- Reusable components/partials across pages.
+- Handling template errors and error pages.
+
+## 6) REST API & CRUD
+- Creating RESTful APIs with Express (resource design).
+- REST vs GraphQL in an Express context.
+- CRUD operations (Create, Read, Update, Delete) patterns.
+- Query filtering, sorting, and pagination (offset vs cursor).
+- Handling POST/PUT/PATCH bodies; validation and coercion.
+- Sending proper HTTP status codes and error shapes.
+- Structuring endpoints for scalability (routers, controllers, services).
+- API versioning strategies (URL, header, subdomain).
+- Implementing soft delete and restore.
+- Bulk operations (batch creates/updates) and validation.
+- Idempotency and safe retries.
+
+## 7) Error Handling & Logging
+- Handling sync vs async errors (try/catch, `next(err)`).
+- Centralized error-handling middleware and response format.
+- Try/catch vs error middleware — when to use each.
+- Handling 404 and 500 errors with custom pages/payloads.
+- Request logging with Morgan.
+- Structured logging with Winston/Pino (JSON logs).
+- Custom error classes and error codes.
+- Handling unhandled promise rejections and exceptions (process-level).
+- Tracking API latency and request IDs (correlation).
+- Production log shipping and rotation.
+- Masking PII in logs and redaction.
+
+## 8) Security in Express
+- Preventing XSS (encoding, `helmet`, templating hygiene).
+- Preventing SQL injection (parameterization/ORM).
+- Enabling HTTPS/behind proxy; HSTS and TLS termination.
+- Using `helmet` for security headers (CSP, frameguard).
+- Enabling CORS safely (origins, credentials).
+- Rate limiting for APIs (per IP/user/key; Redis-backed).
+- JWT-based authentication (sign/verify/refresh).
+- Storing passwords securely (`bcrypt`/`argon2`).
+- Role-based access control (RBAC) and scopes.
+- Securing file uploads (type/size/virus scan/storage).
+- CSRF protection with same-site cookies or tokens.
+- Avoiding prototype pollution and unsafe merges.
+
+## 9) Sessions & Authentication
+- Session-based vs token-based authentication.
+- Using `express-session` for session management.
+- Storing sessions in Redis (connect-redis).
+- Implementing JWT auth (access/refresh, rotation).
+- Refresh token flows and revocation lists.
+- OAuth 2.0 / OpenID Connect logins.
+- Secure logout and session invalidation.
+- Protecting routes with authentication middleware.
+- `passport-local` vs `passport-jwt` — differences.
+- Using Passport.js strategies and custom callbacks.
+- Cookie best practices (HttpOnly, Secure, SameSite).
+
+## 10) Database Integration
+- Connecting Express with MongoDB (native driver/Mongoose).
+- Connecting Express with MySQL/PostgreSQL (`pg`, `mysql2`, Knex, Prisma).
+- Using Mongoose models, schemas, validation, hooks.
+- Implementing CRUD with Mongoose (lean, projections, indexes).
+- MongoDB transactions and sessions.
+- Handling DB connection errors and retries.
+- Query optimization (indexes, explain plans).
+- Schema validation (Mongoose, Zod/JOI at API boundary).
+- Database migrations (Prisma/Knex/Umzug).
+- Integrating multiple databases in one app (per module/tenant).
+- Caching DB results (Redis, cache-aside).
+
+## 11) Testing & Debugging
+- Testing routes with Mocha/Chai (structure and assertions).
+- Testing async routes (promises vs `done`).
+- Mocking DB calls (Sinon, Jest mocks, testcontainers).
+- API testing with Supertest (setup/teardown).
+- Unit vs integration testing strategies.
+- Debugging with `node --inspect` and DevTools.
+- Snapshot tests for API payloads (pros/cons).
+- Using the `debug` module for targeted logs.
+- Testing middleware (injecting `req`, `res`, `next`).
+- Error-path testing (simulated failures and timeouts).
+- Contract testing with OpenAPI schemas.
+
+## 12) Performance & Optimization
+- Improving API performance (N+1, batching, caching).
+- Caching with Redis or in-memory stores; invalidation.
+- Gzip/Brotli compression (`compression` middleware).
+- Handling large file uploads efficiently (streaming, limits).
+- Using streams/pipeline for throughput and backpressure.
+- Enabling clustering/PM2 to use all CPU cores.
+- Monitoring Node memory usage and GC behavior.
+- DB connection pooling and timeout tuning.
+- Rate limiting and abuse prevention strategies.
+- Reducing response times (keep-alive, agents, ETag).
+- Observability (metrics, traces) for bottlenecks.
+
+## 13) Advanced Topics
+- WebSockets with Express (Socket.IO, ws integration).
+- Server-Sent Events (SSE) endpoints.
+- Writing async/await-friendly middleware and handlers.
+- Microservices with Express (service boundaries, gateways).
+- GraphQL server on Express (Apollo/Envelop).
+- File streaming/chunking (range requests, video/audio).
+- Integrating message queues (RabbitMQ, BullMQ).
+- Multi-tenant applications (tenant resolution and scoping).
+- API versioning patterns and deprecation strategy.
+- Graceful shutdown (SIGTERM, draining connections).
+- Reverse proxies (Nginx) and trust proxy settings.
+- Feature flags and A/B testing at middleware layer.
+
+## 14) Practical Coding / Tasks
+- Create a basic Express server with health and info endpoints.
+- Build CRUD API for a blog (posts, comments, users).
+- Implement JWT authentication (login, refresh, revoke).
+- File upload API with multer (validation, storage engines).
+- API with filtering, sorting, and pagination (cursor + offset).
+- Logging middleware (correlation IDs, latency).
+- Centralized error-handling middleware with problem+json.
+- Serve static assets with cache control and versioning.
+- Route-level auth middleware (RBAC).
+- Real-time chat with Express + Socket.IO (rooms/acks).
+- Email sending API with Nodemailer (templates).
+- PDF generation API with `pdfkit` (headers/footers).
+- Image API with Sharp (resize/compress/webp).
+- REST + GraphQL hybrid (mount both under different paths).
+- Rate-limiting middleware (in-memory + Redis).
+- Caching middleware (cache-aside with Redis; cache keys).
+- URL shortener API (hashing, redirects, analytics).
+- Role-based access control (guards + decorators).
+- WebSocket notification system (heartbeats, reconnect).
+- Server-side pagination for DB queries (safe whitelists).
+- Multi-language/i18n API (Accept-Language + translations).
+- Scheduled tasks with `node-cron` (time zone support).
+- Mock payment processing API (idempotency keys).
+- Small e-commerce API (products, cart, orders).
+- Graceful shutdown and cleanup (terminate long requests).
+- Media streaming endpoints (range requests, throttling).
+- Secure cookie-based sessions (SameSite/HttpOnly/Secure).
+- Analytics API to track events (batching, sampling).
+- Reusable validation middleware (Zod/JOI).
+- Multi-user collaborative editor API (OT/CRDT-lite).
+- Request rate-aware backoff to upstream APIs.
+- OpenAPI (Swagger) docs generation and UI.
+- Input sanitization middleware to prevent XSS/NoSQL injection.
+- Redis-backed distributed locks for critical sections.
+- Health/readiness endpoints for Kubernetes.
+- ETag/Last-Modified support for conditional requests.
+- HSTS/CSP/Helmet configuration hardened for prod.
+- API Gateway-style aggregator route (fan-out/fan-in).
+- Per-tenant throttling and quotas with Redis.
+- S3 signed URLs for upload/download flows.
+- SSE endpoint for realtime updates with heartbeats.
+- GraphQL schema with auth directives mounted in Express.
+- CLI to bootstrap new resource routes from a template.
+- Request timeout/abort handling with `AbortController`.
+- Error tracking integration (Sentry) with request context.
+- Load testing scripts (k6/Artillery) and tuning.
+
+---
+
+### (Optional) Deployment & Ops Topics
+- PM2 vs systemd vs Docker/Kubernetes for process management.
+- Reverse proxy setup (Nginx/Envoy) for TLS, compression, caching.
+- Centralized logging (Winston/Pino → Loki/ELK) with redaction.
+- Metrics and tracing (Prometheus, OpenTelemetry) for Express.
+- Zero-downtime deployments and rolling restarts.
+- Secrets management and environment configuration.

@@ -1,0 +1,252 @@
+# MongoDB Interview Questions & Practical Tasks (150+)
+
+## 1) Fundamentals & Basics
+- What is MongoDB and where is it used?
+- SQL vs NoSQL: key differences and trade-offs.
+- MongoDB vs MySQL/PostgreSQL: schema, scaling, transactions.
+- What is a document in MongoDB? (shape, nesting, arrays)
+- What is a collection? How does it compare to a table?
+- Database vs collection vs document: hierarchy and use.
+- What is BSON and why does MongoDB use it?
+- JSON vs BSON: types, size, performance.
+- What is an `ObjectId`? Structure, timestamp, uniqueness.
+- How does MongoDB store data internally (WiredTiger, documents, pages)?
+- MongoDB editions: Community vs Enterprise.
+- MongoDB versioning and compatibility basics.
+- Write concern vs read concern overview.
+- CAP theorem positioning of MongoDB.
+- Mongo Shell vs mongosh vs drivers.
+
+## 2) Database & Collection Management
+- Create a database (implicit by use, or via drivers).
+- Drop a database and associated risks.
+- Create a collection explicitly with options.
+- Explicit vs implicit collection creation (on first insert).
+- Drop a collection and reclaiming space.
+- List all databases (`show dbs`, admin commands).
+- List all collections in a DB.
+- View collection stats (`collStats`) and storage metrics.
+- Capped vs regular collections: differences and use cases.
+- Create a capped collection (size, max docs).
+- Time-series collections: when and how to use.
+- Clustered collections (MongoDB 5.3+): purpose.
+- Views in MongoDB vs materialized data.
+- Collations at DB/collection level (case/locale).
+- Validators and JSON schema for collections.
+
+## 3) CRUD Operations — Basics
+- Insert a single document (`insertOne`).
+- Insert multiple documents (`insertMany`).
+- Find all documents (`find`).
+- Find by `_id` / `ObjectId`.
+- Filter with conditions (`find` query doc).
+- Comparison operators: `$eq`, `$ne`, `$gt`, `$gte`, `$lt`, `$lte`.
+- Logical operators: `$and`, `$or`, `$not`, `$nor`.
+- Update a single doc (`updateOne` with modifiers).
+- Update multiple docs (`updateMany`).
+- `updateOne` vs `updateMany` vs `replaceOne`.
+- Update operators: `$set`, `$unset`, `$inc`, `$mul`, `$rename`.
+- Upserts: behavior and idempotency.
+- Return changed docs: `returnDocument` (`findOneAndUpdate`).
+- Projections to include/exclude fields.
+- Sorting (`sort`), skip/limit for pagination.
+
+## 4) CRUD Operations — Advanced
+- Delete a single document (`deleteOne`) vs many (`deleteMany`).
+- `findOneAndUpdate` / `findOneAndDelete` patterns.
+- Array updates: `$push`, `$pull`, `$addToSet`, `$pop`, `$pullAll`.
+- Array filters (`$[<identifier>]`) for targeted updates.
+- `$elemMatch` for querying array elements.
+- Partial updates vs full replacements.
+- Checking existence efficiently (`countDocuments`, `exists` patterns).
+- Pagination at scale: skip/limit vs range (bookmark) pagination.
+- Collation-aware finds and sorts.
+- Working with TTL semantics during updates.
+- Bulk operations (`bulkWrite`) for throughput.
+- Write concern tuning for durability vs latency.
+- Read preference selection and consistency.
+
+## 5) Indexing & Performance
+- What is an index in MongoDB? (B-tree basics)
+- Index types: single field, compound, unique, sparse, partial.
+- Text index and search features; stemming and language.
+- Hashed index: when to use (sharding/lookup).
+- Wildcard index for dynamic keys.
+- Create and drop indexes (`createIndex`, `dropIndex`).
+- How indexes improve performance; selectivity/cardi­nality.
+- `explain()` plans: stages, winning plan, rejected plans.
+- Covered queries and projection requirements.
+- TTL index for automatic document expiration.
+- Ascending vs descending index ordering.
+- Index prefix and leftmost rule for compound indexes.
+- Partial indexes with filters to shrink index size.
+- Collation-aware indexes.
+- Index size vs memory; `wiredTigerCacheSizeGB` implications.
+
+## 6) Aggregation Framework
+- What is the aggregation pipeline? Benefits over `find`.
+- `find` vs `aggregate`: use cases and performance.
+- Common stages: `$match`, `$group`, `$project`, `$sort`, `$limit`, `$skip`.
+- Computing sums/averages with `$group` and accumulators.
+- `$project` to reshape/compute fields.
+- `$lookup` to join collections (left outer join).
+- `$unwind` to explode arrays.
+- `$facet` for multi-branch aggregations.
+- `$addFields`, `$set`, `$unset`, `$replaceRoot`, `$replaceWith`.
+- `$bucket` and `$bucketAuto` for histograms.
+- `$count`, `$sortByCount` for quick tallies.
+- `$graphLookup` for recursive traversal.
+- `$setWindowFields` for window functions.
+- Performance tips: push `$match` early, use indexes, limit data.
+
+## 7) Schema Design & Data Modeling
+- Normalized vs denormalized designs in MongoDB.
+- Embedded documents vs references: trade-offs.
+- Modeling one-to-one relationships.
+- Modeling one-to-many relationships (embed vs reference).
+- Modeling many-to-many relationships (join collections/bridges).
+- Handling hierarchical data (parent refs, materialized paths).
+- Using arrays effectively (caps, growth, indexing).
+- Pros/cons of embedding for read/write patterns.
+- Pros/cons of referencing for large/volatile subdocs.
+- Designing for high write throughput (preallocate, shard keys).
+- Polymorphic schemas and discriminators.
+- Avoiding unbounded arrays; bucketing strategies.
+- Time-series modeling (bucket granularity, meta field).
+- Multi-tenant schema strategies.
+- Document versioning and migration patterns.
+
+## 8) Transactions & Concurrency
+- What is a transaction in MongoDB (multi-doc ACID in replica sets/shards).
+- When transactions are required vs single-document atomicity.
+- Start/commit/abort a transaction (session API).
+- Transaction options: read/write concerns.
+- Isolation semantics and snapshot behavior.
+- Conflict handling and transient transaction errors (retries).
+- Performance impact of long transactions.
+- ACID in MongoDB vs RDBMS differences.
+- Retryable writes (idempotency keys).
+- Write concern levels (`w`, `j`, `wtimeout`) and trade-offs.
+- Causal consistency with sessions.
+- Concurrency controls and document-level locking.
+- Best practices to keep transactions short.
+
+## 9) Replication & High Availability
+- What is replication and why use it?
+- Primary vs secondary nodes; voting and elections.
+- Replica set architecture and majority writes.
+- Automatic failover process and timing.
+- Configure a replica set; add/remove members, priorities.
+- Monitor replication status (`rs.status`, `rs.printReplicationInfo`).
+- Read preferences: `primary`, `primaryPreferred`, `secondary`, `secondaryPreferred`, `nearest`.
+- Handling replication lag and read consistency risks.
+- Hidden/arbiter/delayed members and use cases.
+- Backups in replicated environments.
+- Tag sets and zoned reads.
+- Rollbacks after failover: causes and mitigation.
+- Initial sync vs resync.
+
+## 10) Sharding & Scaling
+- What is sharding and why horizontally scale?
+- Sharding vs replication: purposes and differences.
+- Choosing a shard key: cardinality, monotonicity, distribution.
+- Enabling/configuring sharding; balancer behavior.
+- Chunking and chunk migrations; hotspots avoidance.
+- Querying sharded collections; routing via mongos.
+- Config servers: role and availability.
+- Zone sharding and data locality.
+- Monitoring sharding status (`sh.status`).
+- Pros/cons of horizontal vs vertical scaling.
+- Pre-splitting and bulk loading best practices.
+- Resharding capabilities and caveats.
+- Impact of hashed vs ranged shard keys.
+
+## 11) Security & Authentication
+- Create a user and assign roles.
+- Roles vs privileges; built-in vs custom roles.
+- Grant/revoke privileges and least privilege design.
+- Enabling authentication; localhost exception.
+- Enabling TLS/SSL; x.509 authentication basics.
+- Preventing unauthorized access: bindIp, firewalls, network ACLs.
+- Auditing MongoDB activity (audit logs).
+- Implementing RBAC across environments.
+- SCRAM-SHA-1 vs SCRAM-SHA-256.
+- Securing backups and at-rest encryption (FLE, disk).
+- IP whitelisting and VPC peering patterns.
+- Secrets management (env, Vault, KMS).
+- Safe handling of ObjectIds and predictable keys.
+
+## 12) Backup & Restore
+- Logical backups with `mongodump`.
+- Restore with `mongorestore` (namespace mapping).
+- Logical vs physical backups; trade-offs.
+- Backup a single collection.
+- Restore a single collection (namespace filtering).
+- Automating backups (cron/systemd/ops tools).
+- Point-in-time restore using Oplog.
+- Incremental backups and continuous archiving.
+- Backing up a sharded cluster (mongos-routed, quiesce).
+- Backing up replica sets consistently.
+- Compression and encryption for dumps.
+- Testing restores and DR drills.
+- Snapshot-based backups (LVM, cloud snapshots).
+- Multi-region backup strategies.
+- Retention policies and legal holds.
+
+## 13) Performance & Monitoring
+- Query profiler: enabling and interpreting results.
+- Finding and fixing slow queries.
+- Using indexes effectively; avoiding COLLSCAN.
+- Handling very large datasets (partitioning/sharding).
+- High write loads: batching, journaling, write concerns.
+- Server metrics: CPU, IOPS, cache, locks.
+- WiredTiger cache sizing and eviction.
+- Aggregation pipeline efficiency tips.
+- Disk usage optimization: compression, zstd/snappy.
+- Avoiding large hot documents and unbounded arrays.
+- Connections, pooling, and driver-side tuning.
+- Measuring index usage and cleanup (`$indexStats`).
+- Plan cache and plan stability hints.
+- TTL/index maintenance impacts.
+- Observability: metrics (FTDC), logs, dashboards.
+
+## 14) Practical Coding / Tasks
+- Insert sample documents into a collection.
+- Find documents with specific conditions and projections.
+- Update a nested field with `$set`.
+- Delete specific documents with filters.
+- Create indexes on frequently queried fields (compound).
+- Aggregation: total sales per customer with `$group`.
+- Join two collections using `$lookup` (orders → customers).
+- Filter with `$match` and `$regex` for text search.
+- Project only specific fields with `$project`.
+- Sort and paginate results (skip/limit vs bookmark).
+- Unwind an array field using `$unwind`.
+- Group by a field and compute counts/averages.
+- Use `$facet` to compute multiple summaries at once.
+- Multi-doc atomic insert via transactions.
+- Create a capped collection and insert data.
+- Implement retryable writes in an application.
+- Backup a collection using `mongodump`.
+- Restore a collection using `mongorestore`.
+- Simulate replication failover and monitor status.
+- Shard a collection with a proper shard key; verify balance.
+- Query to detect duplicate values in a field.
+- Use TTL index to auto-delete old documents.
+- Implement RBAC roles for app and analyst users.
+- Optimize a complex aggregation pipeline.
+- Array operator practice: `$push`, `$pull`, `$addToSet`, `$each`.
+- Query arrays with `$elemMatch` and array indexes.
+- Implement pagination with range queries (bookmark).
+- Find documents with missing or null fields.
+- Create a view using an aggregation pipeline.
+- Perform a `bulkWrite` operation for batch upserts.
+- Build a time-series collection and aggregation.
+- Implement soft delete with a flag and partial index.
+- Add schema validation with JSON Schema validator.
+- Use `$setWindowFields` for rolling metrics.
+- Compare two collections (left join style) with `$lookup`.
+- Enforce uniqueness on a compound key with sparse/partial index.
+- Use change streams to capture real-time updates.
+- Implement outbox pattern with a capped collection.
+

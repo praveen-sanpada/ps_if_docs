@@ -1,0 +1,244 @@
+# DAA — 200+ Interview & Practice Questions (Curated Checklist)
+
+## A) Basics & Fundamentals (1–25)
+1) What is an algorithm? Define its characteristics.  
+2) Algorithm vs program.  
+3) Time complexity vs space complexity.  
+4) Big-O notation with examples.  
+5) Big-Ω and Big-Θ notation.  
+6) Worst-, best-, average-case complexity.  
+7) Asymptotic analysis (why & how).  
+8) Amortized analysis (+ example).  
+9) Recursion: pros & cons.  
+10) Iterative vs recursive algorithms.  
+11) Deterministic vs non-deterministic algorithms.  
+12) Online vs offline algorithms.  
+13) Exact vs approximation algorithms.  
+14) Polynomial-time vs exponential-time.  
+15) Defining algorithmic efficiency.  
+16) Stable vs unstable algorithms.  
+17) In-place vs out-of-place algorithms.  
+18) Greedy paradigm (idea, when it works).  
+19) Divide & Conquer paradigm.  
+20) Dynamic Programming paradigm.  
+21) Backtracking paradigm.  
+22) Branch & Bound technique.  
+23) Brute force approach.  
+24) Heuristics vs metaheuristics.  
+25) Randomized algorithms (examples).
+
+---
+
+## B) Complexity Analysis (26–50)
+26) Analyze nested loops (patterns).  
+27) Binary search complexity.  
+28) Linear search complexity.  
+29) Merge sort complexity.  
+30) Quicksort complexity (avg & worst).  
+31) Heap sort complexity.  
+32) Bubble sort complexity.  
+33) Insertion sort complexity.  
+34) Selection sort complexity.  
+35) Counting sort complexity.  
+36) Radix sort complexity.  
+37) Bucket sort complexity.  
+38) DFS/BFS time & space.  
+39) Dijkstra complexity (adj list vs matrix).  
+40) Prim complexity (heap vs naive).  
+41) Kruskal complexity (DSU).  
+42) Space complexity of recursion (call stack).  
+43) Time–space trade-offs (hashing, tables).  
+44) Best/avg/worst for common sorts—compare.  
+45) Analyze nested recursion (Akra–Bazzi intro).  
+46) Master Theorem cases (T(n)=aT(n/b)+f(n)).  
+47) D&C Big-O patterns.  
+48) DP space complexity (table vs rolling).  
+49) Amortized analysis of DS (stack w/ resizing, union-find).  
+50) Ordering common classes: O(1)…O(2^n)…O(n!).
+
+---
+
+## C) Sorting & Searching (51–85)
+51) Implement bubble sort + analysis.  
+52) Implement insertion sort.  
+53) Implement selection sort.  
+54) Implement merge sort.  
+55) Implement quick sort (Lomuto/Hoare).  
+56) Implement heap sort.  
+57) Implement counting sort.  
+58) Implement radix sort (LSD/MSD).  
+59) Implement bucket sort.  
+60) Compare sorts (stable? in-place? best/worst?).  
+61) Linear search.  
+62) Binary search (iterative/recursive).  
+63) Ternary search.  
+64) Exponential search.  
+65) Jump search.  
+66) Interpolation search.  
+67) Internal vs external sorting.  
+68) Implement a stable sort.  
+69) Implement an in-place sort.  
+70) Adaptive sort idea (e.g., insertion on nearly-sorted).  
+71) D&C sort design template.  
+72) Recursive selection sort.  
+73) Recursive bubble sort.  
+74) Recursive quicksort.  
+75) k-th smallest/largest (Quickselect).  
+76) Median of unsorted array.  
+77) Mode of array elements.  
+78) Sort nearly sorted (k-sorted) array (heap).  
+79) Sort 0s,1s,2s (Dutch National Flag).  
+80) Count inversions (merge-based).  
+81) Binary search in rotated sorted array.  
+82) Search in row/col sorted matrix.  
+83) First/last occurrence (lower/upper bound).  
+84) Peak element in array.  
+85) Order-agnostic binary search.
+
+---
+
+## D) Divide & Conquer (86–115)
+86) Merge sort via D&C.  
+87) Quick sort via D&C.  
+88) Binary search via D&C.  
+89) Max subarray (Kadane vs D&C).  
+90) Closest pair of points (plane sweep/D&C).  
+91) Matrix multiplication via D&C.  
+92) Karatsuba multiplication.  
+93) Convex hull (D&C variant).  
+94) Tower of Hanoi (recursion).  
+95) Strassen matrix multiplication.  
+96) Fast power (exp by squaring).  
+97) Fibonacci via D&C (and optimize).  
+98) LCS via naive D&C (and why DP later).  
+99) Quickselect (D&C).  
+100) Min & max of array with fewer comparisons.  
+101) Counting inversions via merge.  
+102) Search in 2D matrix with D&C.  
+103) Majority element via D&C.  
+104) Skyline problem via D&C merge.  
+105) Closest pair sum in unsorted array.  
+106) Polynomial multiplication (D&C).  
+107) Search in rotated sorted array using D&C.  
+108) Largest rectangle in histogram (D&C).  
+109) Recursive binary search on strings.  
+110) Fast exponentiation (pow mod).  
+111) Peak finding via D&C.  
+112) Subarray with given sum via D&C idea.  
+113) Maximum product subarray (contrast D&C vs linear).  
+114) k-th order statistics via D&C.  
+115) Merge intervals (recursive framing).
+
+---
+
+## E) Greedy Algorithms (116–140)
+116) Greedy paradigm: proof sketches (exchange/stays-ahead).  
+117) Activity selection (earliest finish).  
+118) Fractional knapsack.  
+119) Huffman coding (prefix-free).  
+120) MST Prim (greedy property).  
+121) MST Kruskal (cut property).  
+122) Job sequencing with deadlines & profit.  
+123) Coin change (greedy where valid).  
+124) Optimal merge pattern (files).  
+125) Set cover (greedy approximation).  
+126) Egyptian fractions.  
+127) Gas station circuit.  
+128) Minimize Σ Ai×Bi with sorting.  
+129) Max subarray via greedy variants (when valid).  
+130) Min platforms required (trains).  
+131) Assign cookies (children).  
+132) Max meetings in one room.  
+133) Minimize cash flow among friends.  
+134) Fractional knapsack variants.  
+135) Max non-overlapping intervals on timeline.  
+136) Huffman encode/decode practice.  
+137) Greedy coin exchange variants.  
+138) Job scheduling w/ profit maximization.  
+139) Min cost to connect ropes.  
+140) Max sum of non-adjacent (contrast greedy vs DP).
+
+---
+
+## F) Dynamic Programming (141–180)
+141) DP paradigm (optimal substructure & overlapping subproblems).  
+142) Memoization vs tabulation.  
+143) Fibonacci (top-down & bottom-up).  
+144) Factorial with DP (demo redundancy).  
+145) LCS (table + reconstruction).  
+146) Longest common substring.  
+147) LIS (O(n²) & O(n log n)).  
+148) Edit distance (Levenshtein).  
+149) Coin change (min coins / count ways).  
+150) 0/1 knapsack.  
+151) Unbounded knapsack.  
+152) Matrix chain multiplication.  
+153) Optimal BST (DP over intervals).  
+154) Partition / subset sum.  
+155) Min jumps to reach end.  
+156) Max sum increasing subsequence.  
+157) Rod cutting.  
+158) Egg dropping puzzle (optimized).  
+159) Ways to reach n-th stair.  
+160) Min cost path in matrix.  
+161) Maximum product subarray (DP view).  
+162) Palindrome partitioning (min cuts).  
+163) Count distinct subsequences.  
+164) Number of ways to make change.  
+165) Burst balloons.  
+166) Longest palindromic subsequence.  
+167) Longest palindromic substring.  
+168) TSP DP (bitmask).  
+169) Min ops to convert A→B (ops set).  
+170) Subset sum decision/count.  
+171) Cutting rope for max product.  
+172) Maximum rectangle in binary matrix.  
+173) Dice throw ways.  
+174) Max sum rectangle in 2D matrix.  
+175) Count paths in grid with obstacles.  
+176) Max length chain of pairs.  
+177) Max path sum in triangle (bottom-up).  
+178) Paint fence ways.  
+179) Min cost to cut a stick.  
+180) Stock buy/sell DP variants (k transactions, cooldown, fee).
+
+---
+
+## G) Backtracking & Branch-&-Bound (181–200)
+181) N-Queens.  
+182) Rat in a maze.  
+183) Sudoku solver.  
+184) Hamiltonian cycle.  
+185) Knight’s tour.  
+186) Word search on grid.  
+187) Generate all subsets (power set).  
+188) Generate all permutations.  
+189) Graph coloring (m-coloring).  
+190) TSP via branch-and-bound (lower bounds).  
+191) Assignment problem (B&B; contrast Hungarian).  
+192) Maze generation via backtracking.  
+193) Generate all k-combinations.  
+194) Max sum path in maze (backtrack).  
+195) Palindromic partitions of a string.  
+196) Sum of subsets (meet constraints).  
+197) Generate valid parentheses.  
+198) K-partition of set.  
+199) Maximum independent set (backtrack).  
+200) Optimal assignment via backtracking (search tree pruning).
+
+---
+
+### Bonus: How to Practice Effectively
+- **Prove or justify** greedy/DP choices (counterexamples or exchange arguments).  
+- **Trace tables** for DP; **draw recursion trees** for D&C/backtracking.  
+- Keep a small **complexity crib sheet** (common data structure ops, graph algos).  
+- Tag problems by **paradigm** (Greedy/DP/D&C/Graph) and **pattern** (two-pointer, sweep, heap, bitmask).
+
+---
+
+### Want a printable or trackable version?
+I can export this as:
+- **PDF checklist** (with tick boxes & notes),
+- **CSV/Notion sheet** (Topic • Problem • Status • Notes • Difficulty),
+- or a **daily practice plan** (30-day DAA roadmap).
+Tell me your preferred format and I’ll generate it.

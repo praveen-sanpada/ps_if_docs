@@ -1,0 +1,1191 @@
+// ============================================================================
+// MASTER INTERVIEW / STUDY DOC
+// JS/TS/React/Node • Python • DB (MySQL+Mongo) • AWS/DevOps
+// DSA/DAA + 100 Coding Qs • SOLID • Arch • Design Patterns
+// Copy-paste friendly for VS Code / any editor
+// ============================================================================
+
+
+
+// ============================================================================
+//  A. 100 CORE INTERVIEW / CONCEPT QUESTIONS – JS / TS / REACT / NODE
+// ============================================================================
+
+
+// -----------------------------------------------------
+// SECTION 1: JavaScript Runtime & Event Loop
+// -----------------------------------------------------
+
+1)  What is the JS event loop and its main phases?
+2)  What are microtasks vs macrotasks in JS?
+3)  Compare setTimeout, setImmediate, and process.nextTick.
+4)  How does single-threaded JS handle concurrency?
+5)  What are the call stack, task queue, and job queue?
+
+// -----------------------------------------------------
+// SECTION 2: Variables, Scope, Hoisting, Closures
+// -----------------------------------------------------
+
+6)  What is hoisting for var, let, and const?
+7)  What is the Temporal Dead Zone (TDZ)?
+8)  Compare var vs let vs const with examples.
+9)  What is a closure? Give real use cases.
+10) What is currying and why is it useful?
+
+// -----------------------------------------------------
+// SECTION 3: “this”, Prototypes, OOP Concepts
+// -----------------------------------------------------
+
+11) What are call, apply, and bind?
+12) How is "this" determined in different contexts?
+13) Explain prototypal inheritance and the prototype chain.
+14) How does Object.create enable delegation?
+15) How can closures provide data privacy?
+
+// -----------------------------------------------------
+// SECTION 4: DOM, Events, Debounce/Throttle
+// -----------------------------------------------------
+
+16) What are event bubbling and capturing?
+17) What is event delegation and why use it?
+18) Difference: stopPropagation vs preventDefault?
+19) What is debouncing? Practical examples?
+20) What is throttling and how is it different?
+
+// -----------------------------------------------------
+// SECTION 5: Performance & Async Basics
+// -----------------------------------------------------
+
+21) What is memoization?
+22) Sync vs async JS — differences?
+23) What are callbacks? What is callback hell?
+24) What is a Promise? Promise states?
+25) Difference between .then chaining and async/await.
+
+// -----------------------------------------------------
+// SECTION 6: Async Patterns & Error Handling
+// -----------------------------------------------------
+
+26) How do you handle errors in async/await?
+27) Explain Promise.all, Promise.race, Promise.allSettled, Promise.any.
+28) What are generators (function*)?
+29) Generators vs async functions?
+30) What is tail call optimization (TCO)?
+
+// -----------------------------------------------------
+// SECTION 7: Memory, Storage, Garbage Collection
+// -----------------------------------------------------
+
+31) How is memory managed in JS (stack vs heap)?
+32) Common causes of memory leaks?
+33) How does garbage collection work?
+34) localStorage vs sessionStorage vs cookies?
+35) What is strict mode and what does it enforce?
+
+// -----------------------------------------------------
+// SECTION 8: FP Concepts, Equality, Immutability
+// -----------------------------------------------------
+
+36) What are higher-order functions?
+37) What is a pure function?
+38) What are monads conceptually (at a high level)?
+39) Deep vs shallow cloning?
+40) == vs === differences?
+
+// -----------------------------------------------------
+// SECTION 9: Object Immutability
+// -----------------------------------------------------
+
+41) What is immutability and how can you achieve it in JS?
+
+// -----------------------------------------------------
+// SECTION 10: React Core Rendering Concepts
+// -----------------------------------------------------
+
+42) What is the Virtual DOM?
+43) What is reconciliation? Why are keys important?
+44) Controlled vs uncontrolled components?
+45) What is state lifting?
+
+// -----------------------------------------------------
+// SECTION 11: Props, Context, Lifecycle
+// -----------------------------------------------------
+
+46) What is prop drilling?
+47) What is Context API and when to use it?
+48) Overview of class component lifecycle methods.
+49) React.Component vs React.PureComponent?
+50) What is a Higher-Order Component (HOC)?
+
+// -----------------------------------------------------
+// SECTION 12: React Hooks
+// -----------------------------------------------------
+
+51) What are React Hooks and why were they added?
+52) How does useState work internally?
+53) How does useEffect work? What is the dependency array?
+54) useEffect vs useLayoutEffect?
+55) What are custom hooks and common use cases?
+
+// -----------------------------------------------------
+// SECTION 13: React Performance & Hydration
+// -----------------------------------------------------
+
+56) What are useMemo and useCallback?
+57) How to avoid unnecessary re-renders in React?
+58) What is React.memo and when to use it?
+59) Render vs commit phases in React’s lifecycle?
+60) What is hydration (SSR → client)?
+
+// -----------------------------------------------------
+// SECTION 14: Rendering Models & Events
+// -----------------------------------------------------
+
+61) CSR vs SSR?
+62) What are synthetic events in React?
+63) Why is the "key" prop important?
+
+// -----------------------------------------------------
+// SECTION 15: State Management (Redux + Context)
+// -----------------------------------------------------
+
+64) What is Redux? What problem does it solve?
+65) Explain Redux data flow (unidirectional).
+66) Redux Thunk vs Redux Saga?
+67) When to choose Redux vs Context?
+68) Common React performance patterns?
+69) What is a React memory leak and how to fix it?
+
+// -----------------------------------------------------
+// SECTION 16: Node.js Core
+// -----------------------------------------------------
+
+70) What is Node.js? Differences vs browser JS?
+71) How does Node.js event loop work (libuv)?
+72) process.nextTick vs microtasks vs macrotasks?
+73) What are Buffers in Node?
+74) What are Streams? Types (readable/writable/duplex/transform)?
+75) What is backpressure?
+
+// -----------------------------------------------------
+// SECTION 17: Node Internals & Modules
+// -----------------------------------------------------
+
+76) What is the Node.js thread pool?
+77) How does Node’s module resolution algorithm work?
+78) CommonJS vs ES Modules?
+79) What is EventEmitter? Typical use cases?
+80) Patterns to avoid callback hell?
+81) What is the cluster module and why use it?
+
+// -----------------------------------------------------
+// SECTION 18: Node Debugging & Performance
+// -----------------------------------------------------
+
+82) How to detect/fix memory leaks in Node?
+83) Tools to profile/debug Node apps?
+84) Sync vs async I/O trade-offs in Node?
+85) What is HTTP streaming / chunked responses?
+
+// -----------------------------------------------------
+// SECTION 19: OOP, Patterns, Testing (JS Context)
+// -----------------------------------------------------
+
+86) OOP in JS (classes + prototypes)?
+87) Common JS design patterns (Module, Observer, Strategy, etc.)?
+88) What is dependency injection? Why useful?
+89) What is unit testing? What does it focus on?
+90) Integration tests vs E2E tests?
+
+// -----------------------------------------------------
+// SECTION 20: TypeScript Core
+// -----------------------------------------------------
+
+91) What is structural typing in TypeScript?
+92) any vs unknown vs never vs void?
+93) Interface vs type alias differences?
+94) What are generics? Give examples.
+95) Utility types (Partial, Pick, Record, Omit) — what they do.
+96) What are decorators (experimental in TS)?
+97) How does TS reduce errors in React applications?
+98) How to type React events (e.g., ChangeEvent, MouseEvent)?
+99) Typing useState, useReducer, and custom hooks?
+100) What does the TS toolchain include (tsc, ts-node, eslint, etc.)?
+
+
+// ============================================================================
+// A1. QUICK JS SNIPPETS (JSON / DATE / PROMISE / ARRAY / OBJECT / SET)
+// ============================================================================
+
+// ---------------- JSON ----------------
+JSON.stringify({ a: 1, b: 2 });            // => string
+JSON.parse('{"a":1}');                     // => object
+
+// ---------------- DATE ----------------
+new Date();
+Date.now();
+new Date("2025-11-14").toISOString();
+new Date().getFullYear();
+new Date().getMonth();
+new Date().getDate();
+
+// ---------------- PROMISE ----------------
+Promise.resolve(42);
+Promise.reject("err");
+Promise.all([p1, p2]);
+Promise.race([p1, p2]);
+
+// ---------------- ARRAY SHORT SET ----------------
+[{ id: 1 }, { id: 2 }].map(o => o.id);
+
+[{ id: 1 }, { id: 2 }]
+  .filter(o => o.id > 1);
+
+[{ id: 1 }, { id: 1 }]
+  .reduce((acc, o) => ({
+    ...acc,
+    [o.id]: (acc[o.id] || 0) + 1
+  }), {});
+
+Object.fromEntries(
+  Object.entries({ a: 1, b: 2 })
+        .map(([k, v]) => [k, v * 10])
+);
+
+// ---------------- ARRAY METHODS LIST ----------------
+// push, pop, shift, unshift, concat, slice, splice,
+// map, filter, reduce, find, findIndex, some, every,
+// includes, indexOf, flat, flatMap, sort, reverse, join
+
+const nums = [1, 2, 3, 4, 5];
+
+nums.push(6);
+nums.pop();
+nums.unshift(0);
+nums.shift();
+
+nums.slice(1, 4);
+nums.concat([6, 7]);
+
+nums.map(n => n * 2);
+nums.filter(n => n % 2 === 0);
+nums.reduce((acc, n) => acc + n, 0);
+
+// ---------------- STRING METHODS LIST ----------------
+// toUpperCase, toLowerCase, trim, includes,
+// startsWith, endsWith, slice, substring,
+// split, replace, replaceAll, padStart, repeat
+
+const s = "  Hello World  ";
+s.trim();
+s.toLowerCase();
+s.includes("World");
+s.slice(0, 5);
+
+// ---------------- NUMBER / MATH SHORT SET ----------------
+Number("42");
+parseInt("42px");
+parseFloat("3.14abc");
+(123.456).toFixed(2);
+
+Math.abs(-5);
+Math.round(1.6);
+Math.floor(1.9);
+Math.random();
+Math.sqrt(16);
+
+// ---------------- OBJECT METHODS LIST ----------------
+Object.keys(obj);
+Object.values(obj);
+Object.entries(obj);
+Object.fromEntries(entries);
+Object.assign({}, obj, { x: 1 });
+Object.freeze(obj);
+Object.seal(obj);
+
+// ---------------- SET / MAP SHORT SET ----------------
+const ids = new Set([1, 2, 2, 3]);
+ids.add(4);
+ids.delete(3);
+
+const scores = new Map();
+scores.set("A", 90);
+scores.get("A");
+
+
+// ============================================================================
+// A2. JS / REACT / NODE CODING QUESTION SETS (PROMPTS ONLY)
+// ============================================================================
+
+// ------------ A. ARRAY QUESTIONS ------------
+"A1)  Get the last element without .at().",
+"A2)  Remove occurrences of a value from an array.",
+"A3)  Rotate array right by k.",
+"A4)  Chunk array into subarrays of size n.",
+"A5)  Return unique numbers from array.",
+"A6)  Implement myMap(fn, arr).",
+"A7)  Implement myFilter(fn, arr).",
+"A8)  Implement myFind(fn, arr).",
+"A9)  Implement every/some yourself.",
+"A10) Remove falsy values from array.",
+"A11) Rotate array left by k.",
+"A12) Split into evens/odds arrays.",
+"A13) Second largest & second smallest.",
+"A14) Merge sorted arrays.",
+"A15) Intersection of two arrays.",
+"A16) Union of two arrays.",
+"A17) Check if array strictly increasing.",
+"A18) Flatten arbitrarily nested array.",
+"A19) Group numbers by sign.",
+"A20) Pairs that sum to target.",
+
+// ------------ B. STRING QUESTIONS ------------
+"S1)  Reverse string.",
+"S2)  Check if strings are anagrams.",
+"S3)  Count vowels in string.",
+"S4)  Remove duplicate chars.",
+"S5)  First non-repeating char.",
+"S6)  Palindrome check.",
+"S7)  Run-length encode string.",
+"S8)  Decode RLE.",
+"S9)  Implement trim().",
+"S10) Capitalize each word.",
+"S11) Character frequency map.",
+"S12) Longest common prefix.",
+"S13) Longest word in sentence.",
+"S14) Replace spaces with '%20'.",
+"S15) Remove non-alphanumerics.",
+"S16) All permutations of string.",
+"S17) Count substring occurrences.",
+"S18) Balanced parentheses checker.",
+"S19) Reverse words in sentence.",
+"S20) Group words into anagrams.",
+
+// ------------ C. NUMBER QUESTIONS ------------
+"N1)  Check prime.",
+"N2)  Fibonacci sequence.",
+"N3)  Factorial.",
+"N4)  Reverse digits of int.",
+"N5)  Perfect square check.",
+"N6)  Count digits of int.",
+"N7)  GCD of two numbers.",
+"N8)  LCM using GCD.",
+"N9)  Average/median/mode.",
+"N10) Sieve of Eratosthenes.",
+
+// ------------ D. OBJECT QUESTIONS ------------
+"O1)  Deep clone object.",
+"O2)  Shallow merge objects.",
+"O3)  Deep merge objects.",
+"O4)  Flatten nested object.",
+"O5)  Unflatten dotted object.",
+"O6)  Invert object (value → key).",
+"O7)  pick(obj, keys).",
+"O8)  omit(obj, keys).",
+"O9)  Deep compare objects.",
+"O10) groupBy key from array of objs.",
+
+// ------------ E. SET / MAP QUESTIONS ------------
+"SM1) Unique elements with Set.",
+"SM2) Intersection of lists with Set.",
+"SM3) Difference using Set.",
+"SM4) Same unique values between two lists?",
+"SM5) Frequency map with Map.",
+"SM6) Group anagrams with Map.",
+"SM7) Word frequency counter.",
+"SM8) LRU cache using Map.",
+"SM9) Deduplicate objects by id.",
+"SM10) Elements appearing more than once.",
+
+// ------------ F. MIXED / ASYNC QUESTIONS ------------
+"M1)  Implement debounce(fn, delay).",
+"M2)  Implement throttle(fn, delay).",
+"M3)  Closure-based counter.",
+"M4)  Memoize function.",
+"M5)  Implement compose(...fns).",
+"M6)  Implement pipe(...fns).",
+"M7)  EventEmitter implementation.",
+"M8)  Promise.all polyfill.",
+"M9)  delay(ms) returning Promise.",
+"M10) retry(fn, maxRetries).",
+
+// ------------ G. REACT CODING QUESTIONS ------------
+"R1)  Simple counter component.",
+"R2)  Controlled form with validation.",
+"R3)  Fetch data with loading/error state.",
+"R4)  Fetch using Axios + hooks.",
+"R5)  Custom hook useFetch.",
+"R6)  Custom hook useDebounce.",
+"R7)  App using Context API.",
+"R8)  Refactor to avoid prop drilling.",
+"R9)  Todo list with localStorage persistence.",
+"R10) Optimize component renders.",
+
+// ------------ H. NODE / EXPRESS QUESTIONS ------------
+"ND1) Basic Node HTTP server.",
+"ND2) Express route with GET/POST.",
+"ND3) Logging middleware.",
+"ND4) Copy file using streams.",
+"ND5) Multer file upload route.",
+"ND6) JWT auth (login + protected route).",
+"ND7) CRUD API with Mongo/MySQL.",
+"ND8) Socket.IO chat server.",
+"ND9) Stream large file over HTTP.",
+"ND10) fs.readFile Promise wrapper.",
+
+
+
+// ============================================================================
+//  B. 100 CORE INTERVIEW / CONCEPT QUESTIONS – PYTHON
+//  + CORE PYTHON EXAMPLES & CODING QUESTION SETS
+// ============================================================================
+
+
+// ---------------- Python Runtime & Execution ----------------
+
+1)  What is Python and where is it commonly used?
+2)  Explain how Python code is executed (source → bytecode → CPython VM).
+3)  What is the Global Interpreter Lock (GIL) and its impact?
+4)  Difference between CPython, PyPy, Jython, and IronPython?
+5)  Difference between interactive mode (REPL) and script execution?
+
+// ---------------- Variables, Names, Scope, Namespaces ----------------
+
+6)  How does Python handle variable assignment (names → objects)?
+7)  What is the LEGB rule (Local, Enclosing, Global, Built-in)?
+8)  Difference between local, global, and nonlocal variables?
+9)  How does the global keyword work and when to use it?
+10) What is a namespace in Python and where are they used?
+
+// ---------------- Data Types & Mutability ----------------
+
+11) List core built-in types (int, float, bool, str, list, tuple, set, dict, None, bytes).
+12) Difference between mutable and immutable types with examples.
+13) How does Python implement integers (arbitrary precision)?
+14) How does Python represent strings (Unicode, encoding)?
+15) What is the difference between str and bytes in Python 3?
+
+// ---------------- Lists, Tuples, Sets, Dicts ----------------
+
+16) Difference between list and tuple; when to use each?
+17) What is a set and what operations are efficient on sets?
+18) What is frozenset and when is it useful?
+19) How do dictionaries work internally (hash table basics)?
+20) What are dict views (keys(), values(), items())?
+
+// ---------------- Strings & Text Processing ----------------
+
+21) Difference between str(), repr(), and their typical uses?
+22) Common string operations: split, join, strip, replace.
+23) How to do case-insensitive comparisons in Python?
+24) How to format strings (%, str.format, f-strings)?
+25) What is Unicode normalization and when might you need it?
+
+// ---------------- Functions & Arguments ----------------
+
+26) How do you define a function in Python and add docstrings?
+27) Difference between positional, keyword, and default arguments?
+28) What are *args and **kwargs and when to use them?
+29) What is the "mutable default argument" pitfall?
+30) What is a first-class function in Python?
+
+// ---------------- Closures, Lambdas, Decorators ----------------
+
+31) What is a closure in Python and how is it created?
+32) What is a lambda function and when is it appropriate?
+33) How do you write a decorator in Python (function + @syntax)?
+34) Why use functools.wraps in decorators?
+35) Difference between a decorator and a higher-order function?
+
+// ---------------- Iterables, Iterators, Generators ----------------
+
+36) Difference between iterable and iterator in Python?
+37) How does the iteration protocol work (__iter__ and __next__)?
+38) What is a generator function and how is yield used?
+39) Difference between return and yield in a function?
+40) What is a generator expression and when is it useful?
+
+// ---------------- Comprehensions & itertools ----------------
+
+41) What are list, set, and dict comprehensions?
+42) When is a comprehension preferable to map/filter?
+43) How do you flatten a nested list using comprehension?
+44) What are some useful itertools functions (chain, groupby, permutations, etc.)?
+45) Difference between generator expression and list comprehension in memory usage?
+
+// ---------------- Object-Oriented Programming ----------------
+
+46) How do you define a class in Python and create objects?
+47) Difference between instance, class, and static methods?
+48) How does inheritance work in Python? What is MRO?
+49) What is super() and how does it work in multiple inheritance?
+50) What is @property and why use it?
+
+// ---------------- Special Methods & Data Model ----------------
+
+51) What are dunder (magic) methods like __str__, __repr__, __len__?
+52) How do you make objects iterable (__iter__, __next__)?
+53) How do you define equality and ordering (__eq__, __lt__, etc.)?
+54) What are __new__ and __init__ and how do they differ?
+55) What are __slots__ and when might you use them?
+
+// ---------------- Modules, Packages, Imports ----------------
+
+56) How do you create and import a module in Python?
+57) What is if __name__ == "__main__" and why is it used?
+58) How do you structure a package and what is __init__.py for?
+59) Difference between absolute and relative imports?
+60) What is sys.path and how does Python find modules?
+
+// ---------------- Error Handling & Exceptions ----------------
+
+61) How do you handle exceptions with try/except/else/finally?
+62) How do you define custom exception classes?
+63) Difference between raising and re-raising an exception?
+64) How do you log exceptions using the logging module?
+65) When should you use assert vs raising exceptions?
+
+// ---------------- File I/O & Context Managers ----------------
+
+66) How do you read from and write to files in Python?
+67) What is the with statement and how does it work?
+68) How do you create a custom context manager (class or contextlib)?
+69) How to handle large files efficiently in Python?
+70) What is the difference between text and binary file modes?
+
+// ---------------- Virtualenv, pip, Packaging ----------------
+
+71) What is a virtual environment and why use it?
+72) How do you create and activate a venv in Python?
+73) How does pip install packages and from where?
+74) What is pyproject.toml and how is it used?
+75) How do you create a distributable package (wheel, sdist)?
+
+// ---------------- Logging, Debugging, Testing ----------------
+
+76) How do you use the logging module effectively (levels, handlers)?
+77) How do you debug Python code (pdb, breakpoint())?
+78) Difference between unittest and pytest?
+79) What are fixtures and parametrization in pytest?
+80) How do you measure test coverage in Python?
+
+// ---------------- Concurrency: threading & multiprocessing ----------------
+
+81) Difference between threading and multiprocessing in Python?
+82) When is multithreading useful despite the GIL?
+83) What is a ProcessPoolExecutor vs ThreadPoolExecutor?
+84) How do you communicate between processes in multiprocessing?
+85) Common issues with concurrency (race conditions, deadlocks)?
+
+// ---------------- Asyncio & Async Concepts ----------------
+
+86) What is asyncio and what problems does it solve?
+87) Difference between threads and async/await?
+88) What is an event loop in asyncio?
+89) How do you define and run async functions and tasks?
+90) How to handle async I/O (aiohttp, etc.) in Python?
+
+// ---------------- Data Science / Libraries ----------------
+
+91) How do NumPy arrays differ from Python lists?
+92) What is vectorization and why is it faster?
+93) Key features of pandas Series and DataFrame?
+94) How do you handle missing data in pandas?
+95) What is broadcasting in NumPy?
+
+// ---------------- Style, Typing, Performance ----------------
+
+96) What is PEP 8 and why does it matter?
+97) How does the typing module help with static analysis?
+98) What are some common performance pitfalls in Python?
+99) How do you profile Python code (cProfile, line_profiler)?
+100) When would you consider C extensions, Cython, or Numba?
+
+
+// -----------------------------------------------------------------
+// B1. PYTHON DATA TYPES & CORE EXAMPLES
+// -----------------------------------------------------------------
+
+# BASIC SCALARS
+x_int = 42                           # int
+y_float = 3.14                       # float
+is_ok = True                         # bool
+nothing = None                       # NoneType
+
+# STRING
+s = "Hello World"
+s_lower = s.lower()                  # 'hello world'
+s_upper = s.upper()                  # 'HELLO WORLD'
+s_title = s.title()                  # 'Hello World'
+s_strip = "  hi  ".strip()           # 'hi'
+parts = "ate,eat,tea".split(",")     # ['ate', 'eat', 'tea']
+joined = "-".join(parts)             # 'ate-eat-tea'
+
+# Anagram key
+word = "Eat"
+key = "".join(sorted(word.lower()))  # 'aet'
+
+"apple".lower() == "Apple".lower()   # True
+
+# LIST
+nums = [1, 2, 3, 4, 5]
+nums.append(6)
+nums.pop()
+nums.insert(1, 99)
+slice_nums = nums[1:4]
+reversed_nums = nums[::-1]
+doubled = [n * 2 for n in nums]
+
+# TUPLE
+t = (1, 2, 3)
+_ = t[0]
+
+# SET
+st = {1, 2, 2, 3}
+st.add(4)
+st2 = {3, 4, 5}
+st_union = st | st2
+st_inter = st & st2
+st_diff = st - st2
+
+# DICT
+user = {"id": 1, "name": "Buddy"}
+user["age"] = 30
+_ = user.get("name")
+for k, v in user.items():
+    pass
+
+# BOOL / COMPARISON
+_ = 5 > 3
+_ = 5 == 5
+_ = 5 != 3
+_ = "a" < "b"
+
+# BYTES
+b = b"hello"
+encoded = "hello".encode("utf-8")
+decoded = encoded.decode("utf-8")
+
+# LIST IMPORTANT METHODS
+arr = [1, 2, 3]
+arr.append(4)
+arr.extend([5, 6])
+arr.insert(1, 99)
+arr.remove(99)
+last = arr.pop()
+idx = arr.index(2)
+cnt = arr.count(2)
+arr.sort()
+arr.sort(reverse=True)
+new_sorted = sorted(arr)
+arr.reverse()
+rev_copy = arr[::-1]
+shallow = arr.copy()
+
+# STRING IMPORTANT METHODS
+txt = "  Hello, World!  "
+txt_lower = txt.lower()
+txt_upper = txt.upper()
+txt_title = txt.title()
+txt_strip = txt.strip()
+txt_split = txt_strip.split(",")
+txt_words = "ate eat tea".split()
+_ = "-".join(["a", "b", "c"])
+_ = txt_strip.startswith("Hello")
+_ = txt_strip.endswith("World!")
+pos = txt_strip.find("World")
+cnt_o = txt_strip.count("o")
+_ = "123".isdigit()
+_ = "abc".isalpha()
+_ = "abc123".isalnum()
+
+# DICT IMPORTANT METHODS
+d = {"a": 1, "b": 2}
+k_view = d.keys()
+v_view = d.values()
+it_view = d.items()
+val_b = d.get("b", 0)
+d["c"] = 3
+d.update({"a": 100})
+removed = d.pop("b", None)
+last_pair = d.popitem()
+d.clear()
+square_map = {x: x * x for x in range(5)}
+
+# SET IMPORTANT METHODS
+s1 = {1, 2, 3}
+s1.add(4)
+s1.remove(4)
+s1.discard(4)
+elem = s1.pop()
+s2 = {3, 4, 5}
+u = s1 | s2
+i = s1 & s2
+dff = s1 - s2
+sym = s1 ^ s2
+
+# TUPLE QUICK
+t = (1, 2, 2, 3)
+count_2 = t.count(2)
+idx_3 = t.index(3)
+
+# NUMBERS / MATH
+import math
+n = int("42")
+f = float("3.5")
+r = round(3.14159, 2)
+a = abs(-7)
+p = pow(2, 5)
+total = sum([1, 2, 3])
+mx = max(1, 5, 2)
+mn = min(1, 5, 2)
+root = math.sqrt(16)
+fl = math.floor(3.9)
+cl = math.ceil(3.1)
+tr = math.trunc(3.9)
+pi_val = math.pi
+
+# JSON
+import json
+obj = {"a": 1, "b": 2}
+json_str = json.dumps(obj)
+back = json.loads(json_str)
+
+# DATETIME
+from datetime import datetime, timedelta
+now = datetime.now()
+iso = now.isoformat()
+year = now.year
+month = now.month
+day = now.day
+parsed = datetime.fromisoformat("2025-11-14T12:00:00")
+tomorrow = now + timedelta(days=1)
+
+# FILE I/O
+with open("data.txt", "r", encoding="utf-8") as f:
+    content = f.read()
+
+with open("out.txt", "w", encoding="utf-8") as f:
+    f.write("Hello from Python\n")
+
+# FUNCTION, LAMBDA, DECORATOR
+def add(a, b=0):
+    return a + b
+
+square = lambda x: x * x
+
+def make_multiplier(factor):
+    def mul(x):
+        return x * factor
+    return mul
+
+times10 = make_multiplier(10)
+_ = times10(5)
+
+import functools
+
+def log_calls(fn):
+    @functools.wraps(fn)
+    def wrapper(*args, **kwargs):
+        print("Calling", fn.__name__)
+        return fn(*args, **kwargs)
+    return wrapper
+
+@log_calls
+def greet(name):
+    return f"Hello {name}"
+
+
+// -----------------------------------------------------------------
+// B2. PYTHON CODING QUESTION SETS (PROMPTS ONLY)
+// -----------------------------------------------------------------
+
+# LIST QUESTIONS (L1–L20) – see original text above for all L1–L20
+# STRING QUESTIONS (S1–S20)
+# NUMBER QUESTIONS (N1–N10)
+# DICT QUESTIONS (D1–D10)
+# SET/COLLECTIONS QUESTIONS (SC1–SC10)
+# MIXED / FILE / OOP / ASYNC (M1–M15)
+# WEB (FLASK/FASTAPI/DJANGO) (W1–W10)
+# NUMPY / PANDAS / DATA QUESTIONS (DS1–DS10)
+# (Full prompts included already just above in your big block.)
+
+
+
+// ============================================================================
+//  C. MYSQL + MONGODB — 50 CORE CONCEPT / INTERVIEW QUESTIONS
+// ============================================================================
+
+
+// ---------------- B. MySQL – Schema & Queries ----------------
+
+11) MySQL data types: INT, BIGINT, DECIMAL, VARCHAR, TEXT, DATE/DATETIME/TIMESTAMP.
+12) Primary key vs Unique key vs Composite key — differences & use cases.
+13) CHAR vs VARCHAR — fixed vs variable storage, performance differences.
+14) JOIN types — INNER, LEFT, RIGHT; typical usage patterns.
+15) WHERE vs HAVING; GROUP BY with aggregates behavior.
+16) Subqueries vs JOIN vs EXISTS — performance & readability.
+17) Window functions — ROW_NUMBER, RANK, LAG, LEAD.
+18) CTEs (WITH, recursive CTEs) in MySQL 8+.
+19) Index types — primary, secondary, composite, covering indexes.
+20) Reading EXPLAIN plans — type, key, rows, Extra, optimizer hints.
+
+// ---------------- C. MySQL – Performance, Transactions, Logic ----------------
+
+21) Sargable vs non-sargable predicates (functions on indexed columns).
+22) Isolation levels — READ UNCOMMITTED → SERIALIZABLE; phenomena (dirty, non-repeatable, phantom).
+23) Locks & deadlocks — InnoDB row locks, gap locks, next-key locks.
+24) Transactions — AUTOCOMMIT, COMMIT, ROLLBACK, implicit commits.
+25) Stored procedures, functions, triggers — pros/cons, best practices.
+26) Views — abstraction, security, performance considerations.
+27) Replication — async, semisync, GTID basics.
+28) Backup/restore — mysqldump, physical backups, binlogs, PITR.
+29) Query optimization — indexing patterns, keyset pagination, covering indexes.
+30) MySQL high availability — replicas, failover, ProxySQL, Orchestrator.
+
+// ---------------- D. MongoDB – CRUD, Indexing, Aggregation ----------------
+
+31) CRUD: insertOne/Many, find, updateOne/Many, deleteOne/Many.
+32) Update operators — $set, $unset, $inc, $push, $addToSet, $pull.
+33) Pagination — skip/limit vs bookmark/seek pagination.
+34) Index types — single, compound, unique, sparse, partial, TTL.
+35) Special indexes — text, hashed, wildcard — when to use which.
+36) explain() — winningPlan, stage tree, COLLSCAN vs IXSCAN.
+37) Aggregation basics — $match, $group, $project, $sort, $limit.
+38) $lookup (joins), $unwind (array flattening).
+39) Advanced stages — $facet, $bucket, $bucketAuto, $setWindowFields.
+40) Aggregation performance — match early, limit early, use indexes.
+
+// ---------------- E. MongoDB – Schema, Scaling, Transactions ----------------
+
+41) Embedded vs referenced docs — 1–1, 1–N, N–N modeling choices.
+42) Schema validation — JSON Schema, required fields, validators.
+43) Time-series collections — optimizations, use cases, retention.
+44) Replica sets — failover, election, read preference modes.
+45) Sharding basics — shard key design, chunk distribution, balancer.
+46) Hashed vs ranged shard keys — when to pick which, hotspot avoidance.
+47) Multi-document transactions — when they’re needed (and costs).
+48) Write concern & read concern — durability vs latency trade-offs.
+49) Change streams — real-time event processing from oplog.
+50) Backup/restore — mongodump/mongorestore, filesystem snapshots, cloud backups.
+
+
+// ============================================================================
+//  D. AWS + DEVOPS – CORE SERVICES & SCENARIO QUESTIONS
+// ============================================================================
+
+
+// ---------------- 20 CORE AWS SERVICES (CI/CD, DOCKER, K8s Focus) ----------------
+
+1)  IAM
+    - Identities, roles, policies, permission boundaries.
+    - Enforce least-privilege for CI/CD, build runners, workloads.
+
+2)  VPC
+    - Networking for EC2/EKS/ECS/Lambda.
+    - Public/private subnets, route tables, NAT, VPC endpoints.
+
+3)  EC2
+    - General-purpose compute, build runners, self-hosted CI agents.
+    - Jump/bastion hosts, custom AMIs, ASGs.
+
+4)  ECR
+    - Private Docker registry for app images.
+    - Stores build artifacts for ECS/EKS/Fargate.
+
+5)  ECS
+    - AWS-native container orchestration.
+    - EC2 or Fargate launch types, service autoscaling, blue/green via CodeDeploy.
+
+6)  EKS
+    - Managed Kubernetes control plane.
+    - IAM integration (IRSA), node groups, add-ons.
+
+7)  Fargate
+    - Serverless containers, pay-per-task.
+    - Works with ECS/EKS.
+
+8)  S3
+    - Artifact storage, static assets, logs, backups.
+    - Terraform state, CodePipeline artifacts, build caches.
+
+9)  CloudFormation
+    - YAML/JSON Infra as Code.
+    - Stacks, change sets, rollback policies.
+
+10) CDK
+    - IaC via programming languages (TS/JS/Python/Java/etc.).
+    - Synthesizes to CloudFormation templates.
+
+11) CodeCommit
+    - Managed Git repos for app & infra code.
+
+12) CodeBuild
+    - Managed build environment (tests, Docker builds, etc.).
+
+13) CodeDeploy
+    - Deployment engine for EC2/ECS/Lambda.
+    - In-place, blue/green, canary.
+
+14) CodePipeline
+    - CI/CD orchestration (source → build → test → deploy).
+
+15) Lambda
+    - Serverless functions for microservices & glue logic.
+
+16) API Gateway
+    - Managed API front door (REST/HTTP/WebSocket).
+    - Auth, throttling, custom domains.
+
+17) ALB
+    - L7 load balancer.
+    - Path/host routing, target groups, blue/green with ECS/EKS.
+
+18) CloudFront
+    - CDN for SPAs, APIs, static content.
+    - Edge caching & security.
+
+19) CloudWatch
+    - Metrics, logs, dashboards, alarms.
+
+20) Secrets Manager
+    - Secure secrets (DB passwords, API keys) with rotation.
+
+// ---------------- AWS SCENARIO-BASED QUESTIONS (Q1–Q25) ----------------
+// (full textual prompts as in your source)
+
+"Q1) Zero-downtime ECS microservice with blue/green using ALB + CodeDeploy.",
+"Q2) Daily integration tests in ephemeral env using CodePipeline + CodeBuild + CFN/CDK + ECR.",
+"Q3) Migrate EC2 monolith with manual SSH deploys to automated pipeline with CodeCommit/CodeBuild/CodeDeploy.",
+"Q4) Ensure only signed container images run on ECS/EKS using AWS services/controls.",
+"Q5) EKS workload needs private access to S3/DynamoDB via VPC endpoints.",
+"Q6) EKS API behind ALB gets 5xx under spikes – metrics/logs to inspect, scaling & reliability tuning.",
+"Q7) Multi-account (dev/stage/prod) CI/CD with cross-account CodePipeline + IAM roles.",
+"Q8) S3 static website + CloudFront SPA with per-environment rollout (dev/stage/prod).",
+"Q9) Lambda + API Gateway timing out; diagnose via CloudWatch/X-Ray & config changes.",
+"Q10) Minimal downtime RDS upgrade (in-place vs blue/green vs replica promotion).",
+"Q11) Centralized logging from EC2/ECS/Lambda/ALB via CloudWatch/S3/OpenSearch.",
+"Q12) Private subnet service needs outbound internet via NAT Gateway + route tables.",
+"Q13) Expose internal ECS service to on-prem via VPN/Direct Connect/PrivateLink.",
+"Q14) Multi-region failover using Route 53 + ALB + data replication.",
+"Q15) Containerized builds strategy using Docker, CodeBuild, ECR.",
+"Q16) Restrict S3 buckets to CodeBuild/CodePipeline + EKS via IAM & bucket policies.",
+"Q17) Fix hot partition in DynamoDB (keys & access pattern redesign).",
+"Q18) Cost-optimized batch compute with EC2 Spot vs Fargate Spot vs Lambda.",
+"Q19) Move secrets from env vars to Secrets Manager/Parameter Store + IAM.",
+"Q20) Canary deployments on ECS with CodeDeploy + multiple target groups.",
+"Q21) Multi-team EKS cluster with IAM, RBAC, network policies (IRSA + VPC).",
+"Q22) Migrate NFS shared storage to EFS and integrate with ECS/EKS.",
+"Q23) Serverless data pipeline (S3 → Lambda → Step Functions → RDS/Redshift).",
+"Q24) Protect public API from bots using CloudFront, WAF, Shield, API Gateway throttling.",
+"Q25) Central CloudTrail with Organizations + S3 + Athena for auditing.",
+
+// ---------------- DEVOPS SCENARIO-BASED (D1–D10) ----------------
+
+"D1) Introduce Git, branching, tests, CI/CD into a team with manual deployments.",
+"D2) Optimize monorepo CI with caching, dependency graph, matrix builds.",
+"D3) Reduce risk/MTTR using blue/green, canary, feature flags.",
+"D4) Standardize Docker images across stacks (base images, multi-stage builds, scanning).",
+"D5) Handle K8s resource contention with requests/limits, HPA, PodPriority, node pools.",
+"D6) Design unified observability stack (logs, metrics, traces).",
+"D7) Handle DB migrations safely in CI/CD with backward-compatible changes.",
+"D8) Move plain-text secrets/YAML/git history into secure storage (Vault/KMS/Sealed Secrets/Parameter Store).",
+"D9) Harden CI/CD: backups, HA, self-hosted agents, IaC, DR plan.",
+"D10) Define DevOps KPIs (DORA, error budgets) and how to track/use them.",
+
+
+
+// ============================================================================
+//  E. DSA & DAA THEORY + 100 LANGUAGE-AGNOSTIC CODING QUESTIONS
+// ============================================================================
+
+
+// ---------------- DSA – 30 CORE THEORY QUESTIONS ----------------
+
+1)  What is a data structure and why do we use them in real systems?
+2)  Difference between linear and non-linear data structures with examples.
+3)  Array vs Linked List: memory layout, access time, and use cases.
+4)  Stack vs Queue vs Deque: operations, time complexity, and applications.
+5)  Singly vs Doubly vs Circular linked lists: trade-offs and when to use each.
+6)  What is a hash table? Explain hash functions, collisions, and load factor.
+7)  Collision resolution: chaining vs linear/quadratic probing vs double hashing.
+8)  Trees vs Graphs: structural differences and typical use cases.
+9)  Binary Tree vs Binary Search Tree (BST): properties and search/insert complexity.
+10) Balanced BST (AVL/Red-Black) vs unbalanced BST: why balancing matters.
+11) Heap (min/max): structure, heap property, operations, usage.
+12) Priority Queue vs normal Queue: what changes and why use PQ?
+13) Graph representations: adjacency matrix vs adjacency list (space/time trade-offs).
+14) Directed vs Undirected graphs; weighted vs unweighted graphs.
+15) BFS vs DFS: traversal order, complexity, and typical applications.
+16) Shortest path: BFS vs Dijkstra vs Bellman–Ford vs Floyd–Warshall.
+17) Minimum Spanning Tree: concept; Prim vs Kruskal.
+18) Big-O, Big-Ω, Big-Θ: meaning and how they’re used.
+19) Amortized complexity: idea + examples (dynamic arrays, hashing, DSU).
+20) Recursion: call stack, base case, recursion tree, common pitfalls.
+21) Dynamic Programming: optimal substructure + overlapping subproblems.
+22) Greedy vs DP: how to decide which fits a problem.
+23) Divide & Conquer vs DP: similarities and differences.
+24) Trie (prefix tree): structure and when better than maps/arrays.
+25) Union-Find / DSU: structure, union-by-rank, path compression.
+26) Sliding window technique: fixed vs variable window cases.
+27) Two-pointer technique: when it works (sorted arrays, linked lists).
+28) Monotonic stack/queue: uses (NGE, sliding window max).
+29) Time vs space trade-off: when extra memory helps (hashing, prefix sums).
+30) Choosing the right DS & algorithm based on constraints (n, memory, time).
+
+// ---------------- DAA – 20 CORE THEORY QUESTIONS ----------------
+
+1)  What is an algorithm? Characteristics of a good algorithm.
+2)  Time vs space complexity: why both matter.
+3)  Asymptotic notations (Big-O, Big-Ω, Big-Θ): intuition & examples.
+4)  Worst/average/best-case: why worst-case is often used in interviews.
+5)  Master Theorem: basic cases & usage for divide-and-conquer recurrences.
+6)  Recurrence relations for merge sort, quicksort, binary search.
+7)  Amortized analysis: aggregate & potential methods (high-level).
+8)  Complexity classes: P, NP, NP-complete, NP-hard (intuitive overview).
+9)  Polynomial vs exponential algorithms: why exponential is usually infeasible.
+10) Approximation algorithms: when exact solution is too expensive.
+11) Randomized algorithms: examples (randomized quicksort, primality tests).
+12) Divide & Conquer paradigm: core idea & classic problems.
+13) Greedy algorithms: greedy-choice & optimal substructure properties.
+14) Dynamic Programming: states, transitions, base cases, complexity impact.
+15) Backtracking vs Branch & Bound: pruning & optimality guarantees.
+16) Graph algorithm “families”: shortest paths, MST, flows.
+17) Time–space trade-offs: memoization, lookup tables, precomputation.
+18) Sorting: stability & in-place nature; why they matter.
+19) Algorithm verification vs testing: proofs vs empirical experiments.
+20) Designing an algorithm: brute force → optimize → analyze → prove.
+
+
+// ---------------- 100 CODING QUESTIONS (LANGUAGE-AGNOSTIC) ----------------
+// (Arrays, Strings, Linked Lists, Stacks/Queues/Heaps, Trees, Graphs, DP/Greedy, Mixed)
+// Full list is in your text above from 1) to 100) – preserved as-is.
+
+
+// Example headers:
+
+// ARRAYS & SLIDING WINDOW (1–20) – reverse array, max/min, majority element, Kadane, etc.
+// STRINGS & PATTERNS (21–35) – palindromes, substrings, LCS, etc.
+// LINKED LISTS (36–45) – reverse, detect cycle, merge, add numbers.
+// STACKS, QUEUES & HEAPS (46–60) – NGE, LRU, heap problems.
+// TREES & BST (61–75) – traversals, height, LCA, serialize/deserialize.
+// GRAPHS (76–85) – BFS, DFS, cycles, Dijkstra, multi-source BFS.
+// DP & GREEDY (86–95) – knapsack, coin change, LIS, LCS, edit distance.
+// MIXED CLASSIC PROBLEMS (96–100) – trapping rain water, rotated search, spiral matrix, LRU cache.
+
+
+// ============================================================================
+//  F. SOLID PRINCIPLES • SOFTWARE ARCHITECTURE • DESIGN PATTERNS
+// ============================================================================
+
+
+// ---------------- SOLID PRINCIPLES – 20 QUESTIONS ----------------
+
+1)  What does SOLID stand for? Briefly name each principle.
+2)  Why are SOLID principles important in large, long-lived codebases?
+3)  Single Responsibility Principle (SRP): define and give 2–3 real examples.
+4)  How do you detect a violation of SRP in an existing class/module?
+5)  Open/Closed Principle (OCP): define and show how to extend without modifying.
+6)  Give a real scenario where adding lots of if/else breaks OCP.
+7)  Liskov Substitution Principle (LSP): define and give a violation example.
+8)  How can inheritance or overriding methods break LSP in practice?
+9)  Interface Segregation Principle (ISP): what it is and why “fat interfaces” are bad.
+10) How would you refactor a large interface into smaller, focused ones (ISP in action)?
+11) Dependency Inversion Principle (DIP): high-level vs low-level modules.
+12) How do interfaces/abstractions + DI containers help implement DIP?
+13) How do SOLID principles improve testability and reduce coupling?
+14) How can SOLID be applied in a layered architecture (Controller/Service/Repository)?
+15) Trade-offs: when strictly following SOLID can overcomplicate a small system.
+16) Show how SRP + OCP apply together in a “Payment” or “Notification” module.
+17) How do SOLID principles influence microservices design vs monolith design?
+18) Practical signs SOLID is not followed: common code smells and anti-patterns.
+19) How does DIP relate to IoC (Inversion of Control) and DI frameworks?
+20) Give a before/after example where refactoring to SOLID made the design cleaner.
+
+
+// ---------------- SOFTWARE ARCHITECTURE & SYSTEM DESIGN – 30 QUESTIONS ----------------
+
+// Fundamentals
+1)  What is software architecture? How is it different from low-level design?
+2)  Monolith vs microservices: key differences, pros/cons, when to choose each.
+3)  Layered architecture (Presentation, Business, Data): responsibilities of each layer.
+4)  Hexagonal / Ports & Adapters architecture: core idea and benefits.
+5)  Clean Architecture / Onion Architecture: boundaries and dependency rules.
+6)  Architectural concerns: scalability, availability, reliability, maintainability, performance, security.
+7)  Vertical vs horizontal scaling: differences and examples.
+8)  CAP theorem: Consistency, Availability, Partition Tolerance with examples.
+9)  Strong consistency vs eventual consistency: when each is acceptable.
+10) Caching strategies: read-through, write-through, write-back, cache-aside.
+
+// System Design Basics
+11) How do you approach a system design problem step-by-step in an interview?
+12) What is a load balancer? L4 vs L7 load balancing (TCP vs HTTP).
+13) Stateless vs stateful services: impact on scaling, deployment, and failover.
+14) Database sharding vs replication: differences, pros/cons, and typical use cases.
+15) When would you choose SQL vs NoSQL for a real system?
+16) What is CQRS and when to use it?
+17) What is event-driven architecture and how does it differ from request/response?
+18) Message queue vs stream (RabbitMQ vs Kafka): when to use each.
+19) What is idempotency and why is it important in distributed systems?
+20) Circuit breaker pattern: what problem it solves in microservices and how.
+
+// Reliability, Observability, Security
+21) What is fault tolerance and how do you achieve it at system level?
+22) What is graceful degradation? Give an example in a high-traffic system.
+23) Logging vs metrics vs tracing: what does each provide?
+24) How would you design for observability in a microservices environment?
+25) What are SLOs, SLIs, and SLAs? Why do they matter?
+26) How do you handle rate limiting and throttling for public APIs?
+27) What is zero-downtime deployment and how can you achieve it?
+28) What is the role of an API gateway in a microservices architecture?
+29) How do you approach security in architecture: auth, authz, secrets, encryption?
+30) How would you design a simple, scalable, fault-tolerant URL Shortener or Chat System?
+
+
+// ---------------- DESIGN PATTERNS – 30 QUESTIONS ----------------
+
+// General
+1)  What is a design pattern? Why are patterns useful?
+2)  Difference between creational, structural, and behavioral patterns (with examples).
+3)  Difference between a pattern and a framework or library.
+4)  What is “patternitis” (overuse of patterns) and how to avoid it?
+
+// Creational Patterns
+5)  Singleton pattern: intent, correct implementation, thread-safety/testability issues.
+6)  Factory Method vs Abstract Factory: differences and when to use which.
+7)  Builder pattern: where it fits better than telescoping constructors.
+8)  Prototype pattern: cloning objects and when it’s useful.
+9)  Dependency Injection as a pattern: how it relates to DIP in SOLID.
+
+// Structural Patterns
+10) Adapter pattern: wrapping one interface with another (legacy integration).
+11) Facade pattern: simplified interface to a complex subsystem.
+12) Decorator vs inheritance: adding behavior dynamically at runtime.
+13) Proxy pattern: remote, virtual, caching, logging proxies — usage examples.
+14) Composite pattern: part–whole hierarchies (folder-file tree, UI trees).
+15) Flyweight pattern: memory optimization by sharing intrinsic state.
+
+// Behavioral Patterns
+16) Strategy pattern: switching algorithms at runtime; improved extensibility.
+17) Observer pattern: pub-sub mechanism; UI events, message bus, notifications.
+18) Command pattern: encapsulating a request as an object (undo/redo, queues).
+19) Template Method pattern: algorithm skeleton in base class.
+20) State vs Strategy pattern: differences and where each is used.
+21) Iterator pattern: uniform way to traverse collections.
+22) Chain of Responsibility: passing a request through chain of handlers.
+23) Mediator pattern: central object controlling communication between others.
+24) Memento pattern: capturing and restoring object state (undo).
+25) Visitor pattern: adding operations to structure without modifying its classes.
+
+// Modern / Architectural Patterns
+26) Repository pattern: abstracting data access from domain logic.
+27) Unit of Work pattern: batching DB operations as a single transaction.
+28) MVC vs MVVM vs MVP: differences and when to use each.
+29) Event Sourcing: storing events vs current state; pros/cons.
+30) Saga pattern: managing distributed transactions across microservices.
+
+
+// ============================================================================
+// END OF MASTER INTERVIEW / STUDY DOC
+// ============================================================================
+

@@ -1,0 +1,204 @@
+# JavaScript Interview Questions & Programming Tasks (150+)
+
+## 1) Fundamentals & Basics (JS Core, Variables & Types)
+- What is JavaScript? What are its main features?
+- What’s the difference between Java and JavaScript?
+- What are the primitive data types in JavaScript?
+- What is the difference between `null`, `undefined`, and an undeclared variable?
+- Explain the difference between `var`, `let`, and `const`.
+- What is type coercion? Give an example.
+- Explain the difference between `==` and `===`.
+- What is the result of `"5" + 2` and `5 + "2"`? Why?
+- What is the ternary operator? Provide its syntax.
+- What are truthy and falsy values in JavaScript? List common falsy values.
+- What are template literals? Show examples (interpolation, multi-line, tagged).
+- What are JavaScript keywords and reserved words?
+- What is the difference between primitive and reference data types?
+- How does JavaScript handle memory allocation for variables?
+- What is the difference between `isNaN()` and `Number.isNaN()`?
+- What are comments in JavaScript? What types exist?
+- What does the `typeof` operator return for different types?
+- What is `NaN` and how can you reliably check for it?
+- What are `Infinity` and `-Infinity` in JavaScript? When can they occur?
+- How can you convert a string to a number? (e.g., `Number()`, unary `+`, `parseInt`/`parseFloat`)
+- What is the difference between mutable and immutable values in JS?
+- How do value copying and reference copying differ?
+
+## 2) Functions & Scope
+- How do you define a function in JavaScript? (declaration vs expression)
+- What is the difference between a **Function Declaration** and a **Function Expression**?
+- What is a callback function? Provide a practical example.
+- What is scope in JavaScript? Describe global, function, and block scope.
+- Explain hoisting. How does it affect `var`, `let`, and `const`?
+- What is the Temporal Dead Zone (TDZ)?
+- Explain the difference between local and global scope.
+- What is an IIFE (Immediately Invoked Function Expression)? Why use it?
+- What is the difference between the `arguments` object and rest parameters?
+- Can a function be assigned to a variable? What are first-class functions?
+- What is a closure? Provide practical use cases.
+- What is recursion? Provide an example.
+- What is a pure function? Why is purity useful?
+- What are higher-order functions? Provide examples (`map`, `filter`, `reduce`).
+- What is function currying? How and why is it used?
+
+## 3) Modern JavaScript (ES6+)
+- What are arrow functions? How do they differ from regular functions?
+- Can you use the `arguments` object in an arrow function? Why or why not?
+- Explain destructuring assignment for objects and arrays (with defaults & renaming).
+- What is the spread operator (`...`) and the rest parameter (`...`)? Show examples.
+- How do you clone an array or object in ES6? (shallow copy vs deep copy caveats)
+- Explain the usage and differences of `map()`, `filter()`, and `reduce()`.
+- What is the difference between `for...of` and `for...in`?
+- What are JavaScript classes? Show inheritance using `extends` and `super`.
+- Explain ES modules (ESM). Difference between `export default` and named exports.
+- What are optional chaining (`?.`) and nullish coalescing (`??`)? When to use them?
+- What are default parameters in functions?
+- Explain `let` and `const` block scoping and the temporal dead zone.
+- How do `Symbol`s work, and where are they useful?
+- What are `WeakMap` and `WeakSet` and their typical use cases?
+- Explain the difference between `Object.freeze()` and `Object.seal()`.
+
+## 4) Asynchronous JavaScript
+- Explain the event loop and the call stack at a high level.
+- What’s the difference between synchronous and asynchronous code?
+- What are callbacks and why can they lead to “callback hell”?
+- What is a `Promise`? What are its three states?
+- Explain `.then()`, `.catch()`, and `.finally()`.
+- Compare `Promise.all()`, `Promise.race()`, `Promise.allSettled()`, and `Promise.any()`.
+- What is `async/await`? How does it improve asynchronous code?
+- How do you handle errors with `async/await`? (`try/catch`, `.catch`)
+- What’s the difference between `setTimeout(fn, 0)` and synchronous execution?
+- Explain the difference between microtasks and macrotasks (examples: `Promise.then`, `setTimeout`).
+- Explain sequential vs parallel async execution patterns.
+- How do you convert a callback-based function to a Promise-based one (promisify)?
+- What is the Fetch API? How do you handle HTTP/network errors with `fetch`?
+- What is async iteration (`for await...of`)? When is it useful?
+- What are generators (`function*`) and how do they differ from async functions?
+
+## 5) Objects, Prototypes, and `this`
+- What is `this`? How is its value determined in different call sites?
+- How does `this` behave in arrow functions vs regular functions?
+- Explain `call()`, `apply()`, and `bind()` and their differences.
+- What is prototypal inheritance? How does the prototype chain work?
+- What is the difference between `__proto__` and `prototype`?
+- How do you check if an object has its own property? (`hasOwn`, `hasOwnProperty`)
+- What does `Object.create()` do? Provide examples.
+- What is the difference between a shallow copy and a deep copy? How to achieve each?
+- Explain `Object.freeze()`, `Object.seal()`, and `Object.preventExtensions()`.
+- What are mixins and how can you implement them in JS?
+- What is the difference between attributes and properties in the DOM?
+
+## 6) Advanced Concepts
+- Revisit closures: list concrete, production-grade use cases (privacy, memoization).
+- What are higher-order functions in functional programming?
+- What is currying? Implement a simple curry helper.
+- What is memoization? Provide an example and cache invalidation considerations.
+- What is event bubbling and capturing? How do you control each?
+- What is event delegation? Why is it beneficial?
+- What’s the difference between `preventDefault()` and `stopPropagation()`?
+- Explain debouncing and throttling with examples and use cases.
+- What is the Shadow DOM? Where is it used (Web Components)?
+- Compare localStorage, sessionStorage, and cookies (capacity, TTL, security).
+- What is Strict Mode (`'use strict'`)? List benefits and differences.
+- Explain tail call optimization (TCO) and current engine support.
+- What are monads in functional JS (at a high level)? Why are they discussed?
+
+## 7) DOM Manipulation & Web APIs
+- What are the ways to access HTML elements? (`getElementById`, `querySelector`, etc.)
+- What’s the difference between `innerHTML` and `textContent`?
+- How do you add, remove, or update attributes on elements?
+- How do you create and append a new element to the DOM?
+- What is `DocumentFragment` and why use it?
+- How do you manipulate classes using `classList`?
+- What are event listeners? How do you attach/detach them?
+- What’s the difference between `getElementById`, `querySelector`, and `querySelectorAll`?
+- What are Service Workers? List common use cases (offline, caching, push).
+- How does CORS work? What are preflight requests?
+- How do you write code that mitigates XSS attacks?
+- What are `Proxy` and `Reflect`? Provide practical examples.
+
+## 8) Coding / Problem Solving (Programs)
+- Reverse a string without using built-in `.reverse()`.
+- Remove duplicate elements from an array.
+- Check if a string is a palindrome (ignore case/punctuation variants).
+- Find the largest number in a nested array.
+- Implement `Array.prototype.reduce()` polyfill.
+- Create a closure-based counter with `increment` and `getValue`.
+- Implement a simple `debounce` function.
+- Implement a simple `throttle` function.
+- Deep clone a plain object (no functions/symbols) and discuss caveats.
+- Calculate factorial of a number recursively.
+- Generate Fibonacci sequence up to `n` terms (iterative & recursive).
+- Swap two variables without a temporary variable.
+- Implement `Array.prototype.flat()` for nested arrays (depth control).
+- Flatten a deeply nested object with dotted keys.
+- Find missing numbers in an unsorted array.
+- Find duplicates in an array and their counts.
+- Merge two sorted arrays.
+- Implement a simple event emitter (on/off/emit/once).
+- Create a memoized version of a function.
+- Implement a simple queue using arrays.
+- Implement a stack using arrays.
+- Count character occurrences in a string.
+- Capitalize the first letter of each word in a string (title case basics).
+- Remove all falsy values from an array.
+- Group array items by a property (e.g., `groupBy`).
+- Find the longest word in a string.
+- Implement a promise-based `fetchJson` wrapper with retries.
+- Create a simple LRU cache (Map + doubly linked list or Map-only variant).
+- Implement a small Todo app in vanilla JS (add, toggle, remove; persist to storage).
+- Implement `Promise.all` polyfill (bonus).
+- Implement a basic `curry` utility (bonus).
+- Implement `deepEqual(a, b)` that handles arrays/objects (bonus).
+- Implement a `compose` / `pipe` utility for functions (bonus).
+
+## 9) OOP & Design Patterns
+- Explain encapsulation, inheritance, polymorphism, and abstraction in JS.
+- Explain the Module Pattern and the Revealing Module Pattern.
+- Explain the Singleton Pattern. When would you use it? Pitfalls?
+- Explain the Factory Pattern and provide an example.
+- Explain the Observer Pattern. Show a minimal implementation.
+- Explain MVC in JavaScript (and how it maps to modern frameworks).
+- Briefly describe other patterns relevant to JS: Strategy, Adapter, Decorator.
+
+## 10) Performance & Testing
+- What is garbage collection in JS? How do modern engines approach it?
+- What are memory leaks? Common causes in web apps and how to avoid them.
+- What is tree-shaking? What makes code tree-shakeable?
+- What is unit testing? Name popular frameworks (Jest, Mocha, Vitest).
+- Explain mocking and stubbing with examples.
+- How do you optimize DOM operations for performance?
+- Difference between `requestAnimationFrame` and `setTimeout` for animations.
+- How and when to use Web Workers to offload computation?
+- How does event delegation improve performance?
+- What is code splitting and dynamic import? Why and how to use them?
+- What is a performance budget and how do you enforce it in CI?
+
+## 11) Bonus / Tricky / Advanced Questions
+- Why is `typeof null` equal to `"object"`?
+- What does the `new` keyword do under the hood?
+- Explain IIFE and practical uses (namespacing, privacy).
+- What are polyfills and what is transpilation? How do they differ?
+- Difference between `call`, `apply`, and `bind` (with examples).
+- Difference between shallow and deep copy (and common pitfalls).
+- Difference between `Map` and `Object`. When to choose each?
+- Difference between `Set` and Array. When to choose each?
+- Difference between `==` and `===` (edge cases to remember).
+- Difference between `let`, `const`, and `var`.
+- How does the JavaScript event loop work in browsers (and Node)?
+- Explain microtasks vs macrotasks with concrete examples.
+- What are generators and the `yield` keyword? Provide use cases.
+- What is async iteration (`for await...of`)? Show an example with streams.
+- How to handle uncaught errors in Node.js globally (process-level handlers)?
+- What are ESM vs CommonJS differences in Node? Interop pitfalls?
+- How do import cycles affect modules? How to detect/avoid them?
+- What is a source map and how is it used in debugging?
+- What is hydration in modern frameworks (React/Vue)? Why is it needed?
+
+---
+
+### (Optional) Quick Practical Setups To Demonstrate Knowledge
+- Set up a minimal project with ESLint + Prettier + TypeScript.
+- Configure Jest or Vitest with DOM testing utilities.
+- Bundle with Vite/Webpack and enable code splitting & tree-shaking.
+- Add a Service Worker for basic offline caching (workbox/vanilla).

@@ -1,0 +1,236 @@
+# DSA — 200+ Interview & Practice Questions (Curated Checklist)
+
+## A) Basics & Fundamentals (1–25)
+1) What is a data structure? Why is it important?  
+2) Linear vs non-linear data structures.  
+3) Primitive vs non-primitive data structures.  
+4) What is an algorithm? Traits of a good algorithm.  
+5) Time complexity vs space complexity.  
+6) Big-O notation with examples.  
+7) Big-Ω and Big-Θ.  
+8) Worst, best, average case complexity.  
+9) Amortized analysis (example use-case).  
+10) Stack vs queue vs deque.  
+11) Array vs linked list.  
+12) Singly vs doubly linked list.  
+13) Static vs dynamic memory allocation.  
+14) What is recursion? Pros & cons.  
+15) Iteration vs recursion.  
+16) Tail vs non-tail recursion.  
+17) Linear search vs binary search.  
+18) Bubble vs Merge vs Quick sort (high-level).  
+19) Stable vs unstable sorting.  
+20) In-place vs out-of-place algorithms.  
+21) Adjacency matrix vs adjacency list.  
+22) Directed vs undirected graphs.  
+23) Weighted vs unweighted graphs.  
+24) Hash table basics; collision handling.  
+25) DFS vs BFS (conceptual).
+
+---
+
+## B) Arrays & Strings (26–60)
+26) Reverse an array in-place.  
+27) Find max and min in an array.  
+28) Find second largest element.  
+29) Move all zeros to the end.  
+30) Rotate array by *k* positions.  
+31) Majority element (Boyer–Moore).  
+32) Find duplicates in an array.  
+33) Find missing elements in 1…n.  
+34) Implement a dynamic array.  
+35) Count subarrays with a given sum.  
+36) Merge two sorted arrays.  
+37) Intersection of two arrays.  
+38) 2D arrays (matrix) representation.  
+39) Transpose of a matrix.  
+40) Diagonal sums of a matrix.  
+41) Search in row-wise & column-wise sorted matrix.  
+42) Reverse a string.  
+43) Check palindrome string.  
+44) Count vowels & consonants.  
+45) Check for anagrams.  
+46) Remove duplicate characters.  
+47) Pattern matching: Naive & KMP.  
+48) Longest substring without repeating characters.  
+49) Simple string compression.  
+50) All permutations of a string.  
+51) Check if strings are rotations.  
+52) Rabin–Karp substring search.  
+53) Reverse words in a sentence.  
+54) First non-repeating character.  
+55) Prefix & suffix arrays (basics).  
+56) Sliding window technique (template).  
+57) Maximum subarray sum (Kadane’s).  
+58) Longest common prefix among strings.  
+59) Balanced parentheses check.  
+60) Implement a Trie (insert/search/delete).
+
+---
+
+## C) Linked Lists (61–90)
+61) Implement a singly linked list (CRUD).  
+62) Implement a doubly linked list.  
+63) Implement a circular linked list.  
+64) Reverse a linked list (iterative).  
+65) Reverse a linked list (recursive).  
+66) Detect a cycle (Floyd’s).  
+67) Remove duplicates in a sorted list.  
+68) Find middle node (slow/fast).  
+69) Nth node from end (two pointers).  
+70) Merge two sorted linked lists.  
+71) Detect intersection of two lists.  
+72) Delete a node without head pointer.  
+73) Rotate list by *k* nodes.  
+74) Add two numbers (lists).  
+75) Implement a Skip List (concept + ops).  
+76) Build list using stacks/queues (simulation).  
+77) Detect & remove loop.  
+78) Flatten a multilevel linked list.  
+79) LRU cache via DLL + HashMap.  
+80) Polynomial addition via linked lists.  
+81) Swap nodes in pairs.  
+82) Reverse a sublist (m…n).  
+83) Partition list around a value.  
+84) Check if list is palindrome.  
+85) Insert at beginning/middle/end.  
+86) Delete at beginning/middle/end.  
+87) Intersection via hashing/two-pointer re-route.  
+88) Circular queue using linked list.  
+89) Convert binary (as list) to decimal.  
+90) DLL with dummy head/tail sentinels.
+
+---
+
+## D) Stack & Queue (91–120)
+91) Stack using array.  
+92) Stack using linked list.  
+93) Stack with `getMin()` O(1).  
+94) Queue using array.  
+95) Queue using linked list.  
+96) Circular queue.  
+97) Deque using array.  
+98) Deque using linked list.  
+99) Stack using two queues.  
+100) Queue using two stacks.  
+101) Evaluate postfix expression (stack).  
+102) Infix → postfix conversion (Shunting-yard).  
+103) Balanced parentheses (stack).  
+104) Next greater element (stack).  
+105) Stock span (stack).  
+106) Min-stack (all ops O(1)).  
+107) Max-stack (all ops O(1)).  
+108) Sliding window maximum (deque).  
+109) Priority queue (binary heap).  
+110) Circular deque.  
+111) Double-ended queue via circular array.  
+112) Undo/redo stack design.  
+113) Backtracking template using stack.  
+114) Expression evaluation with variables.  
+115) Function-call stack simulator.  
+116) Postfix evaluation with variables.  
+117) DFS via explicit stack.  
+118) BFS via queue.  
+119) Job scheduler using queue.  
+120) Queue via binary heap (priority scheduling).
+
+---
+
+## E) Trees & Graphs (121–165)
+121) Binary tree (insert/delete/traverse).  
+122) Binary Search Tree (BST) basics.  
+123) Height of a tree.  
+124) Depth of a node.  
+125) Inorder, Preorder, Postorder (recursive).  
+126) Inorder, Preorder, Postorder (iterative).  
+127) Level-order traversal (BFS).  
+128) DFS of a tree using stack.  
+129) LCA in BST.  
+130) Diameter of binary tree.  
+131) Check if tree is height-balanced.  
+132) Check if tree is symmetric.  
+133) Maximum path sum in a tree.  
+134) Sorted array → height-balanced BST.  
+135) BST → sorted doubly linked list.  
+136) Serialize/deserialize a binary tree.  
+137) N-ary tree basics (traversals).  
+138) Trie (prefix tree) with counts.  
+139) Segment tree (range query/update).  
+140) Fenwick tree (BIT) for prefix sums.  
+141) Graph via adjacency matrix.  
+142) Graph via adjacency list.  
+143) BFS on graph (levels/shortest in unweighted).  
+144) DFS on graph (recursive/iterative).  
+145) Detect cycle in directed graph.  
+146) Detect cycle in undirected graph.  
+147) Topological sort (DFS stack).  
+148) Topological sort (Kahn’s algorithm).  
+149) Dijkstra’s shortest path (PQ).  
+150) Bellman–Ford (neg edges).  
+151) Floyd–Warshall (APSP).  
+152) Prim’s MST (heap).  
+153) Kruskal’s MST (DSU).  
+154) Strongly connected components (Kosaraju).  
+155) Graph coloring (M/N-coloring intro).  
+156) Bipartite check (BFS/DFS).  
+157) Articulation points (Tarjan).  
+158) Bridges in a graph (Tarjan).  
+159) Shortest path in unweighted graph.  
+160) Shortest path in DAG (DP order).  
+161) Matrix “number of islands” (DFS/BFS/UF).  
+162) Flood-fill (DFS/BFS).  
+163) Word ladder (BFS).  
+164) Convert between adjacency list/matrix.  
+165) Multi-source BFS (fire spread / rotten oranges).
+
+---
+
+## F) Hashing (166–180)
+166) Hash table with chaining.  
+167) Hash table with open addressing.  
+168) Hash functions for ints/strings (basics).  
+169) Linear probing collision handling.  
+170) Quadratic probing.  
+171) Double hashing.  
+172) LRU cache (HashMap + DLL).  
+173) LFU cache (freq lists + HashMap).  
+174) Detect duplicates via hashing.  
+175) Count frequencies via hash map.  
+176) First non-repeating element via hash.  
+177) Two-sum via hash.  
+178) Group anagrams via hash.  
+179) Subarray sum equals *k* via prefix hash.  
+180) Longest consecutive sequence via hash set.
+
+---
+
+## G) Recursion & Backtracking (181–200)
+181) Factorial (recursive).  
+182) Fibonacci (recursive with memo).  
+183) Tower of Hanoi.  
+184) N-Queens (backtracking).  
+185) Rat in a maze.  
+186) Sudoku solver.  
+187) Generate all subsets (power set).  
+188) Generate all permutations.  
+189) Coin change (count ways).  
+190) Subset sum decision.  
+191) Palindrome partitioning.  
+192) Word break (backtrack/DP).  
+193) Recursive binary search.  
+194) Fast power (exponentiation by squaring).  
+195) GCD (Euclid) recursively.  
+196) LCM via GCD.  
+197) Recursive tree traversals (all orders).  
+198) Knight’s tour.  
+199) Hamiltonian cycle decision.  
+200) Combination sum (variants).
+
+---
+
+### Want it as a printable study pack?
+I can turn this into:
+- a **PDF checklist** (with tick boxes & space for notes),  
+- a **CSV/Notion sheet** (columns: Topic, Problem, Status, Notes, Difficulty), or  
+- a **LeetCode-style practice tracker** by tags (Array, DP, Graphs, etc.).  
+Just say the format you want, and I’ll generate it right away.

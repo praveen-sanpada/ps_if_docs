@@ -1,0 +1,228 @@
+# React.js Interview Questions & Programming Tasks (150+)
+
+## 1) Fundamentals & Basics
+- What is React? What are its main features?
+- How does React differ from Angular and Vue (architecture, learning curve, ecosystem)?
+- What is the Virtual DOM and how does it work?
+- Real DOM vs Virtual DOM: trade-offs and update model.
+- What are components in React? What types exist?
+- Functional components vs class components: differences and current best practice.
+- What is JSX? Why is it useful?
+- Can browsers read JSX directly? How is JSX transformed?
+- Element vs Component in React: what’s the difference?
+- What are props? How are they passed and validated?
+- Props vs state: responsibilities and lifecycle.
+- How do you pass props between components (parent → child, child → parent via callbacks)?
+- What are keys in React lists? Why are they important?
+- What is “state lifting” and when should you use it?
+- Controlled vs uncontrolled components (forms and inputs).
+- What are fragments (`<></>` / `React.Fragment`)? Why use them?
+- `React.createElement()` vs JSX: relationship and differences.
+- How to prevent unnecessary re-renders at a high level.
+- What is reconciliation in React?
+- `React.Component` vs `React.PureComponent`: how do they differ?
+- What is the difference between `defaultProps` and default parameters?
+- What is Strict Mode in React and why use it?
+
+## 2) React Lifecycle & Class Components
+- Explain lifecycle methods in class components.
+- What are mounting, updating, and unmounting phases?
+- Which methods run during mounting (`constructor`, `componentDidMount`, etc.)?
+- Which methods run during updating (`shouldComponentUpdate`, `componentDidUpdate`, etc.)?
+- What does `componentDidMount` do? Common use cases.
+- What does `componentDidUpdate` do? Common patterns and pitfalls.
+- What does `componentWillUnmount` do? Cleanup responsibilities.
+- `getDerivedStateFromProps` vs `componentDidMount`: when and why.
+- What is `shouldComponentUpdate` and how does it help performance?
+- Preventing unnecessary re-renders using lifecycle methods & `PureComponent`.
+- Legacy lifecycle methods and why they’re discouraged.
+
+## 3) React Hooks
+- What are Hooks? Why were they introduced?
+- `useState`: usage, lazy initialization, functional updates.
+- `useEffect`: effects, cleanup, and common patterns.
+- `useEffect` vs class lifecycles (`componentDidMount/Update/WillUnmount`).
+- Dependency array semantics; avoiding stale dependencies.
+- `useContext`: sharing data without prop drilling.
+- `useRef`: mutable refs, DOM refs, storing previous values.
+- `useMemo` and `useCallback`: memoizing values and functions.
+- `useMemo` vs `useCallback`: which to choose and when.
+- Custom Hooks: what, why, and how to extract logic.
+- `useReducer` vs `useState`: when to prefer a reducer.
+- `useLayoutEffect` vs `useEffect`: timing differences and use cases.
+- Avoiding stale closures in Hooks (deps, refs, reducers).
+- Managing previous state or props in Hooks patterns.
+- Rules of Hooks: what are they and how to enforce them?
+
+## 4) State Management
+- Local component state vs lifted state vs props vs global state.
+- What is Redux? Why use it? Core principles.
+- Redux flow: Actions → Reducers → Store → UI.
+- Redux vs Context API: trade-offs and scale considerations.
+- `useReducer` as a local alternative to Redux.
+- Actions, action creators, reducers: immutability and purity.
+- Middleware in Redux; example with redux-thunk.
+- Redux Thunk vs Redux Saga: differences and use cases.
+- What is React Query (TanStack Query)? Use cases (server cache).
+- Handling asynchronous state updates and race conditions.
+- Component state vs Redux state: where should state live?
+- Immutability in React state: benefits and common helpers.
+- Normalized state shape and why it matters.
+
+## 5) React Router & Navigation
+- What is React Router and why use it?
+- `BrowserRouter` vs `HashRouter`: differences.
+- Route configuration: `Route`, `Routes`, `Link`, `NavLink`.
+- Passing parameters via routes; `useParams`.
+- `useParams` vs `useLocation`: when to use each.
+- `useNavigate` vs legacy `history.push`.
+- Nested routing and index routes.
+- Dynamic routing patterns.
+- Protecting routes (auth guards) and route loaders.
+- Redirects in React Router v6.
+- Code splitting at route level (lazy routes).
+
+## 6) Forms in React
+- Controlled vs uncontrolled inputs (pros/cons).
+- Handling input changes in controlled forms.
+- Handling multiple inputs; dynamic form fields.
+- Client-side form validation strategies.
+- Using Formik and Yup (or React Hook Form) for complex forms.
+- Resetting form fields programmatically.
+- `onSubmit` vs `onClick` in form handling.
+- Preventing default form submission (`event.preventDefault()`).
+- File inputs and drag-and-drop in forms.
+- Accessibility considerations for forms (labels, errors).
+
+## 7) Performance Optimization
+- How to prevent unnecessary re-renders (keys, memoization, structure).
+- `React.memo`: when it helps and when it doesn’t.
+- `useMemo` and `useCallback` for optimization; anti-patterns.
+- What is code splitting? Why does it help performance?
+- Lazy loading components with `React.lazy` and `Suspense`.
+- List virtualization (`react-window`, `react-virtualized`).
+- Optimizing large lists and tables (windowing, keying, memoization).
+- `PureComponent` vs `Component` vs `memo`.
+- Keys in lists: stability and identity.
+- Optimizing Context updates (slice contexts, selectors).
+- Avoiding prop drilling vs costs of Context.
+- Measuring performance with React Profiler.
+
+## 8) Event Handling
+- Handling events in React; synthetic events.
+- Event handling in class vs functional components.
+- What is event pooling? Is it still relevant?
+- Preventing default behavior and stopping propagation.
+- Passing arguments to event handlers correctly.
+- Synthetic vs native events; when to access `nativeEvent`.
+- Capturing vs bubbling (`onClick` vs `onClickCapture`).
+- Handling multiple events on one element.
+- Keyboard and accessibility events (focus/blur).
+
+## 9) Styling in React
+- Approaches to styling: global CSS, CSS Modules, CSS-in-JS, utility CSS.
+- CSS Modules vs styled-components: differences and trade-offs.
+- What is CSS-in-JS? Pros and cons.
+- Conditional classes and dynamic styles.
+- Inline styles vs external stylesheets.
+- Using SASS/LESS with React build tools.
+- Theming strategies (CSS variables, ThemeProvider).
+- Style scoping and avoiding leakage.
+- Critical CSS and performance considerations.
+
+## 10) Testing in React
+- Unit testing vs integration testing: differences.
+- Testing components with Jest (test runners, matchers).
+- React Testing Library: principles (testing behavior, not impl).
+- Testing Hooks (custom hooks and hook behavior).
+- Testing asynchronous components (loading/error states).
+- Testing events and DOM interactions.
+- Mocking API calls and modules in tests.
+- Snapshot testing: benefits and pitfalls.
+- What is Enzyme? Differences vs React Testing Library.
+- Testing Redux-connected and Router-connected components.
+- Code coverage and meaningful metrics.
+
+## 11) React Advanced Concepts
+- Reconciliation internals: how React decides to update.
+- Explain Fiber architecture and scheduling.
+- What are portals? Rendering outside the DOM hierarchy.
+- Error boundaries: how they work and what they catch.
+- Error boundaries vs `try/catch`: differences.
+- Higher-Order Components (HOC): use cases and caveats.
+- HOC vs render props: compare and contrast.
+- Render props pattern: composition and reuse.
+- Context API: when to use it and alternatives.
+- Context vs Redux: responsibilities and scale.
+- Suspense: lazy components and data-fetching use cases.
+- Concurrent rendering concepts (high level).
+- React Profiler: how to use and interpret results.
+- Keys and identity in dynamic lists; pitfalls with index keys.
+- Controlled vs uncontrolled components (revisited with gotchas).
+- Lazy-loading images and assets in React.
+- Handling errors in async components (fallback UIs).
+- Strict Mode: additional checks and Dev-only behavior.
+- Hydration and mismatches in SSR/CSR.
+- React Server Components (concepts) and data boundaries.
+
+## 12) React Programming / Practical Tasks
+- Build a counter app using `useState` with increment/decrement/reset.
+- Create a Todo app with add, toggle, edit, remove; persist to localStorage.
+- Create a multi-step form with progress and validation.
+- Implement a searchable/filterable list with debounced input.
+- Build a modal using portals with focus trap and ESC close.
+- Implement infinite scroll with intersection observers.
+- Create a custom hook to fetch API data with loading/error states.
+- Build a form with validation (controlled components + Yup/Hook Form).
+- Implement a theme switcher (light/dark) using Context + CSS variables.
+- Build a table with sortable columns and client-side pagination.
+- Build a tabs component with keyboard accessibility.
+- Implement a carousel/slider with autoplay and touch gestures.
+- Build a dropdown menu (click/blur, keyboard navigation).
+- Implement drag-and-drop (using pointer events or DnD libraries).
+- Build a responsive navbar with React Router and active links.
+- Implement debounced search input with `useCallback`.
+- Build a simple chat UI (message list + composer).
+- Create a notification/toast system (portal + timers).
+- Memoize a component tree to prevent re-renders (profile the result).
+- Build a dashboard layout with cards and charts (Charting lib).
+- Create a component using `forwardRef` and `useImperativeHandle`.
+- Implement a dynamic form renderer from a JSON schema.
+- Build a file uploader with drag-drop, previews, and validations.
+- Implement a reusable tooltip/popover with portal and positioning.
+- Build a countdown timer using `useEffect` and cleanup.
+- Implement nested routes with React Router v6.
+- Build a modal with animation transitions (CSS or Framer Motion).
+- Create a responsive grid layout (CSS Grid) with breakpoints.
+- Client-side pagination for table data; keep filters in URL.
+- Build a small e-commerce product list with add-to-cart.
+- Create a wizard with guarded steps and route persistence.
+- Implement optimistic UI updates with rollback on error.
+- Build a form autosave with `useEffect` + debouncing.
+- Implement a selectable data grid (row selection + bulk actions).
+- Create a “copy to clipboard” component with feedback tooltip.
+- Build an image gallery with virtualization for large sets.
+- Implement a keyboard-navigable listbox/combobox (ARIA).
+- Create a skeleton loader and shimmer for pending states.
+- Build a breadcrumbs component synced with routes.
+- Implement error boundaries and test with thrown errors.
+- Build a Suspense-wrapped lazy route with fallback.
+- Create a responsive master-detail layout with URL state.
+- Implement a persistent drawer/sidebar with focus management.
+- Build a stepper component with validation per step.
+- Create a reusable `useToggle`, `useDebounce`, `usePrevious` hooks.
+- Implement a context-selector pattern to optimize re-renders.
+- Build a multi-select with search, tags, and keyboard support.
+- Implement a notification center (queue, read/unread).
+- Build a wizard that saves progress to localStorage/sessionStorage.
+
+---
+
+### (Optional) Ecosystem & Architecture (nice to discuss)
+- SSR vs CSR vs SSG: trade-offs and when to choose each.
+- High-level differences when using Next.js/Remix/Gatsby with React.
+- Data fetching patterns (route loaders, suspense, SWR/React Query).
+- Accessibility fundamentals (ARIA, focus, semantics).
+- Error logging and monitoring (Sentry, console interception).
+- Internationalization (i18n) patterns and pitfalls.
+

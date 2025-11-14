@@ -1,0 +1,258 @@
+# Node.js Interview Questions & Programming Tasks (150+)
+
+## 1) Fundamentals & Basics
+- What is Node.js? What are its main features and use cases?
+- How does Node.js differ from JavaScript in the browser?
+- Node.js vs traditional servers (e.g., PHP/Apache): execution model and I/O.
+- Explain the Node.js architecture (V8 + libuv + C++ bindings).
+- What is the Event Loop? Major phases and timing.
+- How does the single-threaded model achieve concurrency?
+- Synchronous vs asynchronous code in Node: trade-offs and pitfalls.
+- What are global objects in Node (`global`, `process`, `__dirname`, `__filename`)?
+- `process.nextTick()` vs `setImmediate()` vs timers: when each runs.
+- CommonJS vs ES Modules in Node: differences, interop, pitfalls.
+- What is npm? npm vs yarn vs pnpm (lockfiles, workspaces).
+- What are Buffers? When do you need them?
+- What are Streams? Types: Readable, Writable, Duplex, Transform.
+- Readable vs Writable streams; flow vs paused mode; backpressure.
+- `setTimeout` vs `setImmediate` vs `process.nextTick`.
+- What is the Thread Pool (libuv)? When is it used (fs, crypto, DNS)?
+- Node versioning (LTS vs Current) and why it matters.
+- Built-in `fetch` (Node 18+), `AbortController`, and undici.
+- What is `AsyncLocalStorage` and where is it useful?
+- How do environment variables work in Node?
+
+## 2) Node.js Modules
+- What are modules in Node? Resolution algorithm (CJS/ESM).
+- Core vs local vs third-party modules.
+- `require()` and `module.exports`: how they work.
+- `require()` vs `import`: syntax, timing, interop flags.
+- `package.json` purpose (scripts, exports, engines, type).
+- Dependencies vs devDependencies; optional/peer dependencies.
+- Creating a custom module and publishing to npm.
+- `exports` vs `module.exports`: common mistakes.
+- Using the `path` module (join, resolve, parse).
+- Using the `fs` module (sync vs async vs promises API).
+- Handling JSON files safely (parse errors, `import` assert type).
+- `url` and WHATWG `URL` vs legacy APIs.
+- Module caching: how it works and when to bust cache.
+- `package.json` `"type": "module"` implications.
+
+## 3) Asynchronous Programming
+- Callback pattern; Node-style callbacks `(err, result)`.
+- What is “callback hell”? Strategies to avoid it.
+- Promises in Node: states, chaining, error propagation.
+- `async/await`: benefits, try/catch, top-level await (ESM).
+- Callback vs Promise vs `async/await`: choosing the right one.
+- `EventEmitter`: creating, listening, removing listeners.
+- Events vs Streams: differences and relationships.
+- Advantages of async I/O in Node (throughput, scalability).
+- Error handling in async code (rejections, `Promise.allSettled`).
+- `process.on('uncaughtException')` and `unhandledRejection`: cautions.
+- Microtasks vs macrotasks in Node; ordering and pitfalls.
+- Timers, Immediates, and NextTicks in the event loop phases.
+
+## 4) Express.js / Web Servers
+- What is Express.js? Alternatives (Koa, Fastify, Hapi).
+- Creating a basic Express server.
+- `app.get()` vs `app.post()` vs `app.use()`: routing vs middleware.
+- Organizing routes and controllers (Router).
+- Query vs route params; `req.query` vs `req.params`.
+- What is middleware? Built-in, third-party, and custom.
+- Error-handling middleware: signature and best practices.
+- `app.use()` vs `app.all()`: differences.
+- Serving static files efficiently (`express.static`, cache headers).
+- Express vs Koa/Fastify: performance and ergonomics.
+- HTTP/2 and ALPN in Node; when to consider.
+
+## 5) APIs & REST
+- Building REST APIs with Node + Express/Fastify.
+- What are CRUD operations? Idempotency of methods.
+- REST vs GraphQL: trade-offs in Node environments.
+- Handling CORS (preflight, `cors` middleware).
+- PUT vs PATCH semantics.
+- Authentication approaches (sessions, JWT, OAuth 2.0).
+- Handling JWT: signing, verification, refresh tokens.
+- Rate limiting: why and how (IP, user, key) with Redis/memory.
+- Pagination patterns: offset vs cursor.
+- Handling file uploads (multer, busboy) and validations.
+- API versioning strategies.
+- Idempotency keys and retry-safe endpoints.
+
+## 6) Database Integration
+- Connecting Node to MongoDB (native driver, Mongoose).
+- Connecting Node to MySQL/PostgreSQL (mysql2, pg, knex, Prisma).
+- What is an ODM/ORM? Pros/cons for Node apps.
+- Relational vs non-relational DBs in Node contexts.
+- CRUD with MongoDB (indexes, projections, aggregations).
+- CRUD with MySQL/Postgres (parameterized queries).
+- Connection pooling: configuring and monitoring.
+- Transactions in SQL (ACID) and in MongoDB (multi-doc).
+- SQL vs NoSQL: modeling considerations for Node services.
+- Streaming results from DB (e.g., `pg` cursors).
+- Prisma/Mongoose schema design and validation.
+- Managing migrations (knex, Prisma Migrate, Sequelize).
+
+## 7) Authentication & Security
+- Implementing auth in Node apps (sessions vs tokens).
+- Session-based vs token-based (JWT) authentication.
+- Password hashing (`bcrypt`/`argon2`) and pepper/salt.
+- Implementing OAuth 2.0 / OpenID Connect flows.
+- Preventing SQL injection (parameterization, ORM safeguards).
+- Preventing XSS and template injection (server-rendered).
+- `helmet` for security headers; CSP basics.
+- Rate limiting and brute-force protection (login endpoints).
+- Enforcing HTTPS/TLS: certs, proxies (Nginx), HSTS.
+- Input validation (Joi, zod, class-validator).
+- CSRF protection: tokens, SameSite cookies.
+- Secret management (envs, vaults) and npm supply-chain risks (`npm audit`).
+
+## 8) Testing in Node.js
+- Testing pyramid for Node services.
+- Unit vs integration vs E2E tests.
+- Mocha/Chai basics and structuring tests.
+- Testing async code (done callback, returning promises).
+- Mocking DB calls (sinon, jest mocks, testcontainers).
+- Jest in Node: configuration, ts-jest, coverage.
+- Snapshot testing of API responses (pros/cons).
+- `supertest` for HTTP server testing.
+- MSW/nock for mocking HTTP requests.
+- Contract testing and schemas (OpenAPI, Pact).
+- CI integration and flaky test mitigation.
+
+## 9) Event Loop & Performance
+- Event loop internals; how timers, I/O, and checks fit.
+- Microtasks vs macrotasks ordering in Node.
+- How Node handles concurrency (non-blocking I/O) and CPU-bound work.
+- Worker Threads: when to use vs processes.
+- `cluster` module: scaling across cores; pitfalls.
+- `child_process.spawn()` vs `exec()` vs `fork()` vs `execFile()`.
+- Performance tuning: hotspots, async optimization, V8 deopts.
+- Handling memory leaks: heap snapshots, leak detection.
+- Using streams to process large files; `pipeline()` and backpressure.
+- Profiling with `--inspect`, Chrome DevTools, flamegraphs (0x/Clinic).
+- `perf_hooks`, `diagnostics_channel`, and tracing.
+- Tuning libuv threadpool size; DNS resolution nuances.
+
+## 10) Node.js Advanced Concepts
+- `process` object: argv, env, cwd, pid, signals, exit codes.
+- The `global` object; avoiding accidental globals.
+- Buffer API: encoding, `from`, `alloc`, slicing, zero-fill.
+- Revisit `nextTick` vs `setImmediate`: starvation issues.
+- Creating custom events with `EventEmitter` safely.
+- Child processes: IPC, serialization costs, message channels.
+- Handling uncaught exceptions and unhandled rejections (graceful shutdown).
+- Module caching and hot-reload strategies (dev only).
+- ESM/CJS interop edge cases; `default` vs named imports.
+- Implementing streaming APIs (`Readable`, `Transform`, backpressure).
+- HTTP keep-alive, connection pooling, and agents.
+- HTTP/2 and `http2` module in Node (server push deprecation).
+
+## 11) Node.js Practical Programming / Tasks
+- Create a simple HTTP server using the core `http` module.
+- Build a REST API with Express (CRUD on a resource).
+- Implement JWT authentication (login, refresh, revoke).
+- Build a file upload API with multer (size/type checks).
+- Implement pagination (offset and cursor) for a list endpoint.
+- Build a real-time chat app with Socket.IO (rooms, acks, presence).
+- Implement request logging with Morgan/Winston (JSON logs).
+- Create a reusable auth middleware (roles/permissions).
+- Implement a rate-limiter (in-memory + Redis adapter).
+- Add caching with Redis (TTL, cache keys, invalidation).
+- Connect to MongoDB and implement CRUD with Mongoose.
+- Connect to PostgreSQL/MySQL and CRUD with parameterized queries.
+- Implement a job queue with Bull/BullMQ or RabbitMQ.
+- Write Express error-handling middleware with problem+json.
+- Send emails via Nodemailer with templating.
+- Generate PDFs with `pdfkit` (header/footer, images).
+- Image processing API with Sharp (resize, compress, webp).
+- WebSocket notifications service with heartbeat/reconnect.
+- Dynamic route loader (auto-register routes by folder).
+- Environment-based config with dotenv and schema validation.
+- Harden login endpoints with rate-limit + CAPTCHA hook.
+- Blog API with Express & MongoDB (posts, comments, users).
+- Log all API requests (correlation IDs, latency).
+- Search API with filtering/sorting, safe whitelists.
+- File download API with range requests and streaming.
+- Weather proxy API calling third-party and caching responses.
+- Graceful shutdown on SIGTERM (drain connections).
+- Use `cluster` or PM2 to utilize multiple cores.
+- Multi-user collaborative editor with Socket.IO + OT/CRDT (simple).
+- Mock payment API (idempotency keys, statuses).
+- Validation middleware for forms/body (zod/Joi).
+- Scheduled tasks with `node-cron` (time-zone aware).
+- API rate-limiter backed by Redis (sliding window).
+- JWT token refresh flow (short-lived access + long-lived refresh).
+- Analytics ingestion API (batching, backpressure).
+- GraphQL API with Apollo Server (schema, resolvers, auth).
+- In-memory and Redis caching layer with cache-aside pattern.
+- File streaming API for very large files using `pipeline`.
+- Stock price fetcher with SSE or WebSocket updates.
+- Multi-environment config (dev/stage/prod) with overrides.
+- Task scheduler API that enqueues delayed jobs.
+- WebSocket heartbeat + exponential backoff reconnect.
+- URL shortener API (hashing, redirect, click metrics).
+- Secure cookie session management (SameSite/HTTPOnly/Secure).
+- Internationalization middleware (Accept-Language, i18n).
+- Centralized structured logging with correlation IDs.
+- Role-Based Access Control (RBAC) middleware and decorators.
+- Push notification API via FCM or Web Push.
+- Server-side pagination and filtering with query DSL.
+- REST + GraphQL hybrid gateway for a subset of routes.
+- Image upload with validation, compression, S3 storage.
+- SMS sending API via Twilio (retry, webhook status).
+- Full-text search with MongoDB Atlas Search or Postgres `tsvector`.
+- Small e-commerce backend (products, cart, orders).
+- Server-side response caching (ETag/Last-Modified/Cache-Control).
+- Feature flag service (in-memory + Redis + rollout %).
+- Request deduplication and idempotency middleware.
+- Health checks and readiness probes for Kubernetes.
+- Distributed tracing (OpenTelemetry) with HTTP and DB spans.
+- Blue-green or canary deployment support (headers/flags).
+- Data validation at boundaries with zod + OpenAPI generation.
+- CLI tool with `commander` or `yargs` and nice help output.
+- CSV import/export streaming with `fast-csv`.
+- JSON Lines (NDJSON) streaming API.
+- S3 multipart upload and signed URL generation.
+- Rate-limited email digests (batch queue worker).
+- Multi-tenant middleware (tenant resolution, isolation).
+- Configurable HTTP agent keep-alive and timeouts.
+- Retry with circuit breaker/bulkhead (opossum/hand-rolled).
+- File integrity verification (hashing) on upload/download.
+- TLS server with mutual auth (mTLS) for internal APIs.
+- HTTP/2 server with gRPC proxy (grpc-gateway).
+- Using Worker Threads for CPU-bound tasks (hashing, image ops).
+- Offloading CPU tasks to child processes (sandboxing).
+- Processing large zips with `zlib` streams and backpressure.
+- Implement a simple in-process event bus with `EventEmitter`.
+- Implement a metrics endpoint (Prometheus format).
+- Implement request timeouts and aborts using `AbortController`.
+- Build an SQS/Kafka consumer with exactly-once semantics (idempotency).
+- Implement a JSON schema validator for requests (Ajv).
+- Add HSTS, CSP, and other headers with `helmet` configuration.
+- Build a docs site from OpenAPI (swagger-ui/Redoc).
+- Implement a per-user concurrency limiter (semaphore).
+- Add `AsyncLocalStorage` for request-scoped context (correlation IDs).
+- Use `stream/promises` `pipeline` with async generators.
+- Implement graceful reload of workers (zero-downtime deploy).
+- Validate and parse multipart forms without multer (busboy).
+- Implement a distributed lock with Redis (Redlock).
+- Implement outbox pattern for reliable events.
+- Build a CSV to DB ingestion pipeline with backpressure control.
+- Add request idempotency with Redis keys and TTL.
+- Implement a data encryption service (crypto, KMS stubs).
+- Build a memory leak detector endpoint (heap snapshots protected).
+- Add rate-aware exponential backoff for external calls.
+- Implement a canary route returning different versions by header.
+- Build a simple GraphQL federation gateway (Apollo).
+- Implement SSO (SAML/OIDC) mock integration.
+
+---
+
+### (Optional) Deployment & Ops Topics (good to discuss)
+- PM2 vs systemd vs Docker/Kubernetes for process management.
+- Logging to stdout vs files; log rotation; centralized logging.
+- Observability: metrics, logs, traces; sampling and PII redaction.
+- Security hardening: updating Node, `npm audit`, lockfile hygiene.
+- Containerization best practices (non-root, small base images).
+- Cost/performance: connection reuse, keep-alive, timeouts, pool sizing.

@@ -1,0 +1,227 @@
+# TypeScript Interview Questions (150+)
+
+## 1) TypeScript Basics & Fundamentals
+- What is TypeScript? What are its main features?
+- How does TypeScript differ from JavaScript?
+- What are the advantages of using TypeScript in large codebases?
+- Explain the TypeScript compilation (transpile) process.
+- How does TypeScript improve code quality and developer experience?
+- Difference between transpiling and compiling in the TS toolchain.
+- How do you set up TypeScript in an existing project (tsc, tooling)?
+- What is `tsconfig.json`? Explain common options (`target`, `module`, `strict`, `paths`, `baseUrl`, `esModuleInterop`, `skipLibCheck`).
+- Difference between `let`, `const`, and `var` in TypeScript (and how TS enforces them).
+- Difference between TypeScript and Babel (compilation vs type-checking).
+- How does the TypeScript language service power editor tooling (IntelliSense, refactors)?
+- What are declaration (`.d.ts`) files and why are they needed?
+- What is structural typing (duck typing) in TypeScript?
+
+## 2) Types in TypeScript
+- List primitive types in TS: `string`, `number`, `boolean`, `symbol`, `bigint`, `null`, `undefined`.
+- What is the `any` type? Pros, cons, and when (not) to use it.
+- `unknown` vs `any`: differences and safe narrowing.
+- `void` return type in functions.
+- `never` type: when functions never return or always throw.
+- `null` and `undefined` types and their interplay with `strictNullChecks`.
+- Literal types: string/number/boolean literals; union of literals.
+- Union types: definition and narrowing patterns.
+- Intersection types: combining multiple types.
+- Type alias vs interface: differences, mergeability, extension.
+- Optional vs default parameters in TS functions.
+- Tuple types and common use cases (e.g., `[T, U]` with labels).
+- Array types: `T[]` vs `Array<T>`.
+- Enums: numeric enums, string enums, `const enum`, and pitfalls.
+- `readonly` properties/arrays and `as const` assertions.
+- Narrowing techniques: control flow analysis, equality checks, user guards.
+
+## 3) Functions & Type System
+- Function typing: parameters, return type inference, contextual typing.
+- Optional and default parameters: order, inference, and overloading impacts.
+- Rest parameters with tuples and variadics.
+- Function overloading: signatures vs implementation.
+- Arrow functions and their typing patterns.
+- The `this` type in functions and arrow-function `this` behavior.
+- Call/construct signatures in interfaces and type aliases.
+- Function types vs interface function signatures: when to prefer each.
+- Generics in functions: syntax and practical examples.
+- Generic constraints with `extends` and default generic arguments.
+- Polymorphic `this` type and fluent APIs.
+- Strict function types and bivariance of function parameters (why it matters).
+
+## 4) Object-Oriented Programming (OOP) in TypeScript
+- Classes in TypeScript: fields, methods, initializers.
+- Difference between a class and an interface (shape vs implementation).
+- Access modifiers: `public`, `private`, `protected`, `readonly`.
+- Constructors and overloading patterns.
+- Parameter properties in constructors (`constructor(private id: string)`).
+- Static fields/methods and initialization order.
+- Inheritance: `extends`, `super`, and overriding.
+- Abstract classes and abstract members.
+- Interfaces vs abstract classes: trade-offs and use cases.
+- Implementing multiple interfaces; a class with multiple contracts.
+- Getters and setters with access modifiers.
+- Polymorphism with interface contracts and base classes.
+- Encapsulation using private/protected; exposing narrow APIs.
+- Mixins in TypeScript: patterns and constraints.
+- Private class fields `#x` vs TS `private` keyword.
+
+## 5) Advanced Types
+- Generics in classes and interfaces.
+- Generic constraints in classes and interfaces.
+- The `keyof` operator and indexed access types (`T[K]`).
+- `typeof` type queries and value-to-type mapping.
+- Index types and mapped types: transforming object shapes.
+- Conditional types (`T extends U ? X : Y`) and distributivity.
+- Template literal types and pattern modeling.
+- Discriminated unions: tagging, exhaustive checks, and `never`.
+- Built-in utility types: `Partial`, `Required`, `Pick`, `Omit`, `Readonly`, `Record`, `Exclude`, `Extract`, `NonNullable`, `ReturnType`, `InstanceType`, `Parameters`, `ConstructorParameters`.
+- Type guards: `typeof`, `instanceof`, `'in'` operator.
+- User-defined type guards: predicates and runtime checks.
+- Type assertions (`as`) vs angle-bracket syntax (and JSX caveat).
+- Nullable types and `strictNullChecks` best practices.
+- Recursive types (e.g., JSON, nested trees).
+- Variadic tuple types and labeled tuples.
+- Branded/nominal typing patterns in a structurally typed system.
+- Exactness and excess property checks on object literals.
+
+## 6) Modules & Namespaces
+- ES modules vs TypeScript namespaces: when to use which.
+- Import and export syntax (default vs named).
+- Re-exporting modules (`export * from`, `export { x } from`).
+- Dynamic imports with `import()` and lazy loading.
+- Triple-slash directives (`/// <reference path|types|lib />`) and when they apply.
+- Ambient declarations: `declare global`, `declare module`, `declare const`.
+- Module augmentation: extending third-party typings.
+- Type-only imports/exports (`import type`, `export type`).
+- Path mapping with `baseUrl`/`paths` and module resolution strategies.
+- Avoiding circular dependencies and recognizing their symptoms.
+- CommonJS vs ESM interop flags (`esModuleInterop`, `allowSyntheticDefaultImports`).
+
+## 7) Decorators
+- What are decorators in TypeScript? Current status and standards.
+- Class decorators: signature and common use cases.
+- Method decorators: wrapping behavior and metadata.
+- Property decorators: field initialization caveats.
+- Parameter decorators: capturing parameter metadata.
+- Experimental decorator support: `experimentalDecorators`, `emitDecoratorMetadata`.
+- Use cases for decorators: DI, logging, validation.
+- Creating custom decorators (factory pattern).
+- Metadata Reflection API: `reflect-metadata` basics.
+- Decorators vs mixins: trade-offs and composition.
+
+## 8) Async Programming & Promises
+- TypeScript support for `async/await` and Promise typing.
+- Typing `Promise<T>` results and error shapes.
+- Async function return types and inferred `Promise` wrappers.
+- Error handling with `try/catch` and typed `unknown` errors.
+- Typed callbacks and node-style callback interop.
+- Generics in promises and composing async helpers.
+- Using `fetch` with TypeScript: response typing and runtime guards.
+- Observables typing with RxJS: `Observable<T>`, subjects, operators.
+- Async iterators and `for await...of`.
+- Difference between synchronous and asynchronous code paths in TS types.
+- Utility helpers: `Awaited<T>`, `Thenable`.
+
+## 9) DOM & Browser APIs
+- Typing DOM elements: `HTMLElement`, `HTMLDivElement`, `HTMLInputElement`, etc.
+- Event types: `Event`, `MouseEvent`, `KeyboardEvent`, `InputEvent`.
+- Strongly typing `querySelector` results; non-null assertions vs guards.
+- `addEventListener` typing: inferring listener parameter types.
+- Preventing null errors with optional chaining and guards.
+- Working with forms: `FormData`, input value types, `HTMLFormElement`.
+- Custom events typing with `CustomEvent<T>` and dispatch.
+- IntersectionObserver API and its TypeScript types.
+- Type-safe manipulation of dataset/attributes.
+- DOM lib targets in `tsconfig` (`lib: ["DOM"]`) and their impact.
+
+## 10) Error Handling & Utility Types
+- `try/catch` typing with `unknown` and type-narrowing patterns.
+- Custom error classes with proper `name` and prototype fix.
+- Using `never` for functions that never return; exhaustiveness checks.
+- Utility types recap: `Partial`, `Required`, `Pick`, `Omit`.
+- `readonly` arrays and tuples; immutability patterns.
+- `keyof` + mapped types for object transformations.
+- Type-safe JSON parsing: return `unknown`, validate, then narrow.
+- Nullish coalescing (`??`) and optional chaining (`?.`) with types.
+- Conditional types to express value-dependent shapes.
+- Template literal types for validation (e.g., `HexColor`, `Email` patterns).
+- Branded IDs and opaque types for safer domain modeling.
+
+## 11) React with TypeScript
+- Difference between JSX and TSX; how types inform JSX.
+- Typing props in functional components (`Props` interface, inline types).
+- Typing `useState`: union states, lazy init, functional updates.
+- Typing `useReducer`: action and state discriminated unions.
+- Typing Context API: `createContext`, default values, `ContextType`.
+- Typing refs with `useRef` (DOM refs vs value refs).
+- `forwardRef` with generics and proper prop inference.
+- Typing higher-order components (HOCs) and preserving props.
+- Typing event handlers: `React.MouseEvent`, `React.ChangeEvent`.
+- Typing forms with React Hook Form or custom handlers.
+- Typing `children` prop and `ReactNode` pitfalls.
+- `React.FC` vs explicit function components (trade-offs).
+- Generic components (e.g., `<Select<T>>`).
+- Handling unknown data from APIs: runtime validation + TS narrowing.
+- Strict mode and concurrent features considerations for TS types.
+
+## 12) Node.js with TypeScript
+- Typing Express `Request` and `Response`; extending `Request`.
+- Typing middleware and error-handling middleware.
+- Using `@types/*` packages and ambient typings.
+- Typing async route handlers and `NextFunction`.
+- Typing Mongoose schemas/models with generics.
+- Typing query params, route params, and request bodies.
+- Environment variables typing with `import.meta.env` or `process.env`.
+- Service/repository patterns with generics and interfaces.
+- Error handling in Node + TS: typed errors and domain errors.
+- Typing Socket.io events with shared contracts.
+- `ts-node` vs `tsc` build + `tsx`/`esbuild` workflows.
+- ESM vs CommonJS in Node with TS: configuration and interop.
+
+## 13) Testing & Tooling
+- Typing Jest/Vitest tests and matchers.
+- Typing test data/builders and factories.
+- Typing mocks and spies (Jest `jest.Mocked<T>`).
+- Using `ts-jest` / `vite-node` / `babel-jest` with TS.
+- ESLint rules for TS (`@typescript-eslint/*`) and common configs.
+- Prettier configuration with TS and ESLint integration.
+- Type-safe logging interfaces and structured logs.
+- CI for TS projects: `tsc --noEmit`, type-check step, build caching.
+- Using TS with Storybook: `ComponentMeta`, `ComponentStory`.
+- Debugging TypeScript: source maps and VS Code launch configs.
+
+## 14) Practical Coding Exercises
+- Implement a function with typed parameters and return type (no `any`).
+- Create a generic `Stack<T>` class with `push/pop/peek/size`.
+- Implement a generic `Queue<T>` with optional capacity.
+- Filter an array using type-safe predicates and user-defined guards.
+- Merge two objects with type safety and key conflict rules.
+- Deep clone a nested object with type preservation (limits noted).
+- Flatten nested arrays using variadic tuple types.
+- Create a typed `EventEmitter` class with event maps.
+- Implement a type-safe API `fetchJson<T>()` wrapper with guards.
+- Implement a decorator for logging method calls and timings.
+- Build a generic cache class with `get/set/has/clear` and TTL.
+- Validate object structure with user-defined type guards.
+- Implement a singly linked list with generics.
+- Create a strongly typed Redux (or Zustand) store with actions.
+- Create a type-safe configuration loader (env parsing + zod/io-ts).
+- Implement `debounce` and `throttle` with correct callback/args types.
+- Type-safe wrapper for `localStorage` with codecs.
+- Implement a class with private fields, getters/setters, and readonly props.
+- Type-safe conversion between JSON and domain objects (parsers).
+- Implement factory functions with generics and discriminated unions.
+- Write a `PartialDeep<T>` and `ReadonlyDeep<T>` utility type.
+- Implement `Result<T, E>` and helpers for ergonomic error handling.
+- Build a `match(value, patterns)` function using discriminated unions.
+- Model a `HexColor`, `Email`, or `UUID` using template literal types.
+- Implement `DeepPick<T, "a.b.c" | "x.y">` using key-path strings.
+- Create a `brand<T, Tag>()` utility for nominal typing.
+
+---
+
+### (Optional) Quick Practical Setups To Demonstrate Knowledge
+- Initialize TS with `tsc --init`, strict mode on, and sensible module/target.
+- Configure path aliases with `baseUrl`/`paths` and verify with tooling.
+- Add ESLint (`@typescript-eslint`) + Prettier with no-conflict config.
+- Set up Vitest/Jest + `ts-jest` and a sample typed test.
+- Produce type declarations for a small library build.
